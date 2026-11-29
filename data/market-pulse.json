@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2026-11-28T09:55:46.824Z",
+  "generatedAt": "2026-11-29T09:51:48.526Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -57,11 +57,11 @@
       "id": "uf",
       "label": "UF",
       "group": "chile",
-      "value": 41426.11,
+      "value": 41433,
       "unit": "clp",
       "changePercent": 0.02,
       "trend": "up",
-      "effectiveAt": "2026-11-28T12:00:00-03:00",
+      "effectiveAt": "2026-11-29T12:00:00-03:00",
       "provider": "mindicador",
       "sourceUrl": "https://mindicador.cl/",
       "status": "current",
@@ -204,7 +204,7 @@
       "group": "commodities",
       "value": 90.84,
       "unit": "usd-per-barrel",
-      "changePercent": -1.73,
+      "changePercent": -2.47,
       "trend": "down",
       "effectiveAt": "2026-11-27T19:44:58.000Z",
       "provider": "yahoo-public-chart",
@@ -220,7 +220,7 @@
       "group": "commodities",
       "value": 3668.5,
       "unit": "usd-per-ounce",
-      "changePercent": -4.79,
+      "changePercent": -5.06,
       "trend": "down",
       "effectiveAt": "2026-11-27T19:44:58.000Z",
       "provider": "yahoo-public-chart",
@@ -266,11 +266,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 59522,
+      "value": 58520,
       "unit": "usd",
-      "changePercent": -3.38,
+      "changePercent": -1.67,
       "trend": "down",
-      "effectiveAt": "2026-11-28T09:55:46.824Z",
+      "effectiveAt": "2026-11-29T09:51:48.526Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -298,7 +298,7 @@
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2026-11-28T09:55:47.775Z",
+  "historyGeneratedAt": "2026-11-29T09:51:49.357Z",
   "history": [
     {
       "id": "usdclp",
@@ -307,7 +307,6 @@
       "provider": "mindicador",
       "sourceUrl": "https://mindicador.cl/",
       "points": [
-        { "date": "2026-10-29", "value": 981.08 },
         { "date": "2026-10-30", "value": 993.22 },
         { "date": "2026-11-02", "value": 992.66 },
         { "date": "2026-11-03", "value": 981.82 },
@@ -338,7 +337,6 @@
       "provider": "mindicador",
       "sourceUrl": "https://mindicador.cl/",
       "points": [
-        { "date": "2026-10-29", "value": 6.65 },
         { "date": "2026-10-30", "value": 6.66 },
         { "date": "2026-11-02", "value": 6.61 },
         { "date": "2026-11-03", "value": 6.5 },
@@ -369,7 +367,6 @@
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "points": [
-        { "date": "2026-10-29", "value": 7720.39013671875 },
         { "date": "2026-10-30", "value": 7580.06982421875 },
         { "date": "2026-11-02", "value": 7541.39990234375 },
         { "date": "2026-11-03", "value": 7568.919921875 },
@@ -399,7 +396,6 @@
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF",
       "points": [
-        { "date": "2026-10-29", "value": 114.87999725341797 },
         { "date": "2026-10-30", "value": 117.63999938964844 },
         { "date": "2026-11-02", "value": 104.7699966430664 },
         { "date": "2026-11-03", "value": 103.5999984741211 },
@@ -419,7 +415,7 @@
         { "date": "2026-11-23", "value": 89.37000274658203 },
         { "date": "2026-11-24", "value": 91.4000015258789 },
         { "date": "2026-11-25", "value": 94.61000061035156 },
-        { "date": "2026-11-27", "value": 95.44000244140625 }
+        { "date": "2026-11-27", "value": 90.83999633789062 }
       ]
     }
   ],
@@ -428,27 +424,27 @@
       "id": "usdclp",
       "ok": true,
       "provider": "mindicador",
-      "observations": 22
+      "observations": 21
     },
     {
       "id": "copper",
       "ok": true,
       "provider": "mindicador",
-      "observations": 22
+      "observations": 21
     },
     {
       "id": "sp500",
       "ok": true,
       "provider": "yahoo-public-chart",
-      "observations": 21
+      "observations": 20
     },
     {
       "id": "brent",
       "ok": true,
       "provider": "yahoo-public-chart",
-      "observations": 21
+      "observations": 20
     }
   ],
-  "freshnessCheckedAt": "2026-11-28T09:55:47.926Z",
+  "freshnessCheckedAt": "2026-11-29T09:51:49.507Z",
   "freshnessPolicy": "market-sessions-v3"
 }
