@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T09:52:27.560Z",
+  "updatedAt": "2026-11-29T09:48:43.246Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -2737,6 +2737,30 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NY%20stock%20exchange%20traders%20floor%20LC-U9-10548-6.jpg?width=1280",
       "author": "Thomas J. O'Halloran",
       "license": "Sin restricciones conocidas / dominio público en EE.UU."
+    },
+    "international:2026-11-29-daily-taiwan-oficialismo-presion-china": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20030628-N-6077T-005%20Commercial%20oil%20tanker%20AbQaiq%20readies%20itself%20to%20receive%20oil%20at%20Mina-Al-Bkar%20Oil%20terminal%20(MABOT)%20an%20off%20shore%20Iraqi%20oil%20installation.jpg?width=1280",
+      "alt": "Petróleo, buques tanque, terminales energéticos o transporte de crudo.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20030628-N-6077T-005%20Commercial%20oil%20tanker%20AbQaiq%20readies%20itself%20to%20receive%20oil%20at%20Mina-Al-Bkar%20Oil%20terminal%20(MABOT)%20an%20off%20shore%20Iraqi%20oil%20installation.jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "national:2026-11-29-national-pago-minimo-tarjetas": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Santiago%2C%20Chile.jpg?width=1280",
+      "alt": "Vista del skyline de Santiago de Chile.",
+      "source": "Wikimedia Commons / Unsplash",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Santiago%2C%20Chile.jpg?width=1280",
+      "author": "Pablo García Saldaña",
+      "license": "CC0 1.0"
+    },
+    "markets:2026-11-29-markets-opec-taiwan-apertura-asia": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium%20Ponds%20of%20Chile's%20Salar%20de%20Atacama%20(SVS15006).jpg?width=1280",
+      "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium%20Ponds%20of%20Chile's%20Salar%20de%20Atacama%20(SVS15006).jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
     }
   }
 }

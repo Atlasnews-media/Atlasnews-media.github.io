@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "d41b6c81c2db61a0c9c6e51781c9b1ca917a5078",
-  "buildCommit": "d41b6c81c2db61a0c9c6e51781c9b1ca917a5078",
+  "sourceCommit": "95e7f61ddbcda1505f2bb6d5e6555839c3a9a2b5",
+  "buildCommit": "95e7f61ddbcda1505f2bb6d5e6555839c3a9a2b5",
   "latestDaily": {
-    "id": "2026-11-28-daily-eeuu-bloqueo-iran-buque",
+    "id": "2026-11-29-daily-taiwan-oficialismo-presion-china",
     "editionSlot": "morning",
-    "issueNumber": 117,
-    "title": "Estados Unidos convierte el bloqueo a Irán en una intervención militar directa",
-    "publishedAt": "2026-11-28T06:49:22-03:00",
-    "cutoffAt": "2026-11-28T06:02:13-03:00"
+    "issueNumber": 118,
+    "title": "Taiwán refuerza al oficialismo mientras China eleva la presión militar",
+    "publishedAt": "2026-11-29T06:45:30-03:00",
+    "cutoffAt": "2026-11-29T05:58:19-03:00"
   },
   "latestNational": {
-    "id": "2026-11-28-national-empleo-formal-horas",
+    "id": "2026-11-29-national-pago-minimo-tarjetas",
     "editionSlot": "morning",
-    "title": "El deterioro laboral se concentra en empleo formal y horas trabajadas",
-    "publishedAt": "2026-11-28T06:49:22-03:00",
-    "cutoffAt": "2026-11-28T06:18:00-03:00"
+    "title": "La CMF frena el endurecimiento del pago mínimo tras detectar más morosidad",
+    "publishedAt": "2026-11-29T06:45:30-03:00",
+    "cutoffAt": "2026-11-29T06:16:30-03:00"
   },
   "latestMarkets": {
-    "id": "2026-11-28-markets-petroleo-acciones-tasas",
+    "id": "2026-11-29-markets-opec-taiwan-apertura-asia",
     "editionSlot": "morning",
-    "title": "El petróleo no confirma la escalada mientras acciones rebotan y tasas suben",
-    "publishedAt": "2026-11-28T06:49:22-03:00",
-    "cutoffAt": "2026-11-28T06:19:50-03:00"
+    "title": "OPEC+ aplaza la disputa de cuotas mientras Asia espera la señal de Taiwán",
+    "publishedAt": "2026-11-29T06:45:30-03:00",
+    "cutoffAt": "2026-11-29T06:18:10-03:00"
   },
   "morningPackage": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "editionSlot": "morning",
-    "generalId": "2026-11-28-daily-eeuu-bloqueo-iran-buque",
+    "generalId": "2026-11-29-daily-taiwan-oficialismo-presion-china",
     "generalPublished": true,
-    "nationalId": "2026-11-28-national-empleo-formal-horas",
+    "nationalId": "2026-11-29-national-pago-minimo-tarjetas",
     "nationalPublished": true,
-    "marketsId": "2026-11-28-markets-petroleo-acciones-tasas",
+    "marketsId": "2026-11-29-markets-opec-taiwan-apertura-asia",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 154,
+    "daily": 155,
     "weekly": 4,
-    "national": 147,
-    "markets": 146,
+    "national": 148,
+    "markets": 147,
     "readings": 16,
-    "total": 467
+    "total": 470
   },
   "indicators": {
     "status": "current",
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
