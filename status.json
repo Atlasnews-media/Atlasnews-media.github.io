@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceCommit": "d37341d34edbf025a9d283a098fc81b7ece28d48",
-  "buildCommit": "d37341d34edbf025a9d283a098fc81b7ece28d48",
+  "buildCommit": "bad687b142128ad849cc488cff7f9fc2af45b1ba",
   "latestDaily": {
     "id": "2026-12-01-daily-asia-chips-industria",
     "editionSlot": "morning",
@@ -62,11 +62,11 @@
     "weekly": 4,
     "national": 150,
     "markets": 149,
-    "readings": 16,
-    "total": 476
+    "readings": 17,
+    "total": 477
   },
   "indicators": {
-    "status": "current",
+    "status": "stale",
     "asOf": "2026-12-01",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
