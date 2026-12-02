@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "d37341d34edbf025a9d283a098fc81b7ece28d48",
-  "buildCommit": "bad687b142128ad849cc488cff7f9fc2af45b1ba",
+  "sourceCommit": "65d3c25d358da1c704d0202d3fe3f06a427483ae",
+  "buildCommit": "65d3c25d358da1c704d0202d3fe3f06a427483ae",
   "latestDaily": {
-    "id": "2026-12-01-daily-asia-chips-industria",
+    "id": "2026-12-02-daily-ormuz-restriccion-comercio-energetico",
     "editionSlot": "morning",
-    "issueNumber": 120,
-    "title": "Los chips sostienen la industria asiática, pero China sigue rezagada",
-    "publishedAt": "2026-12-01T06:52:08-03:00",
-    "cutoffAt": "2026-12-01T05:58:56-03:00"
+    "issueNumber": 121,
+    "title": "Ormuz pasa del bloqueo a una restricción física del comercio energético",
+    "publishedAt": "2026-12-02T07:30:15-03:00",
+    "cutoffAt": "2026-12-02T05:59:03-03:00"
   },
   "latestNational": {
-    "id": "2026-12-01-national-recuperacion-dos-velocidades",
+    "id": "2026-12-02-national-debilidad-no-minera",
     "editionSlot": "morning",
-    "title": "La caída industrial revela una recuperación chilena cada vez más desigual",
-    "publishedAt": "2026-12-01T06:52:08-03:00",
-    "cutoffAt": "2026-12-01T06:15:22-03:00"
+    "title": "El Imacec confirma que la debilidad chilena ya no es sólo minera",
+    "publishedAt": "2026-12-02T07:30:15-03:00",
+    "cutoffAt": "2026-12-02T06:16:59-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-01-markets-chips-tasas-energia",
+    "id": "2026-12-02-markets-tasas-petroleo-presionan-riesgo",
     "editionSlot": "morning",
-    "title": "Los chips avanzan, pero tasas y petróleo frenan la apuesta por riesgo",
-    "publishedAt": "2026-12-01T06:52:08-03:00",
-    "cutoffAt": "2026-12-01T06:17:03-03:00"
+    "title": "Treasury y petróleo enfrían el rebote tecnológico",
+    "publishedAt": "2026-12-02T07:30:15-03:00",
+    "cutoffAt": "2026-12-02T06:20:00-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "editionSlot": "morning",
-    "generalId": "2026-12-01-daily-asia-chips-industria",
+    "generalId": "2026-12-02-daily-ormuz-restriccion-comercio-energetico",
     "generalPublished": true,
-    "nationalId": "2026-12-01-national-recuperacion-dos-velocidades",
+    "nationalId": "2026-12-02-national-debilidad-no-minera",
     "nationalPublished": true,
-    "marketsId": "2026-12-01-markets-chips-tasas-energia",
+    "marketsId": "2026-12-02-markets-tasas-petroleo-presionan-riesgo",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 157,
+    "daily": 158,
     "weekly": 4,
-    "national": 150,
-    "markets": 149,
+    "national": 151,
+    "markets": 150,
     "readings": 17,
-    "total": 477
+    "total": 480
   },
   "indicators": {
-    "status": "stale",
-    "asOf": "2026-12-01",
+    "status": "partial",
+    "asOf": "2026-12-02",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
