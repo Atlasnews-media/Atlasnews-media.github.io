@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-01",
-  "title": "ATLAS NEWS — Resumen diario — martes 1 de diciembre de 2026",
+  "date": "2026-12-02",
+  "title": "ATLAS NEWS — Resumen diario — miércoles 2 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-01-resumen-diario.mp3",
-  "durationSeconds": 341.6,
-  "durationLabel": "6 min",
-  "bytes": 4099725,
-  "generatedAt": "2026-12-01T09:59:19.736513+00:00",
+  "path": "/audio/2026-12-02-resumen-diario.mp3",
+  "durationSeconds": 327.5,
+  "durationLabel": "5 min",
+  "bytes": 3930381,
+  "generatedAt": "2026-12-02T10:38:04.381489+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-01-daily-asia-chips-industria",
-    "general": "2026-12-01-daily-asia-chips-industria",
-    "national": "2026-12-01-national-recuperacion-dos-velocidades",
-    "markets": "2026-12-01-markets-chips-tasas-energia"
+    "international": "2026-12-02-daily-ormuz-restriccion-comercio-energetico",
+    "general": "2026-12-02-daily-ormuz-restriccion-comercio-energetico",
+    "national": "2026-12-02-national-debilidad-no-minera",
+    "markets": "2026-12-02-markets-tasas-petroleo-presionan-riesgo"
   },
-  "sourceCommit": "d37341d34edbf025a9d283a098fc81b7ece28d48"
+  "sourceCommit": "65d3c25d358da1c704d0202d3fe3f06a427483ae"
 }
