@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "65d3c25d358da1c704d0202d3fe3f06a427483ae",
-  "buildCommit": "65d3c25d358da1c704d0202d3fe3f06a427483ae",
+  "sourceCommit": "77f00bf255f32f6ab56782fabf7304506a5c496b",
+  "buildCommit": "77f00bf255f32f6ab56782fabf7304506a5c496b",
   "latestDaily": {
-    "id": "2026-12-02-daily-ormuz-restriccion-comercio-energetico",
+    "id": "2026-12-03-daily-ia-acelera-migracion-criptografica",
     "editionSlot": "morning",
-    "issueNumber": 121,
-    "title": "Ormuz pasa del bloqueo a una restricción física del comercio energético",
-    "publishedAt": "2026-12-02T07:30:15-03:00",
-    "cutoffAt": "2026-12-02T05:59:03-03:00"
+    "issueNumber": 122,
+    "title": "La IA acelera la migración criptográfica sin romper el cifrado actual",
+    "publishedAt": "2026-12-03T06:52:02-03:00",
+    "cutoffAt": "2026-12-03T06:06:21-03:00"
   },
   "latestNational": {
-    "id": "2026-12-02-national-debilidad-no-minera",
+    "id": "2026-12-03-national-frenazo-actividad-no-minera",
     "editionSlot": "morning",
-    "title": "El Imacec confirma que la debilidad chilena ya no es sólo minera",
-    "publishedAt": "2026-12-02T07:30:15-03:00",
-    "cutoffAt": "2026-12-02T06:16:59-03:00"
+    "title": "El frenazo de octubre se extiende más allá de la minería",
+    "publishedAt": "2026-12-03T06:52:02-03:00",
+    "cutoffAt": "2026-12-03T06:21:00-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-02-markets-tasas-petroleo-presionan-riesgo",
+    "id": "2026-12-03-markets-rebote-sin-confirmacion-cross-asset",
     "editionSlot": "morning",
-    "title": "Treasury y petróleo enfrían el rebote tecnológico",
-    "publishedAt": "2026-12-02T07:30:15-03:00",
-    "cutoffAt": "2026-12-02T06:20:00-03:00"
+    "title": "El rebote bursátil avanza sin confirmación de tasas ni divisas",
+    "publishedAt": "2026-12-03T06:52:02-03:00",
+    "cutoffAt": "2026-12-03T06:23:00-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "editionSlot": "morning",
-    "generalId": "2026-12-02-daily-ormuz-restriccion-comercio-energetico",
+    "generalId": "2026-12-03-daily-ia-acelera-migracion-criptografica",
     "generalPublished": true,
-    "nationalId": "2026-12-02-national-debilidad-no-minera",
+    "nationalId": "2026-12-03-national-frenazo-actividad-no-minera",
     "nationalPublished": true,
-    "marketsId": "2026-12-02-markets-tasas-petroleo-presionan-riesgo",
+    "marketsId": "2026-12-03-markets-rebote-sin-confirmacion-cross-asset",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 158,
+    "daily": 159,
     "weekly": 4,
-    "national": 151,
-    "markets": 150,
+    "national": 152,
+    "markets": 151,
     "readings": 17,
-    "total": 480
+    "total": 483
   },
   "indicators": {
-    "status": "partial",
-    "asOf": "2026-12-02",
+    "status": "current",
+    "asOf": "2026-12-03",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
