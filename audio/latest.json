@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-03",
-  "title": "ATLAS NEWS — Resumen diario — jueves 3 de diciembre de 2026",
+  "date": "2026-12-04",
+  "title": "ATLAS NEWS — Resumen diario — viernes 4 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-03-resumen-diario.mp3",
-  "durationSeconds": 330.7,
-  "durationLabel": "6 min",
-  "bytes": 3968397,
-  "generatedAt": "2026-12-03T09:59:39.509564+00:00",
+  "path": "/audio/2026-12-04-resumen-diario.mp3",
+  "durationSeconds": 317.1,
+  "durationLabel": "5 min",
+  "bytes": 3805677,
+  "generatedAt": "2026-12-04T09:53:25.005758+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-03-daily-ia-acelera-migracion-criptografica",
-    "general": "2026-12-03-daily-ia-acelera-migracion-criptografica",
-    "national": "2026-12-03-national-frenazo-actividad-no-minera",
-    "markets": "2026-12-03-markets-rebote-sin-confirmacion-cross-asset"
+    "international": "2026-12-04-daily-japon-inflacion-tasas-consumo",
+    "general": "2026-12-04-daily-japon-inflacion-tasas-consumo",
+    "national": "2026-12-04-national-costos-tipo-cambio-precios",
+    "markets": "2026-12-04-markets-shock-cripto-rotacion-seguridad"
   },
-  "sourceCommit": "77f00bf255f32f6ab56782fabf7304506a5c496b"
+  "sourceCommit": "de3b8f1e224b67170454b2020d7adb333c5a9f9d"
 }
