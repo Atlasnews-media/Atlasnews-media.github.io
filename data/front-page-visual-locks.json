@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T09:54:59.658Z",
+  "updatedAt": "2026-12-04T09:50:12.556Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -2855,6 +2855,30 @@
       "alt": "Bolsa de Nueva York, Wall Street o actividad del mercado accionario.",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wall%20Street%20-%20New%20York%20Stock%20Exchange.jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "markets:2026-12-04-markets-shock-cripto-rotacion-seguridad": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitcoin%20logo.webp?width=1280",
+      "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitcoin%20logo.webp?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "national:2026-12-04-national-costos-tipo-cambio-precios": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Descarga%20contenedores%20san%20antonio%20terminal%20internacional.jpg?width=1280",
+      "alt": "Operación de descarga de contenedores en el puerto de San Antonio, Chile.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Descarga%20contenedores%20san%20antonio%20terminal%20internacional.jpg?width=1280",
+      "author": "Cristiangonzalo.m",
+      "license": "CC BY-SA 3.0"
+    },
+    "international:2026-12-04-daily-japon-inflacion-tasas-consumo": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20D4A4501%20(11439897774).jpg?width=1280",
+      "alt": "Reserva Federal, FOMC o conducción de la política monetaria de Estados Unidos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20D4A4501%20(11439897774).jpg?width=1280",
       "author": "Crédito en ficha de origen",
       "license": "Ver ficha de origen"
     }

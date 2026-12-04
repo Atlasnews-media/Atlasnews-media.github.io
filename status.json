@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "77f00bf255f32f6ab56782fabf7304506a5c496b",
-  "buildCommit": "77f00bf255f32f6ab56782fabf7304506a5c496b",
+  "sourceCommit": "de3b8f1e224b67170454b2020d7adb333c5a9f9d",
+  "buildCommit": "de3b8f1e224b67170454b2020d7adb333c5a9f9d",
   "latestDaily": {
-    "id": "2026-12-03-daily-ia-acelera-migracion-criptografica",
+    "id": "2026-12-04-daily-japon-inflacion-tasas-consumo",
     "editionSlot": "morning",
-    "issueNumber": 122,
-    "title": "La IA acelera la migración criptográfica sin romper el cifrado actual",
-    "publishedAt": "2026-12-03T06:52:02-03:00",
-    "cutoffAt": "2026-12-03T06:06:21-03:00"
+    "issueNumber": 123,
+    "title": "Japón enfrenta más inflación y tasas mientras el consumo se debilita",
+    "publishedAt": "2026-12-04T06:46:57-03:00",
+    "cutoffAt": "2026-12-04T05:59:21-03:00"
   },
   "latestNational": {
-    "id": "2026-12-03-national-frenazo-actividad-no-minera",
+    "id": "2026-12-04-national-costos-tipo-cambio-precios",
     "editionSlot": "morning",
-    "title": "El frenazo de octubre se extiende más allá de la minería",
-    "publishedAt": "2026-12-03T06:52:02-03:00",
-    "cutoffAt": "2026-12-03T06:21:00-03:00"
+    "title": "Las empresas moderan costos, pero el tipo de cambio mantiene presión sobre precios",
+    "publishedAt": "2026-12-04T06:47:07-03:00",
+    "cutoffAt": "2026-12-04T06:15:00-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-03-markets-rebote-sin-confirmacion-cross-asset",
+    "id": "2026-12-04-markets-shock-cripto-rotacion-seguridad",
     "editionSlot": "morning",
-    "title": "El rebote bursátil avanza sin confirmación de tasas ni divisas",
-    "publishedAt": "2026-12-03T06:52:02-03:00",
-    "cutoffAt": "2026-12-03T06:23:00-03:00"
+    "title": "El shock criptográfico rota capital hacia oro y ciberseguridad",
+    "publishedAt": "2026-12-04T06:47:17-03:00",
+    "cutoffAt": "2026-12-04T06:19:00-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "editionSlot": "morning",
-    "generalId": "2026-12-03-daily-ia-acelera-migracion-criptografica",
+    "generalId": "2026-12-04-daily-japon-inflacion-tasas-consumo",
     "generalPublished": true,
-    "nationalId": "2026-12-03-national-frenazo-actividad-no-minera",
+    "nationalId": "2026-12-04-national-costos-tipo-cambio-precios",
     "nationalPublished": true,
-    "marketsId": "2026-12-03-markets-rebote-sin-confirmacion-cross-asset",
+    "marketsId": "2026-12-04-markets-shock-cripto-rotacion-seguridad",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 159,
+    "daily": 160,
     "weekly": 4,
-    "national": 152,
-    "markets": 151,
+    "national": 153,
+    "markets": 152,
     "readings": 17,
-    "total": 483
+    "total": 486
   },
   "indicators": {
     "status": "current",
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
