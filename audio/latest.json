@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-04",
-  "title": "ATLAS NEWS — Resumen diario — viernes 4 de diciembre de 2026",
+  "date": "2026-12-05",
+  "title": "ATLAS NEWS — Resumen diario — sábado 5 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-04-resumen-diario.mp3",
-  "durationSeconds": 317.1,
-  "durationLabel": "5 min",
-  "bytes": 3805677,
-  "generatedAt": "2026-12-04T09:53:25.005758+00:00",
+  "path": "/audio/2026-12-05-resumen-diario.mp3",
+  "durationSeconds": 331.2,
+  "durationLabel": "6 min",
+  "bytes": 3975021,
+  "generatedAt": "2026-12-05T09:53:27.572130+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-04-daily-japon-inflacion-tasas-consumo",
-    "general": "2026-12-04-daily-japon-inflacion-tasas-consumo",
-    "national": "2026-12-04-national-costos-tipo-cambio-precios",
-    "markets": "2026-12-04-markets-shock-cripto-rotacion-seguridad"
+    "international": "2026-12-05-daily-crecimiento-global-amortiguadores",
+    "general": "2026-12-05-daily-crecimiento-global-amortiguadores",
+    "national": "2026-12-05-national-salarios-costos-laborales",
+    "markets": "2026-12-05-markets-tecnologia-breadth-tasas"
   },
-  "sourceCommit": "de3b8f1e224b67170454b2020d7adb333c5a9f9d"
+  "sourceCommit": "32df80d26065a107846c7c2ee165cf0fc3d3904e"
 }
