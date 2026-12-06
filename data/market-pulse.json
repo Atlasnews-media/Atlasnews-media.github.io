@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2026-12-05T09:52:57.603Z",
+  "generatedAt": "2026-12-06T09:56:21.528Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -57,11 +57,11 @@
       "id": "uf",
       "label": "UF",
       "group": "chile",
-      "value": 41474.35,
+      "value": 41481.24,
       "unit": "clp",
       "changePercent": 0.02,
       "trend": "up",
-      "effectiveAt": "2026-12-05T12:00:00-03:00",
+      "effectiveAt": "2026-12-06T12:00:00-03:00",
       "provider": "mindicador",
       "sourceUrl": "https://mindicador.cl/",
       "status": "current",
@@ -204,7 +204,7 @@
       "group": "commodities",
       "value": 91.63,
       "unit": "usd-per-barrel",
-      "changePercent": 2.53,
+      "changePercent": 0.25,
       "trend": "up",
       "effectiveAt": "2026-12-04T21:59:30.000Z",
       "provider": "yahoo-public-chart",
@@ -220,7 +220,7 @@
       "group": "commodities",
       "value": 3783.3,
       "unit": "usd-per-ounce",
-      "changePercent": 3.61,
+      "changePercent": 6.22,
       "trend": "up",
       "effectiveAt": "2026-12-04T21:59:58.000Z",
       "provider": "yahoo-public-chart",
@@ -266,11 +266,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 44490,
+      "value": 44630,
       "unit": "usd",
-      "changePercent": -12.14,
-      "trend": "down",
-      "effectiveAt": "2026-12-05T09:52:57.603Z",
+      "changePercent": 0.42,
+      "trend": "up",
+      "effectiveAt": "2026-12-06T09:56:21.528Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -298,7 +298,7 @@
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2026-12-05T09:52:58.686Z",
+  "historyGeneratedAt": "2026-12-06T09:56:22.520Z",
   "history": [
     {
       "id": "usdclp",
@@ -307,7 +307,6 @@
       "provider": "mindicador",
       "sourceUrl": "https://mindicador.cl/",
       "points": [
-        { "date": "2026-11-05", "value": 970.95 },
         { "date": "2026-11-06", "value": 970.94 },
         { "date": "2026-11-09", "value": 979.88 },
         { "date": "2026-11-10", "value": 969.8 },
@@ -338,7 +337,6 @@
       "provider": "mindicador",
       "sourceUrl": "https://mindicador.cl/",
       "points": [
-        { "date": "2026-11-05", "value": 6.42 },
         { "date": "2026-11-06", "value": 6.4 },
         { "date": "2026-11-09", "value": 6.32 },
         { "date": "2026-11-10", "value": 6.33 },
@@ -369,7 +367,6 @@
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "points": [
-        { "date": "2026-11-05", "value": 7353.72998046875 },
         { "date": "2026-11-06", "value": 7376.85986328125 },
         { "date": "2026-11-09", "value": 7549.93994140625 },
         { "date": "2026-11-10", "value": 7520.93017578125 },
@@ -399,7 +396,6 @@
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF",
       "points": [
-        { "date": "2026-11-05", "value": 98.29000091552734 },
         { "date": "2026-11-06", "value": 98.31999969482422 },
         { "date": "2026-11-09", "value": 92.56999969482422 },
         { "date": "2026-11-10", "value": 91.48999786376953 },
@@ -428,27 +424,27 @@
       "id": "usdclp",
       "ok": true,
       "provider": "mindicador",
-      "observations": 22
+      "observations": 21
     },
     {
       "id": "copper",
       "ok": true,
       "provider": "mindicador",
-      "observations": 22
+      "observations": 21
     },
     {
       "id": "sp500",
       "ok": true,
       "provider": "yahoo-public-chart",
-      "observations": 21
+      "observations": 20
     },
     {
       "id": "brent",
       "ok": true,
       "provider": "yahoo-public-chart",
-      "observations": 21
+      "observations": 20
     }
   ],
-  "freshnessCheckedAt": "2026-12-05T09:52:58.835Z",
+  "freshnessCheckedAt": "2026-12-06T09:56:22.671Z",
   "freshnessPolicy": "market-sessions-v3"
 }
