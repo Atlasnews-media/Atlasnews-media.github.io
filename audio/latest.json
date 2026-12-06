@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-05",
-  "title": "ATLAS NEWS — Resumen diario — sábado 5 de diciembre de 2026",
+  "date": "2026-12-06",
+  "title": "ATLAS NEWS — Resumen diario — domingo 6 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-05-resumen-diario.mp3",
-  "durationSeconds": 331.2,
-  "durationLabel": "6 min",
-  "bytes": 3975021,
-  "generatedAt": "2026-12-05T09:53:27.572130+00:00",
+  "path": "/audio/2026-12-06-resumen-diario.mp3",
+  "durationSeconds": 312.5,
+  "durationLabel": "5 min",
+  "bytes": 3749805,
+  "generatedAt": "2026-12-06T09:55:58.512243+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-05-daily-crecimiento-global-amortiguadores",
-    "general": "2026-12-05-daily-crecimiento-global-amortiguadores",
-    "national": "2026-12-05-national-salarios-costos-laborales",
-    "markets": "2026-12-05-markets-tecnologia-breadth-tasas"
+    "international": "2026-12-06-daily-ormuz-retrasa-capacidad-lng",
+    "general": "2026-12-06-daily-ormuz-retrasa-capacidad-lng",
+    "national": "2026-12-06-national-provisiones-hipotecarias-riesgo",
+    "markets": "2026-12-06-markets-gas-qatar-reapertura"
   },
-  "sourceCommit": "32df80d26065a107846c7c2ee165cf0fc3d3904e"
+  "sourceCommit": "08a497e4688475e4e45b162571a48dd61c6a6558"
 }
