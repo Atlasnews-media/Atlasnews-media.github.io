@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-06",
-  "title": "ATLAS NEWS — Resumen diario — domingo 6 de diciembre de 2026",
+  "date": "2026-12-07",
+  "title": "ATLAS NEWS — Resumen diario — lunes 7 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-06-resumen-diario.mp3",
-  "durationSeconds": 312.5,
+  "path": "/audio/2026-12-07-resumen-diario.mp3",
+  "durationSeconds": 313.3,
   "durationLabel": "5 min",
-  "bytes": 3749805,
-  "generatedAt": "2026-12-06T09:55:58.512243+00:00",
+  "bytes": 3760173,
+  "generatedAt": "2026-12-07T09:56:12.539034+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-06-daily-ormuz-retrasa-capacidad-lng",
-    "general": "2026-12-06-daily-ormuz-retrasa-capacidad-lng",
-    "national": "2026-12-06-national-provisiones-hipotecarias-riesgo",
-    "markets": "2026-12-06-markets-gas-qatar-reapertura"
+    "international": "2026-12-07-daily-ciberataque-lg-produccion-global",
+    "general": "2026-12-07-daily-ciberataque-lg-produccion-global",
+    "national": "2026-12-07-national-operaciones-banco-central",
+    "markets": "2026-12-07-markets-petroleo-riesgo-segmentado"
   },
-  "sourceCommit": "08a497e4688475e4e45b162571a48dd61c6a6558"
+  "sourceCommit": "d09da14c0dd31fe3b8a19aa507261d1ac8326310"
 }
