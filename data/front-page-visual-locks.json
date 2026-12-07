@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:52:27.361Z",
+  "updatedAt": "2026-12-07T09:52:29.259Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -2927,6 +2927,30 @@
       "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rare%20earth%20minerals%201.jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "international:2026-12-07-daily-ciberataque-lg-produccion-global": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20War-damaged%20Building%20(BOND%200564).jpg?width=1280",
+      "alt": "Edificio severamente dañado por acciones de guerra.",
+      "source": "Wikimedia Commons / U.S. Army",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20War-damaged%20Building%20(BOND%200564).jpg?width=1280",
+      "author": "Frank Bond",
+      "license": "Dominio público — gobierno federal de EE.UU."
+    },
+    "national:2026-12-07-national-operaciones-banco-central": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20exterior%20edificio%20BCCh%20(26986595731).jpg?width=1280",
+      "alt": "Vista exterior del edificio del Banco Central de Chile en Santiago.",
+      "source": "Wikimedia Commons / Banco Central de Chile",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20exterior%20edificio%20BCCh%20(26986595731).jpg?width=1280",
+      "author": "Banco Central de Chile",
+      "license": "CC0 1.0"
+    },
+    "markets:2026-12-07-markets-petroleo-riesgo-segmentado": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitcoin%20logo.webp?width=1280",
+      "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitcoin%20logo.webp?width=1280",
       "author": "Crédito en ficha de origen",
       "license": "Ver ficha de origen"
     }
