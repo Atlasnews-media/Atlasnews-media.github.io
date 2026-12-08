@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "status": "current",
+  "status": "partial",
   "asOf": "2026-12-07",
-  "fetchedAt": "2026-12-07T09:55:40.845Z",
-  "lastAttemptAt": "2026-12-07T09:55:40.845Z",
+  "fetchedAt": "2026-12-08T00:17:37.952Z",
+  "lastAttemptAt": "2026-12-08T00:17:37.952Z",
   "sourceName": "Mi Indicador (datos públicos de Chile)",
   "sourceUrl": "https://mindicador.cl/",
   "provider": "mindicador",
@@ -14,7 +14,7 @@
       "value": 41488.14,
       "unit": "clp",
       "effectiveDate": "2026-12-07",
-      "status": "current",
+      "status": "stale",
       "previousValue": 41481.24,
       "previousEffectiveDate": "2026-12-06",
       "changePercent": 0.02,
@@ -38,7 +38,7 @@
       "value": 1122.32,
       "unit": "clp",
       "effectiveDate": "2026-12-07",
-      "status": "current",
+      "status": "stale",
       "previousValue": 1109.66,
       "previousEffectiveDate": "2026-12-04",
       "changePercent": 1.14,
@@ -50,7 +50,7 @@
       "value": 72802,
       "unit": "clp-integer",
       "effectiveDate": "2026-12-01",
-      "status": "current",
+      "status": "stale",
       "previousValue": 72440,
       "previousEffectiveDate": "2026-11-01",
       "changePercent": 0.5,
@@ -62,7 +62,7 @@
       "value": 4.5,
       "unit": "percent",
       "effectiveDate": "2026-12-07",
-      "status": "current",
+      "status": "stale",
       "previousValue": 4.5,
       "previousEffectiveDate": "2026-12-04",
       "changePercent": 0,
@@ -81,5 +81,13 @@
       "trend": "up"
     }
   ],
-  "diagnostics": []
+  "diagnostics": [
+    { "code": "uf", "reason": "The operation was aborted due to timeout" },
+    { "code": "euro", "reason": "The operation was aborted due to timeout" },
+    { "code": "utm", "reason": "The operation was aborted due to timeout" },
+    {
+      "code": "tpm",
+      "reason": "https://mindicador.cl/api/tpm respondió con estado 500."
+    }
+  ]
 }
