@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "d09da14c0dd31fe3b8a19aa507261d1ac8326310",
-  "buildCommit": "d09da14c0dd31fe3b8a19aa507261d1ac8326310",
+  "sourceCommit": "4165488eaddc9fc86e5251d2b75205740f86cbc0",
+  "buildCommit": "4165488eaddc9fc86e5251d2b75205740f86cbc0",
   "latestDaily": {
-    "id": "2026-12-07-daily-ciberataque-lg-produccion-global",
+    "id": "2026-12-08-daily-china-superavit-ia-comercio",
     "editionSlot": "morning",
-    "issueNumber": 126,
-    "title": "Un ciberataque detiene las plantas globales de LG Energy Solution",
-    "publishedAt": "2026-12-07T06:49:58-03:00",
-    "cutoffAt": "2026-12-07T06:01:20-03:00"
+    "issueNumber": 127,
+    "title": "El superávit récord de China convierte el auge de la IA en una prueba para el comercio global",
+    "publishedAt": "2026-12-08T06:45:31-03:00",
+    "cutoffAt": "2026-12-08T06:00:29-03:00"
   },
   "latestNational": {
-    "id": "2026-12-07-national-operaciones-banco-central",
+    "id": "2026-12-08-national-inflacion-energia-servicios",
     "editionSlot": "morning",
-    "title": "El Banco Central concentra la semana en renovar coberturas y liquidez",
-    "publishedAt": "2026-12-07T06:49:58-03:00",
-    "cutoffAt": "2026-12-07T06:16:00-03:00"
+    "title": "La inflación de noviembre se concentra en energía, transporte y vivienda",
+    "publishedAt": "2026-12-08T06:45:31-03:00",
+    "cutoffAt": "2026-12-08T06:11:30-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-07-markets-petroleo-riesgo-segmentado",
+    "id": "2026-12-08-markets-cobre-escasez-petroleo-superavit",
     "editionSlot": "morning",
-    "title": "El petróleo revierte la baja, pero el refugio no se generaliza",
-    "publishedAt": "2026-12-07T06:49:58-03:00",
-    "cutoffAt": "2026-12-07T06:17:45-03:00"
+    "title": "El cobre sube por escasez en China mientras el petróleo descuenta superávit",
+    "publishedAt": "2026-12-08T06:45:31-03:00",
+    "cutoffAt": "2026-12-08T06:13:00-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "editionSlot": "morning",
-    "generalId": "2026-12-07-daily-ciberataque-lg-produccion-global",
+    "generalId": "2026-12-08-daily-china-superavit-ia-comercio",
     "generalPublished": true,
-    "nationalId": "2026-12-07-national-operaciones-banco-central",
+    "nationalId": "2026-12-08-national-inflacion-energia-servicios",
     "nationalPublished": true,
-    "marketsId": "2026-12-07-markets-petroleo-riesgo-segmentado",
+    "marketsId": "2026-12-08-markets-cobre-escasez-petroleo-superavit",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,15 +58,15 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 163,
+    "daily": 164,
     "weekly": 4,
-    "national": 156,
-    "markets": 155,
+    "national": 157,
+    "markets": 156,
     "readings": 17,
-    "total": 495
+    "total": 498
   },
   "indicators": {
-    "status": "current",
+    "status": "stale",
     "asOf": "2026-12-07",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }

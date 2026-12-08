@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:52:29.259Z",
+  "updatedAt": "2026-12-08T09:48:34.613Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -2951,6 +2951,30 @@
       "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitcoin%20logo.webp?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "international:2026-12-08-daily-china-superavit-ia-comercio": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Port%20of%20Singapore%20(3777500194).jpg?width=1280",
+      "alt": "Vista elevada del puerto de Singapur con grúas y terminales de contenedores.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Port%20of%20Singapore%20(3777500194).jpg?width=1280",
+      "author": "DearEdward",
+      "license": "CC BY 2.0"
+    },
+    "national:2026-12-08-national-inflacion-energia-servicios": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edificios%20Santiago%20centro.jpg?width=1280",
+      "alt": "Edificios residenciales y urbanos en el centro de Santiago de Chile.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edificios%20Santiago%20centro.jpg?width=1280",
+      "author": "Promeroy",
+      "license": "CC BY-SA 4.0"
+    },
+    "markets:2026-12-08-markets-cobre-escasez-petroleo-superavit": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CP%20FOMC%20Group%207.5x10%2011142022%20DSCF5769%20(52563724010).jpg?width=1280",
+      "alt": "Reserva Federal, FOMC o conducción de la política monetaria de Estados Unidos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CP%20FOMC%20Group%207.5x10%2011142022%20DSCF5769%20(52563724010).jpg?width=1280",
       "author": "Crédito en ficha de origen",
       "license": "Ver ficha de origen"
     }
