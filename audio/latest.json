@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-08",
-  "title": "ATLAS NEWS — Resumen diario — martes 8 de diciembre de 2026",
+  "date": "2026-12-09",
+  "title": "ATLAS NEWS — Resumen diario — miércoles 9 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-08-resumen-diario.mp3",
-  "durationSeconds": 359.9,
-  "durationLabel": "6 min",
-  "bytes": 4318893,
-  "generatedAt": "2026-12-08T09:51:32.235100+00:00",
+  "path": "/audio/2026-12-09-resumen-diario.mp3",
+  "durationSeconds": 322.4,
+  "durationLabel": "5 min",
+  "bytes": 3868749,
+  "generatedAt": "2026-12-09T09:51:37.512142+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-08-daily-china-superavit-ia-comercio",
-    "general": "2026-12-08-daily-china-superavit-ia-comercio",
-    "national": "2026-12-08-national-inflacion-energia-servicios",
-    "markets": "2026-12-08-markets-cobre-escasez-petroleo-superavit"
+    "international": "2026-12-09-daily-china-deuda-local-garantias",
+    "general": "2026-12-09-daily-china-deuda-local-garantias",
+    "national": "2026-12-09-national-credito-empleo",
+    "markets": "2026-12-09-markets-tecnologia-tasas-credito-chino"
   },
-  "sourceCommit": "4165488eaddc9fc86e5251d2b75205740f86cbc0"
+  "sourceCommit": "1cefdbf9fa86bb8cacc3388edbd09a612682b85a"
 }
