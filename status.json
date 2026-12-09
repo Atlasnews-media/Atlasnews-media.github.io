@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "4165488eaddc9fc86e5251d2b75205740f86cbc0",
-  "buildCommit": "4165488eaddc9fc86e5251d2b75205740f86cbc0",
+  "sourceCommit": "1cefdbf9fa86bb8cacc3388edbd09a612682b85a",
+  "buildCommit": "1cefdbf9fa86bb8cacc3388edbd09a612682b85a",
   "latestDaily": {
-    "id": "2026-12-08-daily-china-superavit-ia-comercio",
+    "id": "2026-12-09-daily-china-deuda-local-garantias",
     "editionSlot": "morning",
-    "issueNumber": 127,
-    "title": "El superávit récord de China convierte el auge de la IA en una prueba para el comercio global",
-    "publishedAt": "2026-12-08T06:45:31-03:00",
-    "cutoffAt": "2026-12-08T06:00:29-03:00"
+    "issueNumber": 128,
+    "title": "La crisis inmobiliaria china alcanza el crédito de sus gobiernos locales",
+    "publishedAt": "2026-12-09T06:45:25-03:00",
+    "cutoffAt": "2026-12-09T05:58:41-03:00"
   },
   "latestNational": {
-    "id": "2026-12-08-national-inflacion-energia-servicios",
+    "id": "2026-12-09-national-credito-empleo",
     "editionSlot": "morning",
-    "title": "La inflación de noviembre se concentra en energía, transporte y vivienda",
-    "publishedAt": "2026-12-08T06:45:31-03:00",
-    "cutoffAt": "2026-12-08T06:11:30-03:00"
+    "title": "El crédito acelera por el dólar mientras la contratación sigue débil",
+    "publishedAt": "2026-12-09T06:45:25-03:00",
+    "cutoffAt": "2026-12-09T06:14:00-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-08-markets-cobre-escasez-petroleo-superavit",
+    "id": "2026-12-09-markets-tecnologia-tasas-credito-chino",
     "editionSlot": "morning",
-    "title": "El cobre sube por escasez en China mientras el petróleo descuenta superávit",
-    "publishedAt": "2026-12-08T06:45:31-03:00",
-    "cutoffAt": "2026-12-08T06:13:00-03:00"
+    "title": "Tecnología y crédito chino concentran la cautela antes de la Fed",
+    "publishedAt": "2026-12-09T06:45:25-03:00",
+    "cutoffAt": "2026-12-09T06:17:00-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "editionSlot": "morning",
-    "generalId": "2026-12-08-daily-china-superavit-ia-comercio",
+    "generalId": "2026-12-09-daily-china-deuda-local-garantias",
     "generalPublished": true,
-    "nationalId": "2026-12-08-national-inflacion-energia-servicios",
+    "nationalId": "2026-12-09-national-credito-empleo",
     "nationalPublished": true,
-    "marketsId": "2026-12-08-markets-cobre-escasez-petroleo-superavit",
+    "marketsId": "2026-12-09-markets-tecnologia-tasas-credito-chino",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 164,
+    "daily": 165,
     "weekly": 4,
-    "national": 157,
-    "markets": 156,
+    "national": 158,
+    "markets": 157,
     "readings": 17,
-    "total": 498
+    "total": 501
   },
   "indicators": {
-    "status": "stale",
-    "asOf": "2026-12-07",
+    "status": "current",
+    "asOf": "2026-12-09",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
