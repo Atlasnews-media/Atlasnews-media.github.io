@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "1cefdbf9fa86bb8cacc3388edbd09a612682b85a",
-  "buildCommit": "1cefdbf9fa86bb8cacc3388edbd09a612682b85a",
+  "sourceCommit": "7b20d017ed63a41b6a8d167ad27debc0e090a2f9",
+  "buildCommit": "7b20d017ed63a41b6a8d167ad27debc0e090a2f9",
   "latestDaily": {
-    "id": "2026-12-09-daily-china-deuda-local-garantias",
+    "id": "2026-12-10-daily-bancos-centrales-endurecen-2027",
     "editionSlot": "morning",
-    "issueNumber": 128,
-    "title": "La crisis inmobiliaria china alcanza el crédito de sus gobiernos locales",
-    "publishedAt": "2026-12-09T06:45:25-03:00",
-    "cutoffAt": "2026-12-09T05:58:41-03:00"
+    "issueNumber": 129,
+    "title": "La Fed eleva su senda de tasas para 2027 mientras otros bancos centrales endurecen su política",
+    "publishedAt": "2026-12-10T07:05:52-03:00",
+    "cutoffAt": "2026-12-10T06:09:33-03:00"
   },
   "latestNational": {
-    "id": "2026-12-09-national-credito-empleo",
+    "id": "2026-12-10-national-contribuciones-cobertura",
     "editionSlot": "morning",
-    "title": "El crédito acelera por el dólar mientras la contratación sigue débil",
-    "publishedAt": "2026-12-09T06:45:25-03:00",
-    "cutoffAt": "2026-12-09T06:14:00-03:00"
+    "title": "Exención de contribuciones: el desafío pasa de la ley a la cobertura efectiva",
+    "publishedAt": "2026-12-10T07:05:52-03:00",
+    "cutoffAt": "2026-12-10T06:25:00-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-09-markets-tecnologia-tasas-credito-chino",
+    "id": "2026-12-10-markets-bonos-curva-fed",
     "editionSlot": "morning",
-    "title": "Tecnología y crédito chino concentran la cautela antes de la Fed",
-    "publishedAt": "2026-12-09T06:45:25-03:00",
-    "cutoffAt": "2026-12-09T06:17:00-03:00"
+    "title": "Los bonos repuntan tras la subida de la Fed mientras Wall Street recupera sus pérdidas",
+    "publishedAt": "2026-12-10T07:05:52-03:00",
+    "cutoffAt": "2026-12-10T06:25:00-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "editionSlot": "morning",
-    "generalId": "2026-12-09-daily-china-deuda-local-garantias",
+    "generalId": "2026-12-10-daily-bancos-centrales-endurecen-2027",
     "generalPublished": true,
-    "nationalId": "2026-12-09-national-credito-empleo",
+    "nationalId": "2026-12-10-national-contribuciones-cobertura",
     "nationalPublished": true,
-    "marketsId": "2026-12-09-markets-tecnologia-tasas-credito-chino",
+    "marketsId": "2026-12-10-markets-bonos-curva-fed",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 165,
+    "daily": 166,
     "weekly": 4,
-    "national": 158,
-    "markets": 157,
+    "national": 159,
+    "markets": 158,
     "readings": 17,
-    "total": 501
+    "total": 504
   },
   "indicators": {
     "status": "current",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
