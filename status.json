@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "a028f39d8f92e814240c44042b81117074670483",
-  "buildCommit": "a028f39d8f92e814240c44042b81117074670483",
+  "sourceCommit": "db8e4b1274e729555cdf5c33cac0566bd40207a3",
+  "buildCommit": "db8e4b1274e729555cdf5c33cac0566bd40207a3",
   "latestDaily": {
-    "id": "2026-12-11-daily-tregua-china-estados-unidos-miami",
+    "id": "2026-12-12-daily-ucrania-tregua-festiva-riesgo",
     "editionSlot": "morning",
-    "issueNumber": 130,
-    "title": "Estados Unidos ofrece extender la tregua comercial mientras China busca equilibrar su economía",
-    "publishedAt": "2026-12-12T09:12:02-03:00",
-    "cutoffAt": "2026-12-11T07:53:42-03:00"
+    "issueNumber": 131,
+    "title": "Rusia y Ucrania respaldan pausas festivas, pero la reducción del riesgo económico aún depende de su cumplimiento",
+    "publishedAt": "2026-12-12T12:19:29-03:00",
+    "cutoffAt": "2026-12-12T12:13:00-03:00"
   },
   "latestNational": {
-    "id": "2026-12-11-national-inversion-debilita-expectativas",
+    "id": "2026-12-12-national-prochile-diversificacion-exportadora",
     "editionSlot": "morning",
-    "title": "La inversión arrastra las expectativas de Chile hacia una contracción en 2026",
-    "publishedAt": "2026-12-12T09:12:02-03:00",
-    "cutoffAt": "2026-12-11T07:57:34-03:00"
+    "title": "ProChile busca ampliar la base exportadora con una agenda de nuevos mercados y servicios para 2027",
+    "publishedAt": "2026-12-12T12:19:29-03:00",
+    "cutoffAt": "2026-12-12T12:15:05-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-11-markets-ia-refugio-y-tasas",
+    "id": "2026-12-12-markets-petroleo-rebote-selectivo",
     "editionSlot": "morning",
-    "title": "La venta de acciones tecnológicas se propaga y devuelve demanda a los bonos del Tesoro",
-    "publishedAt": "2026-12-12T09:12:02-03:00",
-    "cutoffAt": "2026-12-11T07:59:10-03:00"
+    "title": "El petróleo cae 6% y las acciones tecnológicas rebotan, pero Wall Street cierra una semana de pérdidas",
+    "publishedAt": "2026-12-12T12:19:29-03:00",
+    "cutoffAt": "2026-12-12T12:16:15-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "editionSlot": "morning",
-    "generalId": "2026-12-11-daily-tregua-china-estados-unidos-miami",
+    "generalId": "2026-12-12-daily-ucrania-tregua-festiva-riesgo",
     "generalPublished": true,
-    "nationalId": "2026-12-11-national-inversion-debilita-expectativas",
+    "nationalId": "2026-12-12-national-prochile-diversificacion-exportadora",
     "nationalPublished": true,
-    "marketsId": "2026-12-11-markets-ia-refugio-y-tasas",
+    "marketsId": "2026-12-12-markets-petroleo-rebote-selectivo",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,12 +58,12 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 167,
+    "daily": 168,
     "weekly": 4,
-    "national": 160,
-    "markets": 159,
+    "national": 161,
+    "markets": 160,
     "readings": 17,
-    "total": 507
+    "total": 510
   },
   "indicators": {
     "status": "current",
