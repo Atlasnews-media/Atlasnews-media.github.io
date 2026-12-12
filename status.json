@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "7b20d017ed63a41b6a8d167ad27debc0e090a2f9",
-  "buildCommit": "adb4ab4500d4a37b0dab2973ac9316cd356775f1",
+  "sourceCommit": "a028f39d8f92e814240c44042b81117074670483",
+  "buildCommit": "a028f39d8f92e814240c44042b81117074670483",
   "latestDaily": {
-    "id": "2026-12-10-daily-bancos-centrales-endurecen-2027",
+    "id": "2026-12-11-daily-tregua-china-estados-unidos-miami",
     "editionSlot": "morning",
-    "issueNumber": 129,
-    "title": "La Fed eleva su senda de tasas para 2027 mientras otros bancos centrales endurecen su política",
-    "publishedAt": "2026-12-10T07:05:52-03:00",
-    "cutoffAt": "2026-12-10T06:09:33-03:00"
+    "issueNumber": 130,
+    "title": "Estados Unidos ofrece extender la tregua comercial mientras China busca equilibrar su economía",
+    "publishedAt": "2026-12-12T09:12:02-03:00",
+    "cutoffAt": "2026-12-11T07:53:42-03:00"
   },
   "latestNational": {
-    "id": "2026-12-10-national-contribuciones-cobertura",
+    "id": "2026-12-11-national-inversion-debilita-expectativas",
     "editionSlot": "morning",
-    "title": "Exención de contribuciones: el desafío pasa de la ley a la cobertura efectiva",
-    "publishedAt": "2026-12-10T07:05:52-03:00",
-    "cutoffAt": "2026-12-10T06:25:00-03:00"
+    "title": "La inversión arrastra las expectativas de Chile hacia una contracción en 2026",
+    "publishedAt": "2026-12-12T09:12:02-03:00",
+    "cutoffAt": "2026-12-11T07:57:34-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-10-markets-bonos-curva-fed",
+    "id": "2026-12-11-markets-ia-refugio-y-tasas",
     "editionSlot": "morning",
-    "title": "Los bonos repuntan tras la subida de la Fed mientras Wall Street recupera sus pérdidas",
-    "publishedAt": "2026-12-10T07:05:52-03:00",
-    "cutoffAt": "2026-12-10T06:25:00-03:00"
+    "title": "La venta de acciones tecnológicas se propaga y devuelve demanda a los bonos del Tesoro",
+    "publishedAt": "2026-12-12T09:12:02-03:00",
+    "cutoffAt": "2026-12-11T07:59:10-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "editionSlot": "morning",
-    "generalId": "2026-12-10-daily-bancos-centrales-endurecen-2027",
+    "generalId": "2026-12-11-daily-tregua-china-estados-unidos-miami",
     "generalPublished": true,
-    "nationalId": "2026-12-10-national-contribuciones-cobertura",
+    "nationalId": "2026-12-11-national-inversion-debilita-expectativas",
     "nationalPublished": true,
-    "marketsId": "2026-12-10-markets-bonos-curva-fed",
+    "marketsId": "2026-12-11-markets-ia-refugio-y-tasas",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,12 +58,12 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 166,
+    "daily": 167,
     "weekly": 4,
-    "national": 159,
-    "markets": 158,
+    "national": 160,
+    "markets": 159,
     "readings": 17,
-    "total": 504
+    "total": 507
   },
   "indicators": {
     "status": "current",
