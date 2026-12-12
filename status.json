@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceCommit": "7b20d017ed63a41b6a8d167ad27debc0e090a2f9",
-  "buildCommit": "7b20d017ed63a41b6a8d167ad27debc0e090a2f9",
+  "buildCommit": "adb4ab4500d4a37b0dab2973ac9316cd356775f1",
   "latestDaily": {
     "id": "2026-12-10-daily-bancos-centrales-endurecen-2027",
     "editionSlot": "morning",
@@ -67,7 +67,7 @@
   },
   "indicators": {
     "status": "current",
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-12",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
