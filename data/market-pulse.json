@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2026-12-12T03:56:01.311Z",
+  "generatedAt": "2026-12-12T15:08:07.216Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -202,9 +202,9 @@
       "id": "brent",
       "label": "Brent",
       "group": "commodities",
-      "value": 82.74,
+      "value": 83.04,
       "unit": "usd-per-barrel",
-      "changePercent": -12.71,
+      "changePercent": -12.4,
       "trend": "down",
       "effectiveAt": "2026-12-11T21:59:33.000Z",
       "provider": "yahoo-public-chart",
@@ -266,11 +266,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 47437,
+      "value": 48103,
       "unit": "usd",
-      "changePercent": 1.94,
+      "changePercent": 5.04,
       "trend": "up",
-      "effectiveAt": "2026-12-12T03:56:01.311Z",
+      "effectiveAt": "2026-12-12T15:08:07.216Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -298,7 +298,7 @@
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2026-12-12T03:56:02.023Z",
+  "historyGeneratedAt": "2026-12-12T15:08:07.896Z",
   "history": [
     {
       "id": "usdclp",
@@ -417,7 +417,7 @@
         { "date": "2026-12-08", "value": 90.75 },
         { "date": "2026-12-09", "value": 89.69999694824219 },
         { "date": "2026-12-10", "value": 90.18000030517578 },
-        { "date": "2026-12-11", "value": 82.73999786376953 }
+        { "date": "2026-12-11", "value": 84.7699966430664 }
       ]
     }
   ],
@@ -447,6 +447,6 @@
       "observations": 21
     }
   ],
-  "freshnessCheckedAt": "2026-12-12T03:56:02.125Z",
+  "freshnessCheckedAt": "2026-12-12T15:08:08.011Z",
   "freshnessPolicy": "market-sessions-v3"
 }
