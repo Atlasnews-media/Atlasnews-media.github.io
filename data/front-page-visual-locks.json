@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T15:22:19.885Z",
+  "updatedAt": "2026-12-14T22:19:42.111Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -3071,6 +3071,30 @@
       "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo%20stock%20exchange.jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "international:2026-12-14-daily-g20-acuerdos-bilaterales-comercio": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NATO%20headquarters%20(Brussels).jpg?width=1280",
+      "alt": "Instituciones internacionales, diplomacia o comercio global.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NATO%20headquarters%20(Brussels).jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "national:2026-12-14-national-inversion-permisos-financiamiento": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Costanera%20Center%20en%20construcci%C3%B3n%20(2008-12-3)%2C%202.jpg?width=1280",
+      "alt": "Construcción del complejo Costanera Center en Santiago.",
+      "source": "Wikimedia Commons / Flickr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Costanera%20Center%20en%20construcci%C3%B3n%20(2008-12-3)%2C%202.jpg?width=1280",
+      "author": "B1mbo",
+      "license": "CC BY-SA 2.0"
+    },
+    "markets:2026-12-14-markets-rebote-selectivo-cobre-curva": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CB%20PC%20032013%2016066%20(8577655358).jpg?width=1280",
+      "alt": "Reserva Federal, FOMC o conducción de la política monetaria de Estados Unidos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CB%20PC%20032013%2016066%20(8577655358).jpg?width=1280",
       "author": "Crédito en ficha de origen",
       "license": "Ver ficha de origen"
     }
