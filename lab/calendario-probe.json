@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T22:18:55.018Z",
+  "checkedAt": "2026-12-15T12:37:17.299Z",
   "biquote": {
     "countriesStatus": 200,
     "countriesError": null,
@@ -12,16 +12,16 @@
   },
   "officialChile": {
     "ine": {
-      "status": null,
-      "error": "fetch failed",
-      "bytes": 0,
-      "foundAgenda2026": false,
+      "status": 200,
+      "error": null,
+      "bytes": 93997,
+      "foundAgenda2026": true,
       "sample": null
     },
     "bancoCentral": {
       "status": 200,
       "error": null,
-      "bytes": 741367,
+      "bytes": 740489,
       "foundCalendar": true,
       "sample": "ístico Indicadores de Coyuntura Semanal (ICS) 7 Encuesta de Operadores Financieros (EOF) post RPM diciembre 7 Índice mensual y trimestral de avisos laborales de Internet (IALI) 12 Encuesta de Expectativas Económicas (EEE) 12 Indicador de Ventas por Estrato (IVE) 14 Encuesta de Crédito Bancario (ECB) 4to trimestre 2025 15 Comercio exterior semanal Posiciones y flujos de no residentes en el mer"
     }
