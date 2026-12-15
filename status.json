@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "a01cd699c03fd4268a6b5cfc1ebfcd37aa926099",
-  "buildCommit": "a01cd699c03fd4268a6b5cfc1ebfcd37aa926099",
+  "sourceCommit": "f8f25dcf56b7240680f95acf0b6c01dd48127ede",
+  "buildCommit": "f8f25dcf56b7240680f95acf0b6c01dd48127ede",
   "latestDaily": {
-    "id": "2026-12-14-daily-g20-acuerdos-bilaterales-comercio",
+    "id": "2026-12-15-daily-china-demanda-inversion-comercio",
     "editionSlot": "morning",
-    "issueNumber": 132,
-    "title": "El G20 abre en Miami con acuerdos bilaterales como prueba para el comercio global",
-    "publishedAt": "2026-12-14T19:14:51-03:00",
-    "cutoffAt": "2026-12-14T07:47:18-03:00"
+    "issueNumber": 133,
+    "title": "China cierra el año con una demanda interna frágil mientras el comercio mundial se fragmenta",
+    "publishedAt": "2026-12-15T09:34:59-03:00",
+    "cutoffAt": "2026-12-15T06:08:20-03:00"
   },
   "latestNational": {
-    "id": "2026-12-14-national-inversion-permisos-financiamiento",
+    "id": "2026-12-15-national-reajuste-empleo-costos",
     "editionSlot": "morning",
-    "title": "La inversión de 2027 tiene una primera prueba en los permisos y el financiamiento",
-    "publishedAt": "2026-12-14T19:14:51-03:00",
-    "cutoffAt": "2026-12-14T07:47:18-03:00"
+    "title": "El reajuste público abre un conflicto por el empleo mientras persisten las barreras a la inversión",
+    "publishedAt": "2026-12-15T09:34:59-03:00",
+    "cutoffAt": "2026-12-15T06:23:13-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-14-markets-rebote-selectivo-cobre-curva",
+    "id": "2026-12-15-markets-ia-liquidez-cobre",
     "editionSlot": "morning",
-    "title": "El rebote tecnológico no arrastra al cobre mientras la curva de tasas se aplana",
-    "publishedAt": "2026-12-14T19:14:51-03:00",
-    "cutoffAt": "2026-12-14T10:45:00-03:00"
+    "title": "La corrección tecnológica alcanza al cobre mientras los bonos y el dólar recuperan demanda",
+    "publishedAt": "2026-12-15T09:34:59-03:00",
+    "cutoffAt": "2026-12-15T06:24:58-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "editionSlot": "morning",
-    "generalId": "2026-12-14-daily-g20-acuerdos-bilaterales-comercio",
+    "generalId": "2026-12-15-daily-china-demanda-inversion-comercio",
     "generalPublished": true,
-    "nationalId": "2026-12-14-national-inversion-permisos-financiamiento",
+    "nationalId": "2026-12-15-national-reajuste-empleo-costos",
     "nationalPublished": true,
-    "marketsId": "2026-12-14-markets-rebote-selectivo-cobre-curva",
+    "marketsId": "2026-12-15-markets-ia-liquidez-cobre",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 169,
+    "daily": 170,
     "weekly": 4,
-    "national": 162,
-    "markets": 161,
+    "national": 163,
+    "markets": 162,
     "readings": 17,
-    "total": 513
+    "total": 516
   },
   "indicators": {
-    "status": "current",
-    "asOf": "2026-12-14",
+    "status": "stale",
+    "asOf": "2026-12-15",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
