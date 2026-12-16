@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "f8f25dcf56b7240680f95acf0b6c01dd48127ede",
-  "buildCommit": "f8f25dcf56b7240680f95acf0b6c01dd48127ede",
+  "sourceCommit": "e0a8b1b2edaf3451cf66eac783379878cc718b0c",
+  "buildCommit": "e0a8b1b2edaf3451cf66eac783379878cc718b0c",
   "latestDaily": {
-    "id": "2026-12-15-daily-china-demanda-inversion-comercio",
+    "id": "2026-12-16-daily-europa-asia-actividad-diverge",
     "editionSlot": "morning",
-    "issueNumber": 133,
-    "title": "China cierra el año con una demanda interna frágil mientras el comercio mundial se fragmenta",
-    "publishedAt": "2026-12-15T09:34:59-03:00",
-    "cutoffAt": "2026-12-15T06:08:20-03:00"
+    "issueNumber": 134,
+    "title": "Europa pierde impulso mientras la industria asiática resiste el ajuste global",
+    "publishedAt": "2026-12-16T16:23:53-03:00",
+    "cutoffAt": "2026-12-16T08:32:51-03:00"
   },
   "latestNational": {
-    "id": "2026-12-15-national-reajuste-empleo-costos",
+    "id": "2026-12-16-national-tasa-inflacion-real-chile",
     "editionSlot": "morning",
-    "title": "El reajuste público abre un conflicto por el empleo mientras persisten las barreras a la inversión",
-    "publishedAt": "2026-12-15T09:34:59-03:00",
-    "cutoffAt": "2026-12-15T06:23:13-03:00"
+    "title": "Chile eleva la tasa ante una inflación más persistente y una demanda debilitada",
+    "publishedAt": "2026-12-16T16:23:53-03:00",
+    "cutoffAt": "2026-12-16T09:02:00-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-15-markets-ia-liquidez-cobre",
+    "id": "2026-12-16-markets-refugio-dolar-selectividad",
     "editionSlot": "morning",
-    "title": "La corrección tecnológica alcanza al cobre mientras los bonos y el dólar recuperan demanda",
-    "publishedAt": "2026-12-15T09:34:59-03:00",
-    "cutoffAt": "2026-12-15T06:24:58-03:00"
+    "title": "El dólar y los bonos ganan terreno mientras la recuperación bursátil pierde amplitud",
+    "publishedAt": "2026-12-16T16:23:53-03:00",
+    "cutoffAt": "2026-12-16T09:02:00-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "editionSlot": "morning",
-    "generalId": "2026-12-15-daily-china-demanda-inversion-comercio",
+    "generalId": "2026-12-16-daily-europa-asia-actividad-diverge",
     "generalPublished": true,
-    "nationalId": "2026-12-15-national-reajuste-empleo-costos",
+    "nationalId": "2026-12-16-national-tasa-inflacion-real-chile",
     "nationalPublished": true,
-    "marketsId": "2026-12-15-markets-ia-liquidez-cobre",
+    "marketsId": "2026-12-16-markets-refugio-dolar-selectividad",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 170,
+    "daily": 171,
     "weekly": 4,
-    "national": 163,
-    "markets": 162,
+    "national": 164,
+    "markets": 163,
     "readings": 17,
-    "total": 516
+    "total": 519
   },
   "indicators": {
     "status": "stale",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
