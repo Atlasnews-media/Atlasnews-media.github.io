@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "e0a8b1b2edaf3451cf66eac783379878cc718b0c",
-  "buildCommit": "e0a8b1b2edaf3451cf66eac783379878cc718b0c",
+  "sourceCommit": "e82cb7299aa45e947e2e66b9e85e9167c7b92cd1",
+  "buildCommit": "e82cb7299aa45e947e2e66b9e85e9167c7b92cd1",
   "latestDaily": {
-    "id": "2026-12-16-daily-europa-asia-actividad-diverge",
+    "id": "2026-12-17-daily-energia-divide-politica-monetaria",
     "editionSlot": "morning",
-    "issueNumber": 134,
-    "title": "Europa pierde impulso mientras la industria asiática resiste el ajuste global",
-    "publishedAt": "2026-12-16T16:23:53-03:00",
-    "cutoffAt": "2026-12-16T08:32:51-03:00"
+    "issueNumber": 135,
+    "title": "El shock energético divide a los bancos centrales y prolonga el riesgo inflacionario",
+    "publishedAt": "2026-12-17T14:13:07-03:00",
+    "cutoffAt": "2026-12-17T13:22:49-03:00"
   },
   "latestNational": {
-    "id": "2026-12-16-national-tasa-inflacion-real-chile",
+    "id": "2026-12-17-national-comercio-advierte-sobreajuste",
     "editionSlot": "morning",
-    "title": "Chile eleva la tasa ante una inflación más persistente y una demanda debilitada",
-    "publishedAt": "2026-12-16T16:23:53-03:00",
-    "cutoffAt": "2026-12-16T09:02:00-03:00"
+    "title": "El comercio advierte que el endurecimiento monetario puede profundizar la debilidad de la demanda",
+    "publishedAt": "2026-12-17T14:13:07-03:00",
+    "cutoffAt": "2026-12-17T13:37:10-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-16-markets-refugio-dolar-selectividad",
+    "id": "2026-12-17-markets-rebote-tecnologico-tasas-altas",
     "editionSlot": "morning",
-    "title": "El dólar y los bonos ganan terreno mientras la recuperación bursátil pierde amplitud",
-    "publishedAt": "2026-12-16T16:23:53-03:00",
-    "cutoffAt": "2026-12-16T09:02:00-03:00"
+    "title": "El rebote tecnológico convive con tasas exigentes y un repunte de las materias primas",
+    "publishedAt": "2026-12-17T14:13:07-03:00",
+    "cutoffAt": "2026-12-17T13:38:40-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "editionSlot": "morning",
-    "generalId": "2026-12-16-daily-europa-asia-actividad-diverge",
+    "generalId": "2026-12-17-daily-energia-divide-politica-monetaria",
     "generalPublished": true,
-    "nationalId": "2026-12-16-national-tasa-inflacion-real-chile",
+    "nationalId": "2026-12-17-national-comercio-advierte-sobreajuste",
     "nationalPublished": true,
-    "marketsId": "2026-12-16-markets-refugio-dolar-selectividad",
+    "marketsId": "2026-12-17-markets-rebote-tecnologico-tasas-altas",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,12 +58,12 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 171,
+    "daily": 172,
     "weekly": 4,
-    "national": 164,
-    "markets": 163,
+    "national": 165,
+    "markets": 164,
     "readings": 17,
-    "total": 519
+    "total": 522
   },
   "indicators": {
     "status": "stale",
