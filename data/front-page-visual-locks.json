@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:16:30.599Z",
+  "updatedAt": "2026-12-18T17:18:15.796Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -3167,6 +3167,30 @@
       "alt": "Reunión de miembros y personal de la Reserva Federal en Washington, D.C.",
       "source": "Wikimedia Commons / Federal Reserve",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20D4A0475%20(13724861975).jpg?width=1280",
+      "author": "Federalreserve",
+      "license": "Dominio público"
+    },
+    "international:2026-12-18-daily-japon-normalizacion-riesgo-global": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eccles%20Building%20(26088200676).jpg?width=1280",
+      "alt": "Entrada principal del edificio Marriner S. Eccles de la Reserva Federal en Washington, D.C.",
+      "source": "Wikimedia Commons / Federal Reserve",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eccles%20Building%20(26088200676).jpg?width=1280",
+      "author": "Federalreserve",
+      "license": "Dominio público"
+    },
+    "national:2026-12-18-national-empleo-nuevo-equipo-economico": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Santiago%2C%20Chile.jpg?width=1280",
+      "alt": "Vista del skyline de Santiago de Chile.",
+      "source": "Wikimedia Commons / Unsplash",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Santiago%2C%20Chile.jpg?width=1280",
+      "author": "Pablo García Saldaña",
+      "license": "CC0 1.0"
+    },
+    "markets:2026-12-18-markets-rebote-tecnologico-tasas-altas": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20D4A2647%20(14242656921).jpg?width=1280",
+      "alt": "Sesión de trabajo de la Reserva Federal vinculada a decisiones de política monetaria.",
+      "source": "Wikimedia Commons / Federal Reserve",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20D4A2647%20(14242656921).jpg?width=1280",
       "author": "Federalreserve",
       "license": "Dominio público"
     }

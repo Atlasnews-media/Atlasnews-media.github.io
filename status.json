@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "e82cb7299aa45e947e2e66b9e85e9167c7b92cd1",
-  "buildCommit": "e82cb7299aa45e947e2e66b9e85e9167c7b92cd1",
+  "sourceCommit": "50c989f5b3e5e9f0b507e6e80d6aab82284be2d5",
+  "buildCommit": "50c989f5b3e5e9f0b507e6e80d6aab82284be2d5",
   "latestDaily": {
-    "id": "2026-12-17-daily-energia-divide-politica-monetaria",
+    "id": "2026-12-18-daily-japon-normalizacion-riesgo-global",
     "editionSlot": "morning",
-    "issueNumber": 135,
-    "title": "El shock energético divide a los bancos centrales y prolonga el riesgo inflacionario",
-    "publishedAt": "2026-12-17T14:13:07-03:00",
-    "cutoffAt": "2026-12-17T13:22:49-03:00"
+    "issueNumber": 136,
+    "title": "Japón concreta su mayor tasa en 31 años mientras persiste el riesgo para el comercio mundial",
+    "publishedAt": "2026-12-18T09:19:41-03:00",
+    "cutoffAt": "2026-12-18T08:45:44-03:00"
   },
   "latestNational": {
-    "id": "2026-12-17-national-comercio-advierte-sobreajuste",
+    "id": "2026-12-18-national-empleo-nuevo-equipo-economico",
     "editionSlot": "morning",
-    "title": "El comercio advierte que el endurecimiento monetario puede profundizar la debilidad de la demanda",
-    "publishedAt": "2026-12-17T14:13:07-03:00",
-    "cutoffAt": "2026-12-17T13:37:10-03:00"
+    "title": "Chile renueva su equipo económico con el empleo como prueba inmediata",
+    "publishedAt": "2026-12-18T09:19:41-03:00",
+    "cutoffAt": "2026-12-18T09:06:39-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-17-markets-rebote-tecnologico-tasas-altas",
+    "id": "2026-12-18-markets-rebote-tecnologico-tasas-altas",
     "editionSlot": "morning",
-    "title": "El rebote tecnológico convive con tasas exigentes y un repunte de las materias primas",
-    "publishedAt": "2026-12-17T14:13:07-03:00",
-    "cutoffAt": "2026-12-17T13:38:40-03:00"
+    "title": "El rebote tecnológico enfrenta su primera prueba mientras el costo del capital sigue elevado",
+    "publishedAt": "2026-12-18T09:19:41-03:00",
+    "cutoffAt": "2026-12-18T09:08:40-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "editionSlot": "morning",
-    "generalId": "2026-12-17-daily-energia-divide-politica-monetaria",
+    "generalId": "2026-12-18-daily-japon-normalizacion-riesgo-global",
     "generalPublished": true,
-    "nationalId": "2026-12-17-national-comercio-advierte-sobreajuste",
+    "nationalId": "2026-12-18-national-empleo-nuevo-equipo-economico",
     "nationalPublished": true,
-    "marketsId": "2026-12-17-markets-rebote-tecnologico-tasas-altas",
+    "marketsId": "2026-12-18-markets-rebote-tecnologico-tasas-altas",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 172,
+    "daily": 173,
     "weekly": 4,
-    "national": 165,
-    "markets": 164,
+    "national": 166,
+    "markets": 165,
     "readings": 17,
-    "total": 522
+    "total": 525
   },
   "indicators": {
     "status": "stale",
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-18",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
