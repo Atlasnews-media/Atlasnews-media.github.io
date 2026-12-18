@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "status": "current",
-  "asOf": "2026-12-17",
-  "fetchedAt": "2026-12-18T00:31:47.960Z",
-  "lastAttemptAt": "2026-12-18T00:31:47.960Z",
+  "status": "partial",
+  "asOf": "2026-12-18",
+  "fetchedAt": "2026-12-18T16:35:56.564Z",
+  "lastAttemptAt": "2026-12-18T16:35:56.564Z",
   "sourceName": "Mi Indicador (datos públicos de Chile)",
   "sourceUrl": "https://mindicador.cl/",
   "provider": "mindicador",
@@ -14,7 +14,7 @@
       "value": 41566.06,
       "unit": "clp",
       "effectiveDate": "2026-12-17",
-      "status": "current",
+      "status": "stale",
       "previousValue": 41558.04,
       "previousEffectiveDate": "2026-12-16",
       "changePercent": 0.02,
@@ -26,7 +26,7 @@
       "value": 1009.79,
       "unit": "clp",
       "effectiveDate": "2026-12-17",
-      "status": "current",
+      "status": "stale",
       "previousValue": 1023.86,
       "previousEffectiveDate": "2026-12-16",
       "changePercent": -1.37,
@@ -35,14 +35,14 @@
     {
       "code": "euro",
       "label": "Euro",
-      "value": 1077.68,
+      "value": 1084.96,
       "unit": "clp",
-      "effectiveDate": "2026-12-17",
+      "effectiveDate": "2026-12-18",
       "status": "current",
-      "previousValue": 1102.58,
-      "previousEffectiveDate": "2026-12-16",
-      "changePercent": -2.26,
-      "trend": "down"
+      "previousValue": 1077.68,
+      "previousEffectiveDate": "2026-12-17",
+      "changePercent": 0.68,
+      "trend": "up"
     },
     {
       "code": "utm",
@@ -50,7 +50,7 @@
       "value": 72802,
       "unit": "clp-integer",
       "effectiveDate": "2026-12-01",
-      "status": "current",
+      "status": "stale",
       "previousValue": 72440,
       "previousEffectiveDate": "2026-11-01",
       "changePercent": 0.5,
@@ -62,7 +62,7 @@
       "value": 4.75,
       "unit": "percent",
       "effectiveDate": "2026-12-17",
-      "status": "current",
+      "status": "stale",
       "previousValue": 4.75,
       "previousEffectiveDate": "2026-12-16",
       "changePercent": 0,
@@ -74,12 +74,18 @@
       "value": 5.24,
       "unit": "usd-per-pound",
       "effectiveDate": "2026-12-17",
-      "status": "current",
+      "status": "stale",
       "previousValue": 5.26,
       "previousEffectiveDate": "2026-12-16",
       "changePercent": -0.38,
       "trend": "down"
     }
   ],
-  "diagnostics": []
+  "diagnostics": [
+    { "code": "uf", "reason": "The operation was aborted due to timeout" },
+    { "code": "dolar", "reason": "fetch failed" },
+    { "code": "utm", "reason": "The operation was aborted due to timeout" },
+    { "code": "tpm", "reason": "fetch failed" },
+    { "code": "cobre", "reason": "fetch failed" }
+  ]
 }
