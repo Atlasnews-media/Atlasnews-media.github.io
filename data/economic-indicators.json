@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "status": "current",
+  "status": "partial",
   "asOf": "2026-12-22",
-  "fetchedAt": "2026-12-23T02:56:13.642Z",
-  "lastAttemptAt": "2026-12-23T02:56:13.642Z",
+  "fetchedAt": "2026-12-23T17:42:49.795Z",
+  "lastAttemptAt": "2026-12-23T17:42:49.795Z",
   "sourceName": "Mi Indicador (datos públicos de Chile)",
   "sourceUrl": "https://mindicador.cl/",
   "provider": "mindicador",
@@ -14,7 +14,7 @@
       "value": 41606.18,
       "unit": "clp",
       "effectiveDate": "2026-12-22",
-      "status": "current",
+      "status": "stale",
       "previousValue": 41598.15,
       "previousEffectiveDate": "2026-12-21",
       "changePercent": 0.02,
@@ -26,7 +26,7 @@
       "value": 1005.62,
       "unit": "clp",
       "effectiveDate": "2026-12-22",
-      "status": "current",
+      "status": "stale",
       "previousValue": 1013.92,
       "previousEffectiveDate": "2026-12-21",
       "changePercent": -0.82,
@@ -38,7 +38,7 @@
       "value": 1075.64,
       "unit": "clp",
       "effectiveDate": "2026-12-22",
-      "status": "current",
+      "status": "stale",
       "previousValue": 1083.48,
       "previousEffectiveDate": "2026-12-21",
       "changePercent": -0.72,
@@ -62,7 +62,7 @@
       "value": 4.75,
       "unit": "percent",
       "effectiveDate": "2026-12-22",
-      "status": "current",
+      "status": "stale",
       "previousValue": 4.75,
       "previousEffectiveDate": "2026-12-21",
       "changePercent": 0,
@@ -74,12 +74,18 @@
       "value": 5.4,
       "unit": "usd-per-pound",
       "effectiveDate": "2026-12-22",
-      "status": "current",
+      "status": "stale",
       "previousValue": 5.42,
       "previousEffectiveDate": "2026-12-21",
       "changePercent": -0.37,
       "trend": "down"
     }
   ],
-  "diagnostics": []
+  "diagnostics": [
+    { "code": "uf", "reason": "The operation was aborted due to timeout" },
+    { "code": "dolar", "reason": "The operation was aborted due to timeout" },
+    { "code": "euro", "reason": "The operation was aborted due to timeout" },
+    { "code": "tpm", "reason": "The operation was aborted due to timeout" },
+    { "code": "cobre", "reason": "The operation was aborted due to timeout" }
+  ]
 }
