@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2026-12-23T22:12:59.735Z",
+  "generatedAt": "2026-12-24T02:36:20.811Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -125,7 +125,7 @@
       "unit": "points",
       "changePercent": 4.01,
       "trend": "up",
-      "effectiveAt": "2026-12-23T22:12:55.000Z",
+      "effectiveAt": "2026-12-23T22:15:59.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
       "status": "current",
@@ -202,27 +202,27 @@
       "id": "brent",
       "label": "Brent",
       "group": "commodities",
-      "value": 88.3,
+      "value": 88.4,
       "unit": "usd-per-barrel",
-      "changePercent": 4.15,
+      "changePercent": 4.27,
       "trend": "up",
-      "effectiveAt": "2026-12-23T21:59:58.000Z",
+      "effectiveAt": "2026-12-24T02:24:45.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF",
       "status": "current",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "current"
     },
     {
       "id": "gold",
       "label": "Oro",
       "group": "commodities",
-      "value": 3641.4,
+      "value": 3639,
       "unit": "usd-per-ounce",
-      "changePercent": -1.31,
+      "changePercent": -1.37,
       "trend": "down",
-      "effectiveAt": "2026-12-23T21:59:59.000Z",
+      "effectiveAt": "2026-12-24T02:26:13.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF",
       "status": "current",
@@ -266,11 +266,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 47152,
+      "value": 47190,
       "unit": "usd",
-      "changePercent": -2.54,
-      "trend": "down",
-      "effectiveAt": "2026-12-23T22:12:59.735Z",
+      "changePercent": 1,
+      "trend": "up",
+      "effectiveAt": "2026-12-24T02:36:20.811Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -298,7 +298,7 @@
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2026-12-23T22:13:00.821Z",
+  "historyGeneratedAt": "2026-12-24T02:36:21.349Z",
   "history": [
     {
       "id": "usdclp",
@@ -388,7 +388,7 @@
         { "date": "2026-12-17", "value": 7196.60009765625 },
         { "date": "2026-12-18", "value": 7301.330078125 },
         { "date": "2026-12-21", "value": 7349.16015625 },
-        { "date": "2026-12-22", "value": 0 },
+        { "date": "2026-12-22", "value": 7318.06982421875 },
         { "date": "2026-12-23", "value": 7378.43994140625 }
       ]
     },
@@ -420,7 +420,7 @@
         { "date": "2026-12-18", "value": 90.0199966430664 },
         { "date": "2026-12-21", "value": 90.61000061035156 },
         { "date": "2026-12-22", "value": 93.9000015258789 },
-        { "date": "2026-12-23", "value": 88.30000305175781 }
+        { "date": "2026-12-23", "value": 88.4000015258789 }
       ]
     }
   ],
@@ -450,6 +450,6 @@
       "observations": 22
     }
   ],
-  "freshnessCheckedAt": "2026-12-23T22:13:00.970Z",
+  "freshnessCheckedAt": "2026-12-24T02:36:21.453Z",
   "freshnessPolicy": "market-sessions-v3"
 }
