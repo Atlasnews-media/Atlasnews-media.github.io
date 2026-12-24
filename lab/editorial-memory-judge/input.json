@@ -2,7 +2,7 @@
   "schema_version": 1,
   "experiment_id": "EXP-011",
   "mode": "LAB_ONLY",
-  "generated_at": "2026-12-23T17:38:11.118Z",
+  "generated_at": "2026-12-24T17:27:55.550Z",
   "source": {
     "repository": "Atlasnews-media/ATLAS_NEWS_V2",
     "source_ref": "main",
@@ -454,7 +454,7 @@
   "retrieval": [
     {
       "candidate_id": "CAND-734c4994542586bf",
-      "retrieved_at": "2026-12-23T17:38:11.118Z",
+      "retrieved_at": "2026-12-24T17:27:55.550Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
@@ -3508,7 +3508,7 @@
     },
     {
       "candidate_id": "CAND-23281a520eadea08",
-      "retrieved_at": "2026-12-23T17:38:11.118Z",
+      "retrieved_at": "2026-12-24T17:27:55.550Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
@@ -6562,7 +6562,7 @@
     },
     {
       "candidate_id": "CAND-baa58e17f47d9b3c",
-      "retrieved_at": "2026-12-23T17:38:11.118Z",
+      "retrieved_at": "2026-12-24T17:27:55.550Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
