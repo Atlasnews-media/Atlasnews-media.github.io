@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2026-12-24T22:08:21.160Z",
+  "generatedAt": "2026-12-25T02:33:07.931Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -209,10 +209,11 @@
       "effectiveAt": "2026-12-24T18:43:37.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF",
-      "status": "current",
+      "status": "delayed",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "delayed",
+      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
     },
     {
       "id": "gold",
@@ -266,11 +267,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 48714,
+      "value": 49477,
       "unit": "usd",
-      "changePercent": 3.44,
+      "changePercent": 4.91,
       "trend": "up",
-      "effectiveAt": "2026-12-24T22:08:21.160Z",
+      "effectiveAt": "2026-12-25T02:33:07.931Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -295,10 +296,16 @@
       "ok": true,
       "delayed": true,
       "warning": "Último cierre verificado: 2026-12-23; no corresponde a la sesión actual"
+    },
+    {
+      "id": "brent-freshness",
+      "ok": true,
+      "delayed": true,
+      "warning": "último dato disponible; no es una cotización en tiempo real"
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2026-12-24T22:08:22.301Z",
+  "historyGeneratedAt": "2026-12-25T02:33:08.721Z",
   "history": [
     {
       "id": "usdclp",
@@ -449,6 +456,6 @@
       "observations": 21
     }
   ],
-  "freshnessCheckedAt": "2026-12-24T22:08:22.416Z",
+  "freshnessCheckedAt": "2026-12-25T02:33:08.873Z",
   "freshnessPolicy": "market-sessions-v3"
 }
