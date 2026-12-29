@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2026-12-28T21:20:01.639Z",
+  "generatedAt": "2026-12-29T02:46:37.335Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -109,7 +109,7 @@
       "unit": "points",
       "changePercent": 4.99,
       "trend": "up",
-      "effectiveAt": "2026-12-28T21:19:59.000Z",
+      "effectiveAt": "2026-12-28T21:36:52.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "status": "current",
@@ -125,7 +125,7 @@
       "unit": "points",
       "changePercent": 6.37,
       "trend": "up",
-      "effectiveAt": "2026-12-28T21:19:57.000Z",
+      "effectiveAt": "2026-12-28T22:15:59.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
       "status": "current",
@@ -141,7 +141,7 @@
       "unit": "points",
       "changePercent": 3.04,
       "trend": "up",
-      "effectiveAt": "2026-12-28T21:19:59.000Z",
+      "effectiveAt": "2026-12-28T21:36:55.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI",
       "status": "current",
@@ -193,21 +193,20 @@
       "effectiveAt": "2026-12-28T19:59:53.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX",
-      "status": "delayed",
+      "status": "current",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "delayed",
-      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
+      "freshnessState": "closed"
     },
     {
       "id": "brent",
       "label": "Brent",
       "group": "commodities",
-      "value": 88.15,
+      "value": 88.89,
       "unit": "usd-per-barrel",
-      "changePercent": 2.29,
+      "changePercent": 3.14,
       "trend": "up",
-      "effectiveAt": "2026-12-28T21:03:22.000Z",
+      "effectiveAt": "2026-12-29T02:36:11.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF",
       "status": "current",
@@ -219,17 +218,17 @@
       "id": "gold",
       "label": "Oro",
       "group": "commodities",
-      "value": 3606.9,
+      "value": 3619.9,
       "unit": "usd-per-ounce",
-      "changePercent": -0.88,
+      "changePercent": -0.52,
       "trend": "down",
-      "effectiveAt": "2026-12-28T21:09:59.000Z",
+      "effectiveAt": "2026-12-29T02:36:20.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF",
       "status": "current",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "current"
+      "freshnessState": "closed"
     },
     {
       "id": "eurusd",
@@ -267,11 +266,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 48731,
+      "value": 48957,
       "unit": "usd",
-      "changePercent": -2.16,
-      "trend": "down",
-      "effectiveAt": "2026-12-28T21:20:01.639Z",
+      "changePercent": 0.84,
+      "trend": "up",
+      "effectiveAt": "2026-12-29T02:46:37.335Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -296,16 +295,10 @@
       "ok": true,
       "delayed": true,
       "warning": "Último cierre verificado: 2026-12-24; no corresponde a la sesión actual"
-    },
-    {
-      "id": "ust10y-freshness",
-      "ok": true,
-      "delayed": true,
-      "warning": "último dato disponible; no es una cotización en tiempo real"
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2026-12-28T21:20:10.442Z",
+  "historyGeneratedAt": "2026-12-29T02:46:38.313Z",
   "history": [
     {
       "id": "usdclp",
@@ -418,7 +411,7 @@
         { "date": "2026-12-22", "value": 93.9000015258789 },
         { "date": "2026-12-23", "value": 90.6500015258789 },
         { "date": "2026-12-24", "value": 90.80000305175781 },
-        { "date": "2026-12-28", "value": 88.1500015258789 }
+        { "date": "2026-12-28", "value": 88.88999938964844 }
       ]
     }
   ],
@@ -448,6 +441,6 @@
       "observations": 20
     }
   ],
-  "freshnessCheckedAt": "2026-12-28T21:20:10.555Z",
+  "freshnessCheckedAt": "2026-12-29T02:46:38.404Z",
   "freshnessPolicy": "market-sessions-v3"
 }
