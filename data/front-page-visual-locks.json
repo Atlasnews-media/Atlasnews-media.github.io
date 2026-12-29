@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:42:58.473Z",
+  "updatedAt": "2026-12-29T09:35:30.884Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -3215,6 +3215,30 @@
       "alt": "Tecnología, semiconductores, centros de datos, inteligencia artificial e infraestructura digital.",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TSMC%20factory%20in%20Taichung's%20Central%20Taiwan%20Science%20Park.jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "markets:2026-12-29-markets-dispersion-riesgo-energia": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Containers%2C%20Port%20of%20Rotterdam%20(9703431992).jpg?width=1280",
+      "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Containers%2C%20Port%20of%20Rotterdam%20(9703431992).jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "national:2026-12-29-national-los-bronces-continuidad-minera": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chile%20copper%20mine.JPG?width=1280",
+      "alt": "Vista aérea de una mina de cobre en Chile.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chile%20copper%20mine.JPG?width=1280",
+      "author": "Sebastian Kawa, Tomasz Kawa",
+      "license": "CC BY-SA 3.0"
+    },
+    "international:2026-12-29-daily-industria-global-crecimiento-desigual": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/200mm%20Wafer%20Fertigungslinie.JPG?width=1280",
+      "alt": "Tecnología, semiconductores, centros de datos, inteligencia artificial e infraestructura digital.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/200mm%20Wafer%20Fertigungslinie.JPG?width=1280",
       "author": "Crédito en ficha de origen",
       "license": "Ver ficha de origen"
     }

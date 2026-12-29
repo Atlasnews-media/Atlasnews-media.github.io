@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "8814a0135f33aba047361cab3dcf924141dc9692",
-  "buildCommit": "8814a0135f33aba047361cab3dcf924141dc9692",
+  "sourceCommit": "b5d5619a43ecdf6cb9622cac4e8885b1b79872c8",
+  "buildCommit": "b5d5619a43ecdf6cb9622cac4e8885b1b79872c8",
   "latestDaily": {
-    "id": "2026-12-28-daily-fragmentacion-tecnologica-comercio",
+    "id": "2026-12-29-daily-industria-global-crecimiento-desigual",
     "editionSlot": "morning",
-    "issueNumber": 137,
-    "title": "La tregua comercial no elimina el riesgo de fragmentación tecnológica",
-    "publishedAt": "2026-12-28T23:40:11-03:00",
-    "cutoffAt": "2026-12-28T23:07:38-03:00"
+    "issueNumber": 138,
+    "title": "El auge tecnológico convive con un crecimiento industrial desigual",
+    "publishedAt": "2026-12-29T06:31:34-03:00",
+    "cutoffAt": "2026-12-29T06:01:58-03:00"
   },
   "latestNational": {
-    "id": "2026-12-28-national-pagos-inmediatos-comercio",
+    "id": "2026-12-29-national-los-bronces-continuidad-minera",
     "editionSlot": "morning",
-    "title": "El Banco Central propone abrir los pagos a comercios mediante transferencias",
-    "publishedAt": "2026-12-28T23:40:14-03:00",
-    "cutoffAt": "2026-12-28T23:15:48-03:00"
+    "title": "Los Bronces prolonga la suspensión y pone el foco en la continuidad productiva",
+    "publishedAt": "2026-12-29T06:31:35-03:00",
+    "cutoffAt": "2026-12-29T06:11:17-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-28-markets-cautela-bursatil-rendimientos",
+    "id": "2026-12-29-markets-dispersion-riesgo-energia",
     "editionSlot": "morning",
-    "title": "La cautela bursátil de fin de año convive con rendimientos de bonos elevados",
-    "publishedAt": "2026-12-28T23:40:15-03:00",
-    "cutoffAt": "2026-12-28T23:17:03-03:00"
+    "title": "Las bolsas divergen mientras petróleo y dólar conservan una prima de incertidumbre",
+    "publishedAt": "2026-12-29T06:31:36-03:00",
+    "cutoffAt": "2026-12-29T06:12:29-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "editionSlot": "morning",
-    "generalId": "2026-12-28-daily-fragmentacion-tecnologica-comercio",
+    "generalId": "2026-12-29-daily-industria-global-crecimiento-desigual",
     "generalPublished": true,
-    "nationalId": "2026-12-28-national-pagos-inmediatos-comercio",
+    "nationalId": "2026-12-29-national-los-bronces-continuidad-minera",
     "nationalPublished": true,
-    "marketsId": "2026-12-28-markets-cautela-bursatil-rendimientos",
+    "marketsId": "2026-12-29-markets-dispersion-riesgo-energia",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 174,
+    "daily": 175,
     "weekly": 4,
-    "national": 167,
-    "markets": 166,
+    "national": 168,
+    "markets": 167,
     "readings": 17,
-    "total": 528
+    "total": 531
   },
   "indicators": {
     "status": "current",
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
