@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "50c989f5b3e5e9f0b507e6e80d6aab82284be2d5",
-  "buildCommit": "50c989f5b3e5e9f0b507e6e80d6aab82284be2d5",
+  "sourceCommit": "8814a0135f33aba047361cab3dcf924141dc9692",
+  "buildCommit": "8814a0135f33aba047361cab3dcf924141dc9692",
   "latestDaily": {
-    "id": "2026-12-18-daily-japon-normalizacion-riesgo-global",
+    "id": "2026-12-28-daily-fragmentacion-tecnologica-comercio",
     "editionSlot": "morning",
-    "issueNumber": 136,
-    "title": "Japón concreta su mayor tasa en 31 años mientras persiste el riesgo para el comercio mundial",
-    "publishedAt": "2026-12-18T09:19:41-03:00",
-    "cutoffAt": "2026-12-18T08:45:44-03:00"
+    "issueNumber": 137,
+    "title": "La tregua comercial no elimina el riesgo de fragmentación tecnológica",
+    "publishedAt": "2026-12-28T23:40:11-03:00",
+    "cutoffAt": "2026-12-28T23:07:38-03:00"
   },
   "latestNational": {
-    "id": "2026-12-18-national-empleo-nuevo-equipo-economico",
+    "id": "2026-12-28-national-pagos-inmediatos-comercio",
     "editionSlot": "morning",
-    "title": "Chile renueva su equipo económico con el empleo como prueba inmediata",
-    "publishedAt": "2026-12-18T09:19:41-03:00",
-    "cutoffAt": "2026-12-18T09:06:39-03:00"
+    "title": "El Banco Central propone abrir los pagos a comercios mediante transferencias",
+    "publishedAt": "2026-12-28T23:40:14-03:00",
+    "cutoffAt": "2026-12-28T23:15:48-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-18-markets-rebote-tecnologico-tasas-altas",
+    "id": "2026-12-28-markets-cautela-bursatil-rendimientos",
     "editionSlot": "morning",
-    "title": "El rebote tecnológico enfrenta su primera prueba mientras el costo del capital sigue elevado",
-    "publishedAt": "2026-12-18T09:19:41-03:00",
-    "cutoffAt": "2026-12-18T09:08:40-03:00"
+    "title": "La cautela bursátil de fin de año convive con rendimientos de bonos elevados",
+    "publishedAt": "2026-12-28T23:40:15-03:00",
+    "cutoffAt": "2026-12-28T23:17:03-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-18",
+    "date": "2026-12-28",
     "editionSlot": "morning",
-    "generalId": "2026-12-18-daily-japon-normalizacion-riesgo-global",
+    "generalId": "2026-12-28-daily-fragmentacion-tecnologica-comercio",
     "generalPublished": true,
-    "nationalId": "2026-12-18-national-empleo-nuevo-equipo-economico",
+    "nationalId": "2026-12-28-national-pagos-inmediatos-comercio",
     "nationalPublished": true,
-    "marketsId": "2026-12-18-markets-rebote-tecnologico-tasas-altas",
+    "marketsId": "2026-12-28-markets-cautela-bursatil-rendimientos",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 173,
+    "daily": 174,
     "weekly": 4,
-    "national": 166,
-    "markets": 165,
+    "national": 167,
+    "markets": 166,
     "readings": 17,
-    "total": 525
+    "total": 528
   },
   "indicators": {
-    "status": "stale",
-    "asOf": "2026-12-18",
+    "status": "current",
+    "asOf": "2026-12-28",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
