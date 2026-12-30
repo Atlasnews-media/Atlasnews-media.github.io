@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:42:28.435Z",
+  "updatedAt": "2026-12-30T09:39:49.192Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -3241,6 +3241,30 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/200mm%20Wafer%20Fertigungslinie.JPG?width=1280",
       "author": "Crédito en ficha de origen",
       "license": "Ver ficha de origen"
+    },
+    "markets:2026-12-30-markets-curva-tasas-tecnologia": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%20Stock%20Exchange%2C%20Wall%20Street.jpg?width=1280",
+      "alt": "Bolsa de Nueva York, Wall Street o actividad del mercado accionario.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%20Stock%20Exchange%2C%20Wall%20Street.jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "national:2026-12-30-national-credito-comercial-consumo": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Siembra%20con%20bueyes%20Puerto%20Saavedra.jpg?width=1280",
+      "alt": "Actividad económica real en Chile: consumo, agricultura, energía, infraestructura y recursos naturales.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Siembra%20con%20bueyes%20Puerto%20Saavedra.jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "international:2026-12-30-daily-china-credito-demanda-global": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai%20skyline%20Pudong.jpg?width=1280",
+      "alt": "Skyline financiero de Pudong en Shanghái, China.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai%20skyline%20Pudong.jpg?width=1280",
+      "author": "Ernest Jourdier",
+      "license": "CC BY 4.0"
     }
   }
 }

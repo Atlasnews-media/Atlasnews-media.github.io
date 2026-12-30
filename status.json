@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "b5d5619a43ecdf6cb9622cac4e8885b1b79872c8",
-  "buildCommit": "c2f4a101f640870f0efbdafc9222df33af6760db",
+  "sourceCommit": "de0ac9e3c6def56ed34412a4841f55d7ddcda882",
+  "buildCommit": "de0ac9e3c6def56ed34412a4841f55d7ddcda882",
   "latestDaily": {
-    "id": "2026-12-29-daily-industria-global-crecimiento-desigual",
+    "id": "2026-12-30-daily-china-credito-demanda-global",
     "editionSlot": "morning",
-    "issueNumber": 138,
-    "title": "El auge tecnológico convive con un crecimiento industrial desigual",
-    "publishedAt": "2026-12-29T06:31:34-03:00",
-    "cutoffAt": "2026-12-29T06:01:58-03:00"
+    "issueNumber": 139,
+    "title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
+    "publishedAt": "2026-12-30T06:35:56-03:00",
+    "cutoffAt": "2026-12-30T06:06:31-03:00"
   },
   "latestNational": {
-    "id": "2026-12-29-national-los-bronces-continuidad-minera",
+    "id": "2026-12-30-national-credito-comercial-consumo",
     "editionSlot": "morning",
-    "title": "Los Bronces prolonga la suspensión y pone el foco en la continuidad productiva",
-    "publishedAt": "2026-12-29T06:31:35-03:00",
-    "cutoffAt": "2026-12-29T06:11:17-03:00"
+    "title": "El crédito comercial acelera, pero el consumo sigue rezagado",
+    "publishedAt": "2026-12-30T06:35:58-03:00",
+    "cutoffAt": "2026-12-30T06:15:58-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-29-markets-dispersion-riesgo-energia",
+    "id": "2026-12-30-markets-curva-tasas-tecnologia",
     "editionSlot": "morning",
-    "title": "Las bolsas divergen mientras petróleo y dólar conservan una prima de incertidumbre",
-    "publishedAt": "2026-12-29T06:31:36-03:00",
-    "cutoffAt": "2026-12-29T06:12:29-03:00"
+    "title": "La curva estadounidense se empina y las tecnológicas pierden terreno",
+    "publishedAt": "2026-12-30T06:36:00-03:00",
+    "cutoffAt": "2026-12-30T06:16:56-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "editionSlot": "morning",
-    "generalId": "2026-12-29-daily-industria-global-crecimiento-desigual",
+    "generalId": "2026-12-30-daily-china-credito-demanda-global",
     "generalPublished": true,
-    "nationalId": "2026-12-29-national-los-bronces-continuidad-minera",
+    "nationalId": "2026-12-30-national-credito-comercial-consumo",
     "nationalPublished": true,
-    "marketsId": "2026-12-29-markets-dispersion-riesgo-energia",
+    "marketsId": "2026-12-30-markets-curva-tasas-tecnologia",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 175,
+    "daily": 176,
     "weekly": 4,
-    "national": 168,
-    "markets": 167,
+    "national": 169,
+    "markets": 168,
     "readings": 17,
-    "total": 531
+    "total": 534
   },
   "indicators": {
     "status": "current",
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
