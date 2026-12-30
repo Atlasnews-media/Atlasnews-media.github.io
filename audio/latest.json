@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-29",
-  "title": "ATLAS NEWS — Resumen diario — martes 29 de diciembre de 2026",
+  "date": "2026-12-30",
+  "title": "ATLAS NEWS — Resumen diario — miércoles 30 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-29-resumen-diario.mp3",
-  "durationSeconds": 317.3,
+  "path": "/audio/2026-12-30-resumen-diario.mp3",
+  "durationSeconds": 313.8,
   "durationLabel": "5 min",
-  "bytes": 3807405,
-  "generatedAt": "2026-12-29T10:45:51.243730+00:00",
+  "bytes": 3765933,
+  "generatedAt": "2026-12-30T09:43:30.165858+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-29-daily-industria-global-crecimiento-desigual",
-    "general": "2026-12-29-daily-industria-global-crecimiento-desigual",
-    "national": "2026-12-29-national-los-bronces-continuidad-minera",
-    "markets": "2026-12-29-markets-dispersion-riesgo-energia"
+    "international": "2026-12-30-daily-china-credito-demanda-global",
+    "general": "2026-12-30-daily-china-credito-demanda-global",
+    "national": "2026-12-30-national-credito-comercial-consumo",
+    "markets": "2026-12-30-markets-curva-tasas-tecnologia"
   },
-  "sourceCommit": "c2f4a101f640870f0efbdafc9222df33af6760db"
+  "sourceCommit": "de0ac9e3c6def56ed34412a4841f55d7ddcda882"
 }
