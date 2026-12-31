@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2026-12-31T03:53:25.231Z",
+  "generatedAt": "2026-12-31T09:37:29.049Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -57,11 +57,11 @@
       "id": "uf",
       "label": "UF",
       "group": "chile",
-      "value": 41670.46,
+      "value": 41678.5,
       "unit": "clp",
       "changePercent": 0.02,
       "trend": "up",
-      "effectiveAt": "2026-12-30T12:00:00-03:00",
+      "effectiveAt": "2026-12-31T12:00:00-03:00",
       "provider": "mindicador",
       "sourceUrl": "https://mindicador.cl/",
       "status": "current",
@@ -157,13 +157,13 @@
       "unit": "points",
       "changePercent": 5.04,
       "trend": "up",
-      "effectiveAt": "2026-12-30T17:00:00.000Z",
+      "effectiveAt": "2026-12-31T09:22:15.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ESTOXX50E",
       "status": "current",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "current"
     },
     {
       "id": "ipsa",
@@ -202,28 +202,27 @@
       "id": "brent",
       "label": "Brent",
       "group": "commodities",
-      "value": 86.97,
+      "value": 88.89,
       "unit": "usd-per-barrel",
-      "changePercent": -3.39,
+      "changePercent": -1.9,
       "trend": "down",
-      "effectiveAt": "2026-12-31T03:04:33.000Z",
+      "effectiveAt": "2026-12-31T09:04:36.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF",
-      "status": "delayed",
+      "status": "current",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "delayed",
-      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
+      "freshnessState": "current"
     },
     {
       "id": "gold",
       "label": "Oro",
       "group": "commodities",
-      "value": 3580.3,
+      "value": 3575.3,
       "unit": "usd-per-ounce",
-      "changePercent": -2.65,
+      "changePercent": -1.67,
       "trend": "down",
-      "effectiveAt": "2026-12-31T03:04:58.000Z",
+      "effectiveAt": "2026-12-31T09:04:57.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF",
       "status": "current",
@@ -267,11 +266,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 51062,
+      "value": 50828,
       "unit": "usd",
-      "changePercent": 6.46,
+      "changePercent": 4.48,
       "trend": "up",
-      "effectiveAt": "2026-12-31T03:53:25.231Z",
+      "effectiveAt": "2026-12-31T09:37:29.049Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -296,16 +295,10 @@
       "ok": true,
       "delayed": true,
       "warning": "Último cierre verificado: 2026-12-30; no corresponde a la sesión actual"
-    },
-    {
-      "id": "brent-freshness",
-      "ok": true,
-      "delayed": true,
-      "warning": "último dato disponible; no es una cotización en tiempo real"
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2026-12-31T03:53:26.126Z",
+  "historyGeneratedAt": "2026-12-31T09:37:30.373Z",
   "history": [
     {
       "id": "usdclp",
@@ -423,7 +416,7 @@
         { "date": "2026-12-28", "value": 90.1500015258789 },
         { "date": "2026-12-29", "value": 89.37000274658203 },
         { "date": "2026-12-30", "value": 87.02999877929688 },
-        { "date": "2026-12-31", "value": 86.97000122070312 }
+        { "date": "2026-12-31", "value": 88.88999938964844 }
       ]
     }
   ],
@@ -453,6 +446,6 @@
       "observations": 22
     }
   ],
-  "freshnessCheckedAt": "2026-12-31T03:53:26.239Z",
+  "freshnessCheckedAt": "2026-12-31T09:37:30.518Z",
   "freshnessPolicy": "market-sessions-v3"
 }
