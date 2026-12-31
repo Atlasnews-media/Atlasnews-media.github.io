@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-30",
-  "title": "ATLAS NEWS — Resumen diario — miércoles 30 de diciembre de 2026",
+  "date": "2026-12-31",
+  "title": "ATLAS NEWS — Resumen diario — jueves 31 de diciembre de 2026",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-30-resumen-diario.mp3",
-  "durationSeconds": 313.8,
-  "durationLabel": "5 min",
-  "bytes": 3765933,
-  "generatedAt": "2026-12-30T09:43:30.165858+00:00",
+  "path": "/audio/2026-12-31-resumen-diario.mp3",
+  "durationSeconds": 335.3,
+  "durationLabel": "6 min",
+  "bytes": 4023693,
+  "generatedAt": "2026-12-31T09:37:19.851215+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-30-daily-china-credito-demanda-global",
-    "general": "2026-12-30-daily-china-credito-demanda-global",
-    "national": "2026-12-30-national-credito-comercial-consumo",
-    "markets": "2026-12-30-markets-curva-tasas-tecnologia"
+    "international": "2026-12-31-daily-barreras-comerciales-industria",
+    "general": "2026-12-31-daily-barreras-comerciales-industria",
+    "national": "2026-12-31-national-empleo-informalidad",
+    "markets": "2026-12-31-markets-divergencia-cierres-crudo"
   },
-  "sourceCommit": "de0ac9e3c6def56ed34412a4841f55d7ddcda882"
+  "sourceCommit": "f2d6ddccdefe4208dd09248c3888eff4fcb4d394"
 }
