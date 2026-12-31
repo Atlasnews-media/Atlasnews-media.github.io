@@ -2,12 +2,12 @@
   "schema_version": 1,
   "experiment_id": "EXP-011",
   "mode": "LAB_ONLY",
-  "generated_at": "2026-12-30T18:07:43.026Z",
+  "generated_at": "2026-12-31T18:16:13.883Z",
   "source": {
     "repository": "Atlasnews-media/ATLAS_NEWS_V2",
     "source_ref": "main",
-    "source_commit": "de0ac9e3c6def56ed34412a4841f55d7ddcda882",
-    "editorial_date": "2026-12-30"
+    "source_commit": "f2d6ddccdefe4208dd09248c3888eff4fcb4d394",
+    "editorial_date": "2026-12-31"
   },
   "skill_snapshot": {
     "name": "atlas-editorial-memory",
@@ -74,341 +74,704 @@
   ],
   "candidates": [
     {
-      "record_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md",
-      "candidate_id": "CAND-4795c63b9ceffdbe",
+      "record_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md",
+      "candidate_id": "CAND-3d0e699882b1adf5",
       "lineage_id": null,
-      "editorial_date": "2026-12-30",
+      "editorial_date": "2026-12-31",
       "section": "general",
       "publication_state": "published",
-      "published_title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
-      "published_summary": "Pekín prolonga los subsidios al crédito y adelanta recursos para modernización y consumo. La actividad de servicios en Texas se desacelera, la Fed prepara sus actas y Argentina define nuevas vías de financiación.",
-      "published_at": "2026-12-30T06:35:56-03:00",
-      "cutoff_at": "2026-12-30T06:06:31-03:00",
+      "published_title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
+      "published_summary": "Estados Unidos aplicará aranceles al cobre refinado, China muestra una recuperación industrial incompleta y Brasil busca una respuesta a las restricciones europeas. Las actas de la Fed refuerzan la cautela monetaria.",
+      "published_at": "2026-12-31T06:30:16-03:00",
+      "cutoff_at": "2026-12-31T06:00:15-03:00",
       "tags": [
-        "economia-global",
-        "credito",
-        "china",
+        "comercio-internacional",
+        "cobre",
+        "industria",
         "politica-monetaria"
       ],
       "sources": [
         {
-          "name": "Consejo de Estado de China — subsidios al crédito",
-          "url": "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html"
+          "name": "Casa Blanca — proclamación sobre cobre refinado, 30 de diciembre",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
         },
         {
-          "name": "Comisión Nacional de Desarrollo y Reforma de China — primeros fondos de 2027",
-          "url": "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html"
+          "name": "Casa Blanca — ficha informativa del cobre",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
         },
         {
-          "name": "Reserva Federal de Dallas — encuesta de servicios de diciembre",
-          "url": "https://www.dallasfed.org/research/surveys/tssos/2026/2612"
+          "name": "Oficina Nacional de Estadísticas de China — PMI de diciembre",
+          "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
         },
         {
-          "name": "Reserva Federal — agenda de diciembre",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+          "name": "Reserva Federal — actas de diciembre publicadas el 30",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
         },
         {
-          "name": "Reserva Federal — decisión monetaria del 9 de diciembre",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          "name": "Ministerio de Agricultura de Brasil — reciprocidad económica",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-"
         },
         {
-          "name": "Boletín Oficial de Argentina — Resolución 2274/2026",
-          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229"
-        },
-        {
-          "name": "Reuters — petróleo e inventarios",
-          "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+          "name": "Casa Blanca — proclamación AGOA",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
         }
       ],
       "related_entities": [],
       "claims": [
         {
-          "claim_id": "CAND-4795c63b9ceffdbe-CLM-01",
-          "statement": "Cuatro programas reducen el costo del crédito para empresas, equipamiento, servicios y consumo.",
+          "claim_id": "CAND-3d0e699882b1adf5-CLM-01",
+          "statement": "El arancel será de 15% durante 2027 y de 30% desde 2028, sujeto a posteriores modificaciones.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "China extiende el subsidio financiero hasta fines de 2027",
-            "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+            "label": "Estados Unidos grava el cobre refinado desde enero",
+            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
           },
           "sources": [
-            "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
-            "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
-            "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
-            "https://www.federalreserve.gov/newsevents/2026-december.htm",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-            "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-4795c63b9ceffdbe-CLM-02",
-          "statement": "La primera asignación de fondos de 2027 suma 89.000 millones de yuanes entre modernización y recambio de bienes.",
+          "claim_id": "CAND-3d0e699882b1adf5-CLM-02",
+          "statement": "El PMI industrial sube a 49,5 en diciembre, mientras los pedidos nuevos caen a 49,3.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Pekín adelanta recursos para inversión y consumo",
-            "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+            "label": "La producción china mejora, pero los pedidos retroceden",
+            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
           },
           "sources": [
-            "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
-            "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
-            "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
-            "https://www.federalreserve.gov/newsevents/2026-december.htm",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-            "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-4795c63b9ceffdbe-CLM-03",
-          "statement": "La encuesta de diciembre muestra ingresos aún en expansión y una recuperación del indicador de empleo.",
+          "claim_id": "CAND-3d0e699882b1adf5-CLM-03",
+          "statement": "Las actas de diciembre muestran preocupación por la amplitud y persistencia de las presiones inflacionarias.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Los servicios de Texas pierden algo de impulso",
-            "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+            "label": "La Fed anticipa que podrían ser necesarias más alzas",
+            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
           },
           "sources": [
-            "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
-            "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
-            "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
-            "https://www.federalreserve.gov/newsevents/2026-december.htm",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-            "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-4795c63b9ceffdbe-CLM-04",
-          "statement": "El mercado espera conocer los argumentos de la decisión de diciembre, que llevó la tasa al rango de 4% a 4,25%.",
+          "claim_id": "CAND-3d0e699882b1adf5-CLM-04",
+          "statement": "Dos ministerios solicitaron iniciar el procedimiento para posibles contramedidas provisionales; todavía no se aplican.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "La Fed publicará las actas de su última subida",
-            "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+            "label": "Brasil abre una vía de respuesta comercial ante Europa",
+            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
           },
           "sources": [
-            "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
-            "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
-            "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
-            "https://www.federalreserve.gov/newsevents/2026-december.htm",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-            "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-4795c63b9ceffdbe-CLM-05",
-          "statement": "La norma establece una vía individual de US$500.000 y otra mediante un bono específico de US$1 millón.",
+          "claim_id": "CAND-3d0e699882b1adf5-CLM-05",
+          "statement": "Una proclamación retira a ambos países del programa AGOA desde el 1 de enero de 2027.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Argentina define el aporte para ciudadanía por inversión",
-            "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+            "label": "Sudáfrica y Ruanda pierden preferencias estadounidenses",
+            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
           },
           "sources": [
-            "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
-            "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
-            "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
-            "https://www.federalreserve.gov/newsevents/2026-december.htm",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-            "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         }
       ],
-      "content_hash_sha256": "63caac942da766ba1a108668069c71e4c30ea526709330b00debdb91fe4c2c66",
-      "published_body_markdown": "## Hecho central\n\nEl cierre del año muestra dos respuestas distintas al mismo problema: cómo sostener el crecimiento sin perder el control de las finanzas. China prepara una política de demanda más activa en 2027. Estados Unidos llega a enero con dinero más caro y con señales regionales de actividad que no avanzan al mismo ritmo que la contratación.\n\nEl 29 de diciembre Pekín anunció la prórroga de cuatro programas de subsidios a los intereses de préstamos hasta fines del próximo año. Además, la Comisión Nacional de Desarrollo y Reforma comunicó la asignación inicial de 49.000 millones de yuanes destinados a renovar equipamiento y otros 40.000 millones para incentivar el recambio de bienes de consumo. No se trata de gasto ya ejecutado: los fondos constituyen recursos asignados para proyectos y programas que deberán materializarse.\n\nEl enfoque busca atender una dificultad distinta de la concentración industrial en tecnología observada en la edición anterior. Ahora el énfasis está en ampliar la demanda de hogares y empresas. La eficacia será observable en el consumo efectivo, la inversión privada y la capacidad de financiación de empresas con ingresos menos dinámicos.\n\n## En una mirada\n\n- China prolonga los subsidios al crédito hasta diciembre de 2027.\n- Los primeros fondos asignados a dos programas de renovación suman 89.000 millones de yuanes.\n- La encuesta de servicios de Texas muestra una expansión más moderada de los ingresos y un avance del empleo.\n- La Fed divulgará hoy el detalle de las deliberaciones de diciembre.\n- Argentina establece condiciones financieras para las solicitudes de ciudadanía por inversión.\n\n## Por qué importa\n\nEl impulso chino puede aliviar restricciones de acceso al crédito sin exigir una reducción generalizada de las tasas de interés. Su efecto sobre las importaciones dependerá de la composición de la demanda: renovar maquinaria o vehículos tiene consecuencias distintas de financiar servicios domésticos. La selección de proyectos y su rentabilidad determinarán si el apoyo se traduce en nueva inversión o simplemente adelanta compras que habrían ocurrido de todos modos.\n\nEn Estados Unidos, la información de Dallas publicada el martes describe un avance de los ingresos de servicios más lento, aunque el indicador de empleo mejoró. Es una medición regional, no una estimación del conjunto de la economía estadounidense. La combinación ilustra el reto de interpretar datos parciales cuando la política monetaria se encuentra en una fase restrictiva.\n\n## Mercados globales\n\nLa atención internacional se concentra en las actas de la Reserva Federal previstas para esta tarde. La decisión del 9 de diciembre ya elevó el rango objetivo a 4%-4,25%; las actas pueden ayudar a entender cómo ponderó el comité las señales de actividad y los riesgos de inflación. No contienen necesariamente una decisión sobre la próxima reunión.\n\nEn América Latina, Argentina publicó las condiciones para considerar una inversión elegible dentro de su programa de ciudadanía. La resolución prevé, entre las alternativas individuales, un aporte al Tesoro de US$500.000 o la adquisición de deuda especialmente emitida por un mínimo de US$1 millón, con vencimiento a siete años y sin intereses. La obtención de ciudadanía sigue sujeta a evaluación y no se deriva automáticamente de la inversión.\n\n## Chile\n\nSi el incentivo chino se convierte en demanda adicional de bienes durables, equipamiento y construcción, podría mejorar las perspectivas para proveedores internacionales de metales. El canal es especialmente relevante para una economía exportadora de cobre. Sin embargo, financiar actividades de servicios locales no produce necesariamente el mismo efecto sobre las importaciones.\n\nLa política estadounidense influye por otra vía: el rendimiento requerido para financiar empresas y Estados, así como la valoración de las monedas emergentes. La evolución conjunta de ambos factores será más importante que la lectura aislada de un anuncio de estímulo.\n\n## Tasas, monedas y commodities\n\nEl riesgo energético sigue presente, aunque la reacción del petróleo al comienzo de la jornada del miércoles fue descendente. Reuters relacionó esa evolución con indicios de acumulación de inventarios de crudo en Estados Unidos y la reacción contenida del mercado a nuevas tensiones en Medio Oriente. La información de inventarios procedente del sector privado aún debe contrastarse con la publicación oficial.\n\nLa coexistencia de incertidumbre energética y tasas restrictivas significa que una corrección puntual del petróleo no basta para concluir que ha desaparecido la presión sobre los precios.\n\n## Qué observar\n\n- La aplicación de los programas chinos a partir de enero y su efecto en pedidos industriales y consumo.\n- Las actas de la Fed a las 14:00 de Nueva York, 16:00 de Santiago.\n- Los datos oficiales de inventarios de energía y la continuidad del suministro internacional.\n- Las normas de implementación y el flujo efectivo de fondos de la iniciativa argentina."
+      "content_hash_sha256": "3fba12806c7ab5ece6e4f05c7bbb4ca6acb1eb46e82c94e45cef458708812e04",
+      "published_body_markdown": "## Hecho central\n\nEl último día de 2026 encuentra a la economía mundial ante un aumento de las barreras comerciales y una recuperación industrial que aún no es uniforme. Washington formalizó el miércoles un arancel adicional al cobre refinado: 15% durante 2027 y 30% a partir de 2028, salvo modificaciones posteriores. La administración estadounidense argumenta que busca acelerar su capacidad de refinación y reducir su dependencia de importaciones.\n\nLa medida distingue el metal refinado de otras categorías de productos de cobre ya sujetas a regulaciones anteriores. También autoriza negociaciones con socios comerciales. Por tanto, la aplicación efectiva depende de las partidas aduaneras y de eventuales acuerdos; no equivale a un impuesto uniforme sobre toda la producción minera mundial.\n\nEn Asia, la encuesta industrial oficial de China para diciembre, difundida este jueves, muestra una mejoría limitada: el indicador manufacturero pasó de 49,4 a 49,5, todavía por debajo del umbral de expansión de 50. El índice de producción avanzó a 51,2, pero el de pedidos nuevos descendió a 49,3. La recuperación de la oferta no se traduce automáticamente en una demanda más fuerte.\n\n## En una mirada\n\n- Estados Unidos aplicará un arancel al cobre refinado desde enero.\n- La producción manufacturera china crece mientras la demanda medida por pedidos sigue débil.\n- Las actas de la Reserva Federal muestran una disposición a continuar el ajuste si las condiciones lo requieren.\n- Brasil solicitó iniciar el procedimiento de reciprocidad económica frente a restricciones europeas.\n- Sudáfrica y Ruanda dejarán de beneficiarse del programa preferencial AGOA desde enero.\n\n## Por qué importa\n\nLas nuevas medidas de acceso a mercados pueden alterar los itinerarios de abastecimiento aunque no reduzcan la extracción mundial de minerales. La expansión de capacidad industrial requiere tiempo, mientras los impuestos pueden afectar de inmediato el costo de importación. Para los fabricantes, gana importancia la ubicación de sus proveedores y el tratamiento de cada producto en aduanas. La encuesta china ofrece un contrapeso: si los pedidos no acompañan a la producción, el estímulo interno anunciado recientemente deberá probar su capacidad para sostener la demanda efectiva.\n\n## Mercados globales\n\nBrasil confirmó el 29 de diciembre una solicitud conjunta de sus ministerios de Relaciones Exteriores y Agricultura para evaluar medidas temporales de respuesta frente a la Unión Europea por las restricciones a las exportaciones brasileñas de aves y miel. Se trata de la apertura de un procedimiento, no de contramedidas ya vigentes. La disputa revela que la existencia de un acuerdo comercial no elimina los conflictos de acceso sectorial.\n\nEn África, la proclamación estadounidense del 30 de diciembre termina la condición de Sudáfrica y Ruanda como beneficiarios del programa AGOA desde el 1 de enero. El programa general conserva su marco de preferencias hasta fines de 2028 para países elegibles. Las consecuencias concretas dependerán de los productos y de la capacidad de los exportadores afectados para adaptar sus destinos comerciales.\n\n## Chile\n\nPara Chile, el arancel al cobre refinado puede repercutir a través de las condiciones de acceso a Estados Unidos, las primas regionales y la eventual redistribución de embarques. No se deduce de la norma que todo el cobre chileno pagará necesariamente la misma tarifa: la clasificación del producto y cualquier tratamiento comercial aplicable deberán comprobarse. La evolución de los pedidos industriales chinos es otro canal relevante para la demanda internacional de metales.\n\n## Tasas, monedas y commodities\n\nLas actas de la Reserva Federal, divulgadas el miércoles, añaden información a su decisión del 9 de diciembre. Casi todos los participantes consideraron probable que se requieran aumentos adicionales de la tasa bajo sus escenarios centrales. La inquietud se relaciona con una inflación persistente, costos energéticos, aranceles y la inversión en centros de datos. No es una subida aprobada para enero: la decisión dependerá de los datos y la evaluación de riesgos.\n\nEl contraste entre restricciones comerciales y demanda industrial desigual aumenta la necesidad de distinguir el costo local de los metales de sus referencias internacionales. Una prima de importación en un mercado no implica por sí sola una subida equivalente del precio mundial.\n\n## Qué observar\n\n- La entrada en vigor de las partidas aduaneras del cobre refinado y posibles acuerdos comerciales específicos.\n- Los pedidos manufactureros chinos y la ejecución de sus programas de apoyo al consumo.\n- El avance formal del procedimiento brasileño y las respuestas regulatorias de la Unión Europea.\n- Los cambios en el acceso preferencial de los exportadores africanos a Estados Unidos.\n- Los próximos datos estadounidenses de inflación y empleo antes de la reunión de la Fed del 26 y 27 de enero."
     },
     {
-      "record_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md",
-      "candidate_id": "CAND-f971984850c3843c",
+      "record_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md",
+      "candidate_id": "CAND-0d9d283b04b84c06",
       "lineage_id": null,
-      "editorial_date": "2026-12-30",
+      "editorial_date": "2026-12-31",
       "section": "markets",
       "publication_state": "published",
-      "published_title": "La curva estadounidense se empina y las tecnológicas pierden terreno",
-      "published_summary": "El martes Wall Street cerró a la baja mientras aumentaron las rentabilidades de los bonos largos. Asia ofrece señales mixtas el miércoles, el crudo cede y el dólar presiona al peso chileno.",
-      "published_at": "2026-12-30T06:36:00-03:00",
-      "cutoff_at": "2026-12-30T06:16:56-03:00",
+      "published_title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
+      "published_summary": "El cierre del 30 de diciembre mostró retrocesos en las bolsas estadounidenses y avances en Chile y Europa. La curva de bonos se movió de manera desigual y las cifras oficiales de inventarios aportan contexto al precio del crudo.",
+      "published_at": "2026-12-31T06:30:16-03:00",
+      "cutoff_at": "2026-12-31T06:11:58-03:00",
       "tags": [
-        "mercados",
-        "renta-fija",
-        "divisas",
-        "tecnologia"
+        "renta-variable",
+        "bonos",
+        "petroleo",
+        "chile"
       ],
       "sources": [
         {
-          "name": "Tesoro de Estados Unidos — curva diaria de rendimientos",
-          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve"
+          "name": "Departamento del Tesoro de Estados Unidos — curva oficial de diciembre",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
         },
         {
-          "name": "Associated Press — cierre bursátil del 29 de diciembre",
-          "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531"
+          "name": "Associated Press — cierre del 30 de diciembre",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
         },
         {
-          "name": "Reuters — cierre de Wall Street",
-          "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+          "name": "Diario Financiero — última rueda de la bolsa chilena",
+          "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd"
         },
         {
-          "name": "Reuters — mercados asiáticos del 30 de diciembre",
-          "url": "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134"
+          "name": "EIA — inventarios semanales de petróleo",
+          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
         },
         {
-          "name": "Reuters — evolución del petróleo del 30 de diciembre",
-          "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+          "name": "Reuters — evolución de mercados al cierre del miércoles",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
         },
         {
-          "name": "La Tercera — dólar y cobre durante el 29 de diciembre",
-          "url": "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+          "name": "Wall Street Journal — movimiento del petróleo del jueves",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
         }
       ],
       "related_entities": [],
       "claims": [
         {
-          "claim_id": "CAND-f971984850c3843c-CLM-01",
-          "statement": "El rendimiento oficial del Treasury a diez años subió tres puntos base al 5,07% el martes.",
+          "claim_id": "CAND-0d9d283b04b84c06-CLM-01",
+          "statement": "Wall Street retrocedió el miércoles mientras Chile concluyó con avances su última rueda de 2026.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Bonos largos",
-            "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+            "label": "Bolsas divergentes",
+            "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
           },
           "sources": [
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
-            "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-            "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-            "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
-            "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+            "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+            "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-f971984850c3843c-CLM-02",
-          "statement": "El Nasdaq perdió 0,6% en el cierre del martes, frente al descenso de 0,3% del S&P 500.",
+          "claim_id": "CAND-0d9d283b04b84c06-CLM-02",
+          "statement": "La referencia oficial a dos años cayó dos puntos base; la de treinta años subió uno.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Tecnología cede",
-            "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+            "label": "Curva no uniforme",
+            "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
           },
           "sources": [
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
-            "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-            "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-            "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
-            "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+            "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+            "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-f971984850c3843c-CLM-03",
-          "statement": "El dólar avanzó en Chile durante el martes y la menor liquidez de fin de año amplifica la cautela.",
+          "claim_id": "CAND-0d9d283b04b84c06-CLM-03",
+          "statement": "Los inventarios comerciales estadounidenses crecieron casi cinco millones de barriles y el crudo volvió a repuntar el jueves.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Peso bajo presión",
-            "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+            "label": "Crudo volátil",
+            "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
           },
           "sources": [
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
-            "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-            "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-            "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
-            "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
-            "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+            "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+            "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         }
       ],
-      "content_hash_sha256": "e4aaf0f6f51d26defd4437d5cc0d82e62a631b2e2e3c67d7a43feaa078072e4d",
-      "published_body_markdown": "## Desarrollo\n\nLas tasas de largo plazo volvieron a ganar protagonismo en el cierre estadounidense del martes 29 de diciembre. La curva publicada por el Tesoro situó el rendimiento a diez años en 5,07%, frente a 5,04% el lunes. El plazo de dos años se mantuvo en 4,85%, de modo que la diferencia entre ambos vencimientos pasó de diecinueve a veintidós puntos base. No todos los tramos de renta fija reaccionaron de igual manera.\n\nLa renta variable estadounidense también mostró diferencias internas: el S&P 500 cedió 0,3%, el Nasdaq retrocedió 0,6% y el Dow Jones perdió 0,1% al cierre del martes, según Associated Press. La debilidad fue más visible en las grandes compañías tecnológicas; Reuters destacó que las acciones del sector energético avanzaron pese al descenso del crudo. La combinación indica que el mercado no se movió simplemente en bloque.\n\nEn la sesión asiática del miércoles, los reportes de Reuters de primera hora mostraban avances en Japón y Hong Kong y pérdidas en Corea del Sur. Son observaciones de negociación y no deben confundirse con los cierres definitivos. Los futuros estadounidenses cotizaban con pequeños avances en ese mismo reporte, una señal insuficiente todavía para afirmar una reversión de la jornada anterior.\n\nEn materias primas, a las 07:20 UTC del miércoles (04:20 Santiago), Reuters informó un descenso del Brent de 1,4% y del WTI de 1,2%. La magnitud de esos cambios contrastó con la persistencia de incertidumbre energética. En Chile, la prensa local registró un dólar al alza hacia el cierre del martes y un comportamiento débil del cobre en la sesión; no se dispone todavía del cierre de este miércoles.\n\n## Implicancias y riesgos\n\nLa ampliación de la distancia entre tasas largas y cortas importa para el costo de financiar proyectos y para valorar acciones de crecimiento. Si los rendimientos largos aumentan aunque los cortos no cambien, atribuir todo el movimiento a una próxima decisión de la Fed sería excesivo. Las expectativas de inflación, oferta de deuda y primas por mantener bonos de plazo extendido también pueden intervenir.\n\nPara los mercados emergentes, los mayores rendimientos estadounidenses elevan la competencia por el capital. Eso puede dificultar una recuperación cambiaria aun si determinadas materias primas mejoran. En el caso del peso chileno, el cobre y la tasa estadounidense pueden enviar señales contrapuestas.\n\nLa baja negociación habitual del cierre de año puede amplificar las oscilaciones. Por ese motivo, los movimientos de hoy deben evaluarse junto con su persistencia al retornar volúmenes normales en enero. La evidencia disponible no permite atribuir una intención definitiva a los inversores ni anticipar los próximos movimientos de los bancos centrales.\n\n## Qué observar\n\n- Si, tras las actas de la Fed, el tramo de diez años amplía o devuelve su avance.\n- La participación de sectores no tecnológicos en un eventual rebote bursátil.\n- Las cifras oficiales de inventarios y la respuesta del petróleo a nueva información sobre oferta.\n- La apertura cambiaria chilena y la relación entre cobre, dólar y rendimientos externos."
+      "content_hash_sha256": "19013f9e6465f769f75584f440a5d51f33b7a5a15e154c3abaf77bbe6cde0541",
+      "published_body_markdown": "## Desarrollo\n\nLa sesión estadounidense del miércoles 30 de diciembre terminó con pérdidas generalizadas en renta variable. Las acciones tecnológicas estuvieron entre las más presionadas. El resultado no fue uniforme por región: la bolsa europea cerró con un avance moderado y el mercado chileno terminó en positivo la última jornada bursátil del año, según Diario Financiero. La plaza local permanece cerrada este jueves por feriado bancario, mientras Estados Unidos aún tiene una sesión pendiente.\n\nEn deuda soberana, los datos diarios del Tesoro estadounidense muestran un ajuste desigual: la referencia a dos años pasó de 4,85% el martes a 4,83% el miércoles; a diez años descendió de 5,07% a 5,06%; a treinta años subió desde 5,46% hasta 5,47%. La diferencia entre diez y dos años se amplió de 22 a 23 puntos base. Se trata de tasas oficiales interpoladas al cierre de referencia, no cotizaciones en tiempo real ni de movimientos idénticos en todos los bonos.\n\nLa dispersión de los vencimientos ayuda a interpretar la caída de las acciones sin atribuirla exclusivamente a una subida de las tasas del día. La preocupación por el valor de las inversiones tecnológicas y el costo futuro del capital persiste, aunque algunos rendimientos hayan cedido en la última rueda.\n\n## Implicancias y riesgos\n\nEn materias primas, la Administración de Información Energética de Estados Unidos publicó el miércoles las existencias para la semana terminada el 25 de diciembre. Las reservas comerciales de crudo pasaron de 423,3 a 428,3 millones de barriles, un aumento cercano a cinco millones. Las de destilados también subieron, mientras las de gasolina disminuyeron. La caída del crudo durante el miércoles coincidió con este incremento de inventarios; no demuestra una mejora duradera de la disponibilidad energética mundial.\n\nAl comienzo de la sesión internacional de este jueves, el petróleo volvió a avanzar según The Wall Street Journal ante nueva incertidumbre geopolítica. Es un movimiento intradiario y no un cierre. La combinación de una oferta física más holgada en el corto plazo y una prima de riesgo cambiante puede generar oscilaciones rápidas. El oro, por su parte, retrocedió el miércoles en un contexto de fortaleza de la moneda estadounidense, según Reuters.\n\nLa diferencia entre rentabilidad de activos chilenos expresada en pesos y en dólares sigue siendo importante: el avance anual de la bolsa local en moneda nacional fue modesto, mientras que la depreciación del peso erosionó el resultado medido en dólares, de acuerdo con Diario Financiero. Ni ese cálculo ni las variaciones de índices incorporan necesariamente todos los dividendos, impuestos y costos de una inversión individual.\n\n## Qué observar\n\n- La formación de precios en la última sesión estadounidense, recordando que la liquidez suele alterarse en jornadas de cierre de año.\n- Si los rendimientos largos convergen con los cortos o se mantiene la dispersión de la curva al reiniciarse el mercado.\n- La nueva publicación de inventarios de la EIA, prevista para el 6 de enero, y la evolución de la oferta física de petróleo.\n- El próximo cierre efectivo chileno; no interpretar el último dato del miércoles como una cotización del jueves."
     },
     {
-      "record_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md",
-      "candidate_id": "CAND-bd1060d82ceb85a8",
+      "record_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md",
+      "candidate_id": "CAND-c123d035d8052fc8",
       "lineage_id": null,
-      "editorial_date": "2026-12-30",
+      "editorial_date": "2026-12-31",
       "section": "national",
       "publication_state": "published",
-      "published_title": "El crédito comercial acelera, pero el consumo sigue rezagado",
-      "published_summary": "La CMF informó que las colocaciones bancarias crecieron 3,25% real anual en noviembre. El impulso empresarial no se extiende al crédito de consumo y la mora de vivienda exige una lectura más cautelosa.",
-      "published_at": "2026-12-30T06:35:58-03:00",
-      "cutoff_at": "2026-12-30T06:15:58-03:00",
+      "published_title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
+      "published_summary": "El informe del INE del 30 de diciembre sitúa el desempleo en 9,7% para septiembre-noviembre. Una nueva metodología de informalidad modifica la medición, pero no equivale a una mejora inmediata del empleo.",
+      "published_at": "2026-12-31T06:30:16-03:00",
+      "cutoff_at": "2026-12-31T06:10:51-03:00",
       "tags": [
         "chile",
-        "banca",
-        "credito"
+        "empleo",
+        "informalidad"
       ],
       "sources": [
         {
-          "name": "CMF — desempeño bancario y de cooperativas a noviembre de 2026",
-          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026"
+          "name": "INE — Encuesta Nacional de Empleo, septiembre-noviembre",
+          "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf"
         },
         {
-          "name": "Banco Central de Chile — IPoM de diciembre",
-          "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+          "name": "INE — comunicado de empleo del 30 de diciembre",
+          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026"
+        },
+        {
+          "name": "INE — actualización de la medición de informalidad",
+          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
         }
       ],
       "related_entities": [],
       "claims": [
         {
-          "claim_id": "CAND-bd1060d82ceb85a8-CLM-01",
-          "statement": "Las colocaciones comerciales crecieron 5,86% real interanual y lideraron el dinamismo del crédito.",
+          "claim_id": "CAND-c123d035d8052fc8-CLM-01",
+          "statement": "Aumentó 1,3 puntos porcentuales frente al mismo trimestre de 2025.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Crédito comercial",
-            "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+            "label": "Desocupación al 9,7%",
+            "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
           },
           "sources": [
-            "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
-            "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+            "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-bd1060d82ceb85a8-CLM-02",
-          "statement": "La cartera de consumo mantiene una contracción, en contraste con los créditos empresariales.",
+          "claim_id": "CAND-c123d035d8052fc8-CLM-02",
+          "statement": "La fuerza de trabajo creció 1,7% anual, frente al 0,3% de la ocupación.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Consumo rezagado",
-            "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+            "label": "Oferta laboral supera",
+            "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
           },
           "sources": [
-            "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
-            "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+            "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         },
         {
-          "claim_id": "CAND-bd1060d82ceb85a8-CLM-03",
-          "statement": "Mejoró la mora agregada respecto de octubre, pero la mora de vivienda aumentó.",
+          "claim_id": "CAND-c123d035d8052fc8-CLM-03",
+          "statement": "La informalidad laboral se sitúa en 22,6% con el nuevo método; no debe empalmarse con la serie anterior.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Riesgo desigual",
-            "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+            "label": "Medición renovada",
+            "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
           },
           "sources": [
-            "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
-            "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+            "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
           ],
-          "fact_date": "2026-12-30"
+          "fact_date": "2026-12-31"
         }
       ],
-      "content_hash_sha256": "b92c0b95b86cd4092f7ad8fcafcd3c174e978f9664c7b1a46d8cea0497c6281b",
-      "published_body_markdown": "## Desarrollo\n\nEl sistema bancario chileno recibió el último informe de desempeño del año con una señal de recuperación parcial. La Comisión para el Mercado Financiero publicó el 29 de diciembre el balance a noviembre: las colocaciones totales aumentaron 3,25% real frente al mismo mes de 2025, con un avance de 5,86% en la cartera comercial. El crédito de consumo, en cambio, continuó disminuyendo.\n\nLa diferencia es importante porque el financiamiento empresarial responde tanto a nuevas inversiones como a necesidades de liquidez o refinanciamiento. El crecimiento del saldo de deuda no permite distinguir automáticamente esas finalidades. Para evaluar si respalda una mejora de la economía real, será necesario observar también gasto en capital, actividad y empleo.\n\nLa mora bancaria de al menos noventa días bajó marginalmente del 2,33% al 2,32% entre octubre y noviembre. La situación de vivienda fue distinta: en esa cartera aumentó el indicador de mora prolongada. Las cooperativas, con una mayor concentración relativa en préstamos de consumo, mostraron una desaceleración y un incremento de la mora agregada de 2,37% a 2,41%.\n\n## Implicancias y riesgos\n\nUna parte del sistema financiero puede avanzar aun cuando muchos hogares enfrentan restricciones de presupuesto. Por eso, es prematuro extrapolar el dinamismo de la banca comercial a ventas minoristas o recuperación de la demanda interna. La distinta evolución de bancos y cooperativas también muestra que la composición de los préstamos importa para interpretar la exposición de cada institución.\n\nEl diagnóstico es consistente con la preocupación del Banco Central por la debilidad del gasto privado en su IPoM de diciembre. No demuestra por sí solo que se haya adelantado la recuperación prevista para 2027. Un mayor crédito a empresas podría facilitar proyectos postergados, pero su impacto dependerá de la inversión que efectivamente financie y de las condiciones de contratación.\n\nPara una entidad financiera, el desafío de los próximos meses consiste en combinar capacidad de originación con evaluación de riesgo diferenciada por deudor. Los cambios pequeños de la mora agregada pueden ocultar deterioros en segmentos concretos, especialmente donde las obligaciones se extienden por muchos años.\n\n## Qué observar\n\n- La evolución de la cartera comercial y su relación con la inversión efectiva.\n- La trayectoria del crédito de consumo y las ventas del comercio.\n- La mora hipotecaria de largo atraso y la capacidad de los hogares para cumplir sus cuotas.\n- El próximo informe mensual de la CMF para confirmar si la mejora agregada persiste."
+      "content_hash_sha256": "6a234a36023cacf7cd3958b283a620d0dff5eb54a5ddbc9e51220c48513db2ec",
+      "published_body_markdown": "## Desarrollo\n\nLa publicación del INE del miércoles evidencia que el empleo no ha absorbido el aumento de personas que buscan participar en el mercado laboral. En el trimestre móvil septiembre-noviembre la desocupación nacional llegó a 9,7%, frente a 8,4% un año antes. La fuerza de trabajo aumentó 1,7% interanual y el número de ocupados solamente 0,3%.\n\nEl deterioro anual convive con una pequeña mejora respecto del trimestre móvil anterior. Al descontar componentes estacionales, la tasa de desempleo disminuyó una décima y quedó en 9,8%. No son resultados contradictorios: uno compara con el mismo período de 2025 y el otro mide la evolución reciente con ajuste estacional.\n\nEl crecimiento de puestos se concentró en transporte, comercio y enseñanza, mientras el total de horas efectivamente trabajadas disminuyó 0,5% en doce meses. La ocupación femenina creció 1,3% y la masculina bajó 0,4%; la desocupación afectó al 10,2% de las mujeres que integran la fuerza laboral y al 9,2% de los hombres.\n\n## Implicancias y riesgos\n\nEl informe introduce además una nueva metodología de informalidad acorde con normas estadísticas internacionales y legislación local. La tasa oficial bajo los nuevos criterios alcanza 22,6%, cuatro décimas más que un año antes. La comparación con niveles publicados mediante la definición anterior no representa una caída repentina de la informalidad: han cambiado los criterios de clasificación, entre ellos los aplicables a determinados trabajadores a honorarios y de plataformas.\n\nEl INE indica que la expansión interanual de la ocupación se explica por el aumento del trabajo informal medido con el nuevo método. El dato merece atención porque contar con un puesto no siempre supone igual estabilidad de ingresos o protección social. Para el comercio y los proveedores de servicios financieros, una mayor participación laboral sin un aumento proporcional de empleo puede limitar la recuperación de la demanda de hogares. Es un canal económico plausible, no una predicción cuantificada.\n\n## Qué observar\n\n- El comportamiento del empleo y de las horas trabajadas después de la temporada de fin de año.\n- Las revisiones de contrataciones por sector y la evolución del desempleo en datos ajustados por estacionalidad.\n- La nueva serie oficial de informalidad desde 2020, sin mezclarla con la medición histórica anterior.\n- Los datos de actividad del comercio de noviembre, programados por el INE para las 09:00 de este jueves, aún no disponibles al cierre."
     }
   ],
   "retrieval": [
     {
-      "candidate_id": "CAND-4795c63b9ceffdbe",
-      "retrieved_at": "2026-12-30T18:07:43.026Z",
+      "candidate_id": "CAND-3d0e699882b1adf5",
+      "retrieved_at": "2026-12-31T18:16:13.883Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
         "strategy": "FULL_COMPARISON_POOL_RECALL_FIRST"
       },
       "retrieved_prior_items": [
+        {
+          "record_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md",
+          "candidate_id": "CAND-4795c63b9ceffdbe",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "general",
+          "publication_state": "published",
+          "published_title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
+          "published_summary": "Pekín prolonga los subsidios al crédito y adelanta recursos para modernización y consumo. La actividad de servicios en Texas se desacelera, la Fed prepara sus actas y Argentina define nuevas vías de financiación.",
+          "published_at": "2026-12-30T06:35:56-03:00",
+          "cutoff_at": "2026-12-30T06:06:31-03:00",
+          "tags": [
+            "economia-global",
+            "credito",
+            "china",
+            "politica-monetaria"
+          ],
+          "sources": [
+            {
+              "name": "Consejo de Estado de China — subsidios al crédito",
+              "url": "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html"
+            },
+            {
+              "name": "Comisión Nacional de Desarrollo y Reforma de China — primeros fondos de 2027",
+              "url": "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html"
+            },
+            {
+              "name": "Reserva Federal de Dallas — encuesta de servicios de diciembre",
+              "url": "https://www.dallasfed.org/research/surveys/tssos/2026/2612"
+            },
+            {
+              "name": "Reserva Federal — agenda de diciembre",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "name": "Reserva Federal — decisión monetaria del 9 de diciembre",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "Boletín Oficial de Argentina — Resolución 2274/2026",
+              "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229"
+            },
+            {
+              "name": "Reuters — petróleo e inventarios",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-01",
+              "statement": "Cuatro programas reducen el costo del crédito para empresas, equipamiento, servicios y consumo.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "China extiende el subsidio financiero hasta fines de 2027",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-02",
+              "statement": "La primera asignación de fondos de 2027 suma 89.000 millones de yuanes entre modernización y recambio de bienes.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Pekín adelanta recursos para inversión y consumo",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-03",
+              "statement": "La encuesta de diciembre muestra ingresos aún en expansión y una recuperación del indicador de empleo.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Los servicios de Texas pierden algo de impulso",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-04",
+              "statement": "El mercado espera conocer los argumentos de la decisión de diciembre, que llevó la tasa al rango de 4% a 4,25%.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La Fed publicará las actas de su última subida",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-05",
+              "statement": "La norma establece una vía individual de US$500.000 y otra mediante un bono específico de US$1 millón.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Argentina define el aporte para ciudadanía por inversión",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "63caac942da766ba1a108668069c71e4c30ea526709330b00debdb91fe4c2c66",
+          "published_body_excerpt": "## Hecho central\n\nEl cierre del año muestra dos respuestas distintas al mismo problema: cómo sostener el crecimiento sin perder el control de las finanzas. China prepara una política de demanda más activa en 2027. Estados Unidos llega a enero con dinero más caro y con señales regionales de actividad que no avanzan al mismo ritmo que la contratación.\n\nEl 29 de diciembre Pekín anunció la prórroga de cuatro programas de subsidios a los intereses de préstamos hasta fines del próximo año. Además, la Comisión Nacional de Desarrollo y Reforma comunicó la asignación inicial de 49.000 millones de yuanes destinados a renovar equipamiento y otros 40.000 millones para incentivar el recambio de bienes de consumo. No se trata de gasto ya ejecutado: los fondos constituyen recursos asignados para proyectos y programas que deberán materializarse.\n\nEl enfoque busca atender una dificultad distinta de la concentración industrial en tecnología observada en la edición anterior. Ahora el énfasis está en ampliar la demanda de hogares y empresas. La eficacia será observable en el consumo efectivo, la inversión privada y la capacidad de financiación de empresas con ingresos menos dinámicos.\n\n## En una mirada\n\n- China prolonga los subsidios al crédito hasta diciembre de 2027.\n- Los primeros fondos asignados a dos programas de renovación suman 89.000 millones de yuanes.\n- La encuesta de servicios de Texas muestra una expansión más moderada de los ingresos y un avance del empleo.\n- La Fed divulgará hoy el detalle de las deliberaciones de diciembre.\n- Argentina establece condiciones financieras para las solicitudes de ciudadanía por inversión.\n\n## Por qué importa\n\nEl impulso chino puede aliviar restricciones de acceso al crédito sin exigir una reducción generalizada de las tasas de interés. Su efecto sobre las importaciones dependerá de la composición de la demanda: renovar maquinaria o vehículos tiene consecuencias distintas de financiar servicios domésticos. La selección de proyectos y su rentabilidad determinarán si el apoyo se traduce en nueva inversión o simplemente adelanta compras que habrían ocurrido de todos modos.\n\nEn Estados Unidos, la información de Dallas publicada el martes describe un avance de los ingresos de servicios más lento, aunque el indicador de empleo mejoró. Es una medición regional, no una estimación del conjunto de la economía estadounidense. La combinación ilustra el reto de interpretar datos parciales cuando la política monetaria se encuentra en una fase restrictiva.\n\n## Mercados globales\n\nLa atención internacional se concentra en las actas de la Reserva Federal previstas para esta tarde. La decisión del 9 de diciembre ya elevó el rango objetivo a 4%-4,25%; las actas pueden ayudar a entender cómo ponderó el comité las señales de actividad y los riesgos de inflación. No contienen necesariamente una decisión sobre la próxima reunión.\n\nEn América Latina, Argentina publicó las condiciones para considerar una inversión elegible dentro de su programa de ciudadanía. La resolución prevé, entre las alternativas individuales, un aporte al Tesoro de US$500.000 o la adquisición de deuda especialmente emitida por un mínimo de US$1 millón, con vencimiento a siete años y sin intereses. La obtención de ciudadanía sigue sujeta a evaluación y no se deriva automáticamente de la inversión.\n\n## Chile\n\nSi el incentivo chino se convierte en demanda adicional de bienes durables, equipamiento y construcción, podría mejorar las perspectivas para proveedores internacionales de metales. El canal es especialmente relevante para una economía exportadora de cobre. Sin embargo, financiar actividades de servicios locales no produce necesariamente el mismo efecto sobre las importaciones.\n\nLa política estadounidense influye por otra vía: el rendimiento requerido para financiar empresas y Estados, así como la valoración de las monedas emergentes. La evolución conjunta de ambos factores será más importante que la lectura aislada de un anuncio de estímulo.\n\n## Tasas, monedas y commodities\n\nEl riesgo energético sigue presente, aunque la reacción del petróleo al comienzo de la jornada del miércoles fue descendente. Reuters relacionó esa evolución con indicios de acumulación de inventarios de crudo en Estados Unidos y la reacción contenida del mercado a nuevas tensiones en Medio Oriente. La información de inventarios procedente del sector privado aún debe contrastarse con la publicación oficial.\n\nLa coexistencia de incertidumbre energética y tasas restrictivas significa que una corrección puntual del petróleo no basta para concluir que ha desaparecido la presión sobre los precios.\n\n## Qué observar\n\n- La aplicación de los programas chinos a partir de enero y su efecto en pedidos industriales y consumo.\n- Las actas de la Fed a las 14:00 de Nueva York, 16:00 de Santiago.\n- Los datos oficiales de inventarios de energía y la continuidad del suministro internacional.\n- Las normas de implementación y el flujo efectivo de fondos de la iniciativa argentina.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW",
+            "SECTION_MATCH"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 1
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md",
+          "candidate_id": "CAND-f971984850c3843c",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "markets",
+          "publication_state": "published",
+          "published_title": "La curva estadounidense se empina y las tecnológicas pierden terreno",
+          "published_summary": "El martes Wall Street cerró a la baja mientras aumentaron las rentabilidades de los bonos largos. Asia ofrece señales mixtas el miércoles, el crudo cede y el dólar presiona al peso chileno.",
+          "published_at": "2026-12-30T06:36:00-03:00",
+          "cutoff_at": "2026-12-30T06:16:56-03:00",
+          "tags": [
+            "mercados",
+            "renta-fija",
+            "divisas",
+            "tecnologia"
+          ],
+          "sources": [
+            {
+              "name": "Tesoro de Estados Unidos — curva diaria de rendimientos",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve"
+            },
+            {
+              "name": "Associated Press — cierre bursátil del 29 de diciembre",
+              "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531"
+            },
+            {
+              "name": "Reuters — cierre de Wall Street",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+            },
+            {
+              "name": "Reuters — mercados asiáticos del 30 de diciembre",
+              "url": "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134"
+            },
+            {
+              "name": "Reuters — evolución del petróleo del 30 de diciembre",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            },
+            {
+              "name": "La Tercera — dólar y cobre durante el 29 de diciembre",
+              "url": "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-01",
+              "statement": "El rendimiento oficial del Treasury a diez años subió tres puntos base al 5,07% el martes.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Bonos largos",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-02",
+              "statement": "El Nasdaq perdió 0,6% en el cierre del martes, frente al descenso de 0,3% del S&P 500.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Tecnología cede",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-03",
+              "statement": "El dólar avanzó en Chile durante el martes y la menor liquidez de fin de año amplifica la cautela.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Peso bajo presión",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "e4aaf0f6f51d26defd4437d5cc0d82e62a631b2e2e3c67d7a43feaa078072e4d",
+          "published_body_excerpt": "## Desarrollo\n\nLas tasas de largo plazo volvieron a ganar protagonismo en el cierre estadounidense del martes 29 de diciembre. La curva publicada por el Tesoro situó el rendimiento a diez años en 5,07%, frente a 5,04% el lunes. El plazo de dos años se mantuvo en 4,85%, de modo que la diferencia entre ambos vencimientos pasó de diecinueve a veintidós puntos base. No todos los tramos de renta fija reaccionaron de igual manera.\n\nLa renta variable estadounidense también mostró diferencias internas: el S&P 500 cedió 0,3%, el Nasdaq retrocedió 0,6% y el Dow Jones perdió 0,1% al cierre del martes, según Associated Press. La debilidad fue más visible en las grandes compañías tecnológicas; Reuters destacó que las acciones del sector energético avanzaron pese al descenso del crudo. La combinación indica que el mercado no se movió simplemente en bloque.\n\nEn la sesión asiática del miércoles, los reportes de Reuters de primera hora mostraban avances en Japón y Hong Kong y pérdidas en Corea del Sur. Son observaciones de negociación y no deben confundirse con los cierres definitivos. Los futuros estadounidenses cotizaban con pequeños avances en ese mismo reporte, una señal insuficiente todavía para afirmar una reversión de la jornada anterior.\n\nEn materias primas, a las 07:20 UTC del miércoles (04:20 Santiago), Reuters informó un descenso del Brent de 1,4% y del WTI de 1,2%. La magnitud de esos cambios contrastó con la persistencia de incertidumbre energética. En Chile, la prensa local registró un dólar al alza hacia el cierre del martes y un comportamiento débil del cobre en la sesión; no se dispone todavía del cierre de este miércoles.\n\n## Implicancias y riesgos\n\nLa ampliación de la distancia entre tasas largas y cortas importa para el costo de financiar proyectos y para valorar acciones de crecimiento. Si los rendimientos largos aumentan aunque los cortos no cambien, atribuir todo el movimiento a una próxima decisión de la Fed sería excesivo. Las expectativas de inflación, oferta de deuda y primas por mantener bonos de plazo extendido también pueden intervenir.\n\nPara los mercados emergentes, los mayores rendimientos estadounidenses elevan la competencia por el capital. Eso puede dificultar una recuperación cambiaria aun si determinadas materias primas mejoran. En el caso del peso chileno, el cobre y la tasa estadounidense pueden enviar señales contrapuestas.\n\nLa baja negociación habitual del cierre de año puede amplificar las oscilaciones. Por ese motivo, los movimientos de hoy deben evaluarse junto con su persistencia al retornar volúmenes normales en enero. La evidencia disponible no permite atribuir una intención definitiva a los inversores ni anticipar los próximos movimientos de los bancos centrales.\n\n## Qué observar\n\n- Si, tras las actas de la Fed, el tramo de diez años amplía o devuelve su avance.\n- La participación de sectores no tecnológicos en un eventual rebote bursátil.\n- Las cifras oficiales de inventarios y la respuesta del petróleo a nueva información sobre oferta.\n- La apertura cambiaria chilena y la relación entre cobre, dólar y rendimientos externos.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 2
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md",
+          "candidate_id": "CAND-bd1060d82ceb85a8",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "national",
+          "publication_state": "published",
+          "published_title": "El crédito comercial acelera, pero el consumo sigue rezagado",
+          "published_summary": "La CMF informó que las colocaciones bancarias crecieron 3,25% real anual en noviembre. El impulso empresarial no se extiende al crédito de consumo y la mora de vivienda exige una lectura más cautelosa.",
+          "published_at": "2026-12-30T06:35:58-03:00",
+          "cutoff_at": "2026-12-30T06:15:58-03:00",
+          "tags": [
+            "chile",
+            "banca",
+            "credito"
+          ],
+          "sources": [
+            {
+              "name": "CMF — desempeño bancario y de cooperativas a noviembre de 2026",
+              "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026"
+            },
+            {
+              "name": "Banco Central de Chile — IPoM de diciembre",
+              "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-01",
+              "statement": "Las colocaciones comerciales crecieron 5,86% real interanual y lideraron el dinamismo del crédito.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Crédito comercial",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-02",
+              "statement": "La cartera de consumo mantiene una contracción, en contraste con los créditos empresariales.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Consumo rezagado",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-03",
+              "statement": "Mejoró la mora agregada respecto de octubre, pero la mora de vivienda aumentó.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Riesgo desigual",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "b92c0b95b86cd4092f7ad8fcafcd3c174e978f9664c7b1a46d8cea0497c6281b",
+          "published_body_excerpt": "## Desarrollo\n\nEl sistema bancario chileno recibió el último informe de desempeño del año con una señal de recuperación parcial. La Comisión para el Mercado Financiero publicó el 29 de diciembre el balance a noviembre: las colocaciones totales aumentaron 3,25% real frente al mismo mes de 2025, con un avance de 5,86% en la cartera comercial. El crédito de consumo, en cambio, continuó disminuyendo.\n\nLa diferencia es importante porque el financiamiento empresarial responde tanto a nuevas inversiones como a necesidades de liquidez o refinanciamiento. El crecimiento del saldo de deuda no permite distinguir automáticamente esas finalidades. Para evaluar si respalda una mejora de la economía real, será necesario observar también gasto en capital, actividad y empleo.\n\nLa mora bancaria de al menos noventa días bajó marginalmente del 2,33% al 2,32% entre octubre y noviembre. La situación de vivienda fue distinta: en esa cartera aumentó el indicador de mora prolongada. Las cooperativas, con una mayor concentración relativa en préstamos de consumo, mostraron una desaceleración y un incremento de la mora agregada de 2,37% a 2,41%.\n\n## Implicancias y riesgos\n\nUna parte del sistema financiero puede avanzar aun cuando muchos hogares enfrentan restricciones de presupuesto. Por eso, es prematuro extrapolar el dinamismo de la banca comercial a ventas minoristas o recuperación de la demanda interna. La distinta evolución de bancos y cooperativas también muestra que la composición de los préstamos importa para interpretar la exposición de cada institución.\n\nEl diagnóstico es consistente con la preocupación del Banco Central por la debilidad del gasto privado en su IPoM de diciembre. No demuestra por sí solo que se haya adelantado la recuperación prevista para 2027. Un mayor crédito a empresas podría facilitar proyectos postergados, pero su impacto dependerá de la inversión que efectivamente financie y de las condiciones de contratación.\n\nPara una entidad financiera, el desafío de los próximos meses consiste en combinar capacidad de originación con evaluación de riesgo diferenciada por deudor. Los cambios pequeños de la mora agregada pueden ocultar deterioros en segmentos concretos, especialmente donde las obligaciones se extienden por muchos años.\n\n## Qué observar\n\n- La evolución de la cartera comercial y su relación con la inversión efectiva.\n- La trayectoria del crédito de consumo y las ventas del comercio.\n- La mora hipotecaria de largo atraso y la capacidad de los hogares para cumplir sus cuotas.\n- El próximo informe mensual de la CMF para confirmar si la mejora agregada persiste.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 3
+        },
         {
           "record_ref": "src/content/editions/2026-12-29-daily-industria-global-crecimiento-desigual.md",
           "candidate_id": "CAND-feeb38396059a5be",
@@ -559,8 +922,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 1
+          "age_days": 2,
+          "retrieval_rank": 4
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-markets-dispersion-riesgo-energia.md",
@@ -668,8 +1031,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 2
+          "age_days": 2,
+          "retrieval_rank": 5
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-national-los-bronces-continuidad-minera.md",
@@ -770,8 +1133,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 3
+          "age_days": 2,
+          "retrieval_rank": 6
         },
         {
           "record_ref": "src/content/editions/2026-12-28-daily-fragmentacion-tecnologica-comercio.md",
@@ -914,8 +1277,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 4
+          "age_days": 3,
+          "retrieval_rank": 7
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-markets-cautela-bursatil-rendimientos.md",
@@ -1023,8 +1386,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 5
+          "age_days": 3,
+          "retrieval_rank": 8
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-national-pagos-inmediatos-comercio.md",
@@ -1110,20 +1473,385 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 6
+          "age_days": 3,
+          "retrieval_rank": 9
         }
       ]
     },
     {
-      "candidate_id": "CAND-f971984850c3843c",
-      "retrieved_at": "2026-12-30T18:07:43.026Z",
+      "candidate_id": "CAND-0d9d283b04b84c06",
+      "retrieved_at": "2026-12-31T18:16:13.883Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
         "strategy": "FULL_COMPARISON_POOL_RECALL_FIRST"
       },
       "retrieved_prior_items": [
+        {
+          "record_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md",
+          "candidate_id": "CAND-4795c63b9ceffdbe",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "general",
+          "publication_state": "published",
+          "published_title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
+          "published_summary": "Pekín prolonga los subsidios al crédito y adelanta recursos para modernización y consumo. La actividad de servicios en Texas se desacelera, la Fed prepara sus actas y Argentina define nuevas vías de financiación.",
+          "published_at": "2026-12-30T06:35:56-03:00",
+          "cutoff_at": "2026-12-30T06:06:31-03:00",
+          "tags": [
+            "economia-global",
+            "credito",
+            "china",
+            "politica-monetaria"
+          ],
+          "sources": [
+            {
+              "name": "Consejo de Estado de China — subsidios al crédito",
+              "url": "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html"
+            },
+            {
+              "name": "Comisión Nacional de Desarrollo y Reforma de China — primeros fondos de 2027",
+              "url": "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html"
+            },
+            {
+              "name": "Reserva Federal de Dallas — encuesta de servicios de diciembre",
+              "url": "https://www.dallasfed.org/research/surveys/tssos/2026/2612"
+            },
+            {
+              "name": "Reserva Federal — agenda de diciembre",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "name": "Reserva Federal — decisión monetaria del 9 de diciembre",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "Boletín Oficial de Argentina — Resolución 2274/2026",
+              "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229"
+            },
+            {
+              "name": "Reuters — petróleo e inventarios",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-01",
+              "statement": "Cuatro programas reducen el costo del crédito para empresas, equipamiento, servicios y consumo.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "China extiende el subsidio financiero hasta fines de 2027",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-02",
+              "statement": "La primera asignación de fondos de 2027 suma 89.000 millones de yuanes entre modernización y recambio de bienes.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Pekín adelanta recursos para inversión y consumo",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-03",
+              "statement": "La encuesta de diciembre muestra ingresos aún en expansión y una recuperación del indicador de empleo.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Los servicios de Texas pierden algo de impulso",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-04",
+              "statement": "El mercado espera conocer los argumentos de la decisión de diciembre, que llevó la tasa al rango de 4% a 4,25%.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La Fed publicará las actas de su última subida",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-05",
+              "statement": "La norma establece una vía individual de US$500.000 y otra mediante un bono específico de US$1 millón.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Argentina define el aporte para ciudadanía por inversión",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "63caac942da766ba1a108668069c71e4c30ea526709330b00debdb91fe4c2c66",
+          "published_body_excerpt": "## Hecho central\n\nEl cierre del año muestra dos respuestas distintas al mismo problema: cómo sostener el crecimiento sin perder el control de las finanzas. China prepara una política de demanda más activa en 2027. Estados Unidos llega a enero con dinero más caro y con señales regionales de actividad que no avanzan al mismo ritmo que la contratación.\n\nEl 29 de diciembre Pekín anunció la prórroga de cuatro programas de subsidios a los intereses de préstamos hasta fines del próximo año. Además, la Comisión Nacional de Desarrollo y Reforma comunicó la asignación inicial de 49.000 millones de yuanes destinados a renovar equipamiento y otros 40.000 millones para incentivar el recambio de bienes de consumo. No se trata de gasto ya ejecutado: los fondos constituyen recursos asignados para proyectos y programas que deberán materializarse.\n\nEl enfoque busca atender una dificultad distinta de la concentración industrial en tecnología observada en la edición anterior. Ahora el énfasis está en ampliar la demanda de hogares y empresas. La eficacia será observable en el consumo efectivo, la inversión privada y la capacidad de financiación de empresas con ingresos menos dinámicos.\n\n## En una mirada\n\n- China prolonga los subsidios al crédito hasta diciembre de 2027.\n- Los primeros fondos asignados a dos programas de renovación suman 89.000 millones de yuanes.\n- La encuesta de servicios de Texas muestra una expansión más moderada de los ingresos y un avance del empleo.\n- La Fed divulgará hoy el detalle de las deliberaciones de diciembre.\n- Argentina establece condiciones financieras para las solicitudes de ciudadanía por inversión.\n\n## Por qué importa\n\nEl impulso chino puede aliviar restricciones de acceso al crédito sin exigir una reducción generalizada de las tasas de interés. Su efecto sobre las importaciones dependerá de la composición de la demanda: renovar maquinaria o vehículos tiene consecuencias distintas de financiar servicios domésticos. La selección de proyectos y su rentabilidad determinarán si el apoyo se traduce en nueva inversión o simplemente adelanta compras que habrían ocurrido de todos modos.\n\nEn Estados Unidos, la información de Dallas publicada el martes describe un avance de los ingresos de servicios más lento, aunque el indicador de empleo mejoró. Es una medición regional, no una estimación del conjunto de la economía estadounidense. La combinación ilustra el reto de interpretar datos parciales cuando la política monetaria se encuentra en una fase restrictiva.\n\n## Mercados globales\n\nLa atención internacional se concentra en las actas de la Reserva Federal previstas para esta tarde. La decisión del 9 de diciembre ya elevó el rango objetivo a 4%-4,25%; las actas pueden ayudar a entender cómo ponderó el comité las señales de actividad y los riesgos de inflación. No contienen necesariamente una decisión sobre la próxima reunión.\n\nEn América Latina, Argentina publicó las condiciones para considerar una inversión elegible dentro de su programa de ciudadanía. La resolución prevé, entre las alternativas individuales, un aporte al Tesoro de US$500.000 o la adquisición de deuda especialmente emitida por un mínimo de US$1 millón, con vencimiento a siete años y sin intereses. La obtención de ciudadanía sigue sujeta a evaluación y no se deriva automáticamente de la inversión.\n\n## Chile\n\nSi el incentivo chino se convierte en demanda adicional de bienes durables, equipamiento y construcción, podría mejorar las perspectivas para proveedores internacionales de metales. El canal es especialmente relevante para una economía exportadora de cobre. Sin embargo, financiar actividades de servicios locales no produce necesariamente el mismo efecto sobre las importaciones.\n\nLa política estadounidense influye por otra vía: el rendimiento requerido para financiar empresas y Estados, así como la valoración de las monedas emergentes. La evolución conjunta de ambos factores será más importante que la lectura aislada de un anuncio de estímulo.\n\n## Tasas, monedas y commodities\n\nEl riesgo energético sigue presente, aunque la reacción del petróleo al comienzo de la jornada del miércoles fue descendente. Reuters relacionó esa evolución con indicios de acumulación de inventarios de crudo en Estados Unidos y la reacción contenida del mercado a nuevas tensiones en Medio Oriente. La información de inventarios procedente del sector privado aún debe contrastarse con la publicación oficial.\n\nLa coexistencia de incertidumbre energética y tasas restrictivas significa que una corrección puntual del petróleo no basta para concluir que ha desaparecido la presión sobre los precios.\n\n## Qué observar\n\n- La aplicación de los programas chinos a partir de enero y su efecto en pedidos industriales y consumo.\n- Las actas de la Fed a las 14:00 de Nueva York, 16:00 de Santiago.\n- Los datos oficiales de inventarios de energía y la continuidad del suministro internacional.\n- Las normas de implementación y el flujo efectivo de fondos de la iniciativa argentina.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 1
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md",
+          "candidate_id": "CAND-f971984850c3843c",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "markets",
+          "publication_state": "published",
+          "published_title": "La curva estadounidense se empina y las tecnológicas pierden terreno",
+          "published_summary": "El martes Wall Street cerró a la baja mientras aumentaron las rentabilidades de los bonos largos. Asia ofrece señales mixtas el miércoles, el crudo cede y el dólar presiona al peso chileno.",
+          "published_at": "2026-12-30T06:36:00-03:00",
+          "cutoff_at": "2026-12-30T06:16:56-03:00",
+          "tags": [
+            "mercados",
+            "renta-fija",
+            "divisas",
+            "tecnologia"
+          ],
+          "sources": [
+            {
+              "name": "Tesoro de Estados Unidos — curva diaria de rendimientos",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve"
+            },
+            {
+              "name": "Associated Press — cierre bursátil del 29 de diciembre",
+              "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531"
+            },
+            {
+              "name": "Reuters — cierre de Wall Street",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+            },
+            {
+              "name": "Reuters — mercados asiáticos del 30 de diciembre",
+              "url": "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134"
+            },
+            {
+              "name": "Reuters — evolución del petróleo del 30 de diciembre",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            },
+            {
+              "name": "La Tercera — dólar y cobre durante el 29 de diciembre",
+              "url": "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-01",
+              "statement": "El rendimiento oficial del Treasury a diez años subió tres puntos base al 5,07% el martes.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Bonos largos",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-02",
+              "statement": "El Nasdaq perdió 0,6% en el cierre del martes, frente al descenso de 0,3% del S&P 500.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Tecnología cede",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-03",
+              "statement": "El dólar avanzó en Chile durante el martes y la menor liquidez de fin de año amplifica la cautela.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Peso bajo presión",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "e4aaf0f6f51d26defd4437d5cc0d82e62a631b2e2e3c67d7a43feaa078072e4d",
+          "published_body_excerpt": "## Desarrollo\n\nLas tasas de largo plazo volvieron a ganar protagonismo en el cierre estadounidense del martes 29 de diciembre. La curva publicada por el Tesoro situó el rendimiento a diez años en 5,07%, frente a 5,04% el lunes. El plazo de dos años se mantuvo en 4,85%, de modo que la diferencia entre ambos vencimientos pasó de diecinueve a veintidós puntos base. No todos los tramos de renta fija reaccionaron de igual manera.\n\nLa renta variable estadounidense también mostró diferencias internas: el S&P 500 cedió 0,3%, el Nasdaq retrocedió 0,6% y el Dow Jones perdió 0,1% al cierre del martes, según Associated Press. La debilidad fue más visible en las grandes compañías tecnológicas; Reuters destacó que las acciones del sector energético avanzaron pese al descenso del crudo. La combinación indica que el mercado no se movió simplemente en bloque.\n\nEn la sesión asiática del miércoles, los reportes de Reuters de primera hora mostraban avances en Japón y Hong Kong y pérdidas en Corea del Sur. Son observaciones de negociación y no deben confundirse con los cierres definitivos. Los futuros estadounidenses cotizaban con pequeños avances en ese mismo reporte, una señal insuficiente todavía para afirmar una reversión de la jornada anterior.\n\nEn materias primas, a las 07:20 UTC del miércoles (04:20 Santiago), Reuters informó un descenso del Brent de 1,4% y del WTI de 1,2%. La magnitud de esos cambios contrastó con la persistencia de incertidumbre energética. En Chile, la prensa local registró un dólar al alza hacia el cierre del martes y un comportamiento débil del cobre en la sesión; no se dispone todavía del cierre de este miércoles.\n\n## Implicancias y riesgos\n\nLa ampliación de la distancia entre tasas largas y cortas importa para el costo de financiar proyectos y para valorar acciones de crecimiento. Si los rendimientos largos aumentan aunque los cortos no cambien, atribuir todo el movimiento a una próxima decisión de la Fed sería excesivo. Las expectativas de inflación, oferta de deuda y primas por mantener bonos de plazo extendido también pueden intervenir.\n\nPara los mercados emergentes, los mayores rendimientos estadounidenses elevan la competencia por el capital. Eso puede dificultar una recuperación cambiaria aun si determinadas materias primas mejoran. En el caso del peso chileno, el cobre y la tasa estadounidense pueden enviar señales contrapuestas.\n\nLa baja negociación habitual del cierre de año puede amplificar las oscilaciones. Por ese motivo, los movimientos de hoy deben evaluarse junto con su persistencia al retornar volúmenes normales en enero. La evidencia disponible no permite atribuir una intención definitiva a los inversores ni anticipar los próximos movimientos de los bancos centrales.\n\n## Qué observar\n\n- Si, tras las actas de la Fed, el tramo de diez años amplía o devuelve su avance.\n- La participación de sectores no tecnológicos en un eventual rebote bursátil.\n- Las cifras oficiales de inventarios y la respuesta del petróleo a nueva información sobre oferta.\n- La apertura cambiaria chilena y la relación entre cobre, dólar y rendimientos externos.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW",
+            "SECTION_MATCH"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 2
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md",
+          "candidate_id": "CAND-bd1060d82ceb85a8",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "national",
+          "publication_state": "published",
+          "published_title": "El crédito comercial acelera, pero el consumo sigue rezagado",
+          "published_summary": "La CMF informó que las colocaciones bancarias crecieron 3,25% real anual en noviembre. El impulso empresarial no se extiende al crédito de consumo y la mora de vivienda exige una lectura más cautelosa.",
+          "published_at": "2026-12-30T06:35:58-03:00",
+          "cutoff_at": "2026-12-30T06:15:58-03:00",
+          "tags": [
+            "chile",
+            "banca",
+            "credito"
+          ],
+          "sources": [
+            {
+              "name": "CMF — desempeño bancario y de cooperativas a noviembre de 2026",
+              "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026"
+            },
+            {
+              "name": "Banco Central de Chile — IPoM de diciembre",
+              "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-01",
+              "statement": "Las colocaciones comerciales crecieron 5,86% real interanual y lideraron el dinamismo del crédito.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Crédito comercial",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-02",
+              "statement": "La cartera de consumo mantiene una contracción, en contraste con los créditos empresariales.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Consumo rezagado",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-03",
+              "statement": "Mejoró la mora agregada respecto de octubre, pero la mora de vivienda aumentó.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Riesgo desigual",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "b92c0b95b86cd4092f7ad8fcafcd3c174e978f9664c7b1a46d8cea0497c6281b",
+          "published_body_excerpt": "## Desarrollo\n\nEl sistema bancario chileno recibió el último informe de desempeño del año con una señal de recuperación parcial. La Comisión para el Mercado Financiero publicó el 29 de diciembre el balance a noviembre: las colocaciones totales aumentaron 3,25% real frente al mismo mes de 2025, con un avance de 5,86% en la cartera comercial. El crédito de consumo, en cambio, continuó disminuyendo.\n\nLa diferencia es importante porque el financiamiento empresarial responde tanto a nuevas inversiones como a necesidades de liquidez o refinanciamiento. El crecimiento del saldo de deuda no permite distinguir automáticamente esas finalidades. Para evaluar si respalda una mejora de la economía real, será necesario observar también gasto en capital, actividad y empleo.\n\nLa mora bancaria de al menos noventa días bajó marginalmente del 2,33% al 2,32% entre octubre y noviembre. La situación de vivienda fue distinta: en esa cartera aumentó el indicador de mora prolongada. Las cooperativas, con una mayor concentración relativa en préstamos de consumo, mostraron una desaceleración y un incremento de la mora agregada de 2,37% a 2,41%.\n\n## Implicancias y riesgos\n\nUna parte del sistema financiero puede avanzar aun cuando muchos hogares enfrentan restricciones de presupuesto. Por eso, es prematuro extrapolar el dinamismo de la banca comercial a ventas minoristas o recuperación de la demanda interna. La distinta evolución de bancos y cooperativas también muestra que la composición de los préstamos importa para interpretar la exposición de cada institución.\n\nEl diagnóstico es consistente con la preocupación del Banco Central por la debilidad del gasto privado en su IPoM de diciembre. No demuestra por sí solo que se haya adelantado la recuperación prevista para 2027. Un mayor crédito a empresas podría facilitar proyectos postergados, pero su impacto dependerá de la inversión que efectivamente financie y de las condiciones de contratación.\n\nPara una entidad financiera, el desafío de los próximos meses consiste en combinar capacidad de originación con evaluación de riesgo diferenciada por deudor. Los cambios pequeños de la mora agregada pueden ocultar deterioros en segmentos concretos, especialmente donde las obligaciones se extienden por muchos años.\n\n## Qué observar\n\n- La evolución de la cartera comercial y su relación con la inversión efectiva.\n- La trayectoria del crédito de consumo y las ventas del comercio.\n- La mora hipotecaria de largo atraso y la capacidad de los hogares para cumplir sus cuotas.\n- El próximo informe mensual de la CMF para confirmar si la mejora agregada persiste.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 3
+        },
         {
           "record_ref": "src/content/editions/2026-12-29-daily-industria-global-crecimiento-desigual.md",
           "candidate_id": "CAND-feeb38396059a5be",
@@ -1273,8 +2001,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 1
+          "age_days": 2,
+          "retrieval_rank": 4
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-markets-dispersion-riesgo-energia.md",
@@ -1383,8 +2111,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 2
+          "age_days": 2,
+          "retrieval_rank": 5
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-national-los-bronces-continuidad-minera.md",
@@ -1485,8 +2213,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 3
+          "age_days": 2,
+          "retrieval_rank": 6
         },
         {
           "record_ref": "src/content/editions/2026-12-28-daily-fragmentacion-tecnologica-comercio.md",
@@ -1628,8 +2356,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 4
+          "age_days": 3,
+          "retrieval_rank": 7
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-markets-cautela-bursatil-rendimientos.md",
@@ -1738,8 +2466,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 5
+          "age_days": 3,
+          "retrieval_rank": 8
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-national-pagos-inmediatos-comercio.md",
@@ -1825,20 +2553,385 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 6
+          "age_days": 3,
+          "retrieval_rank": 9
         }
       ]
     },
     {
-      "candidate_id": "CAND-bd1060d82ceb85a8",
-      "retrieved_at": "2026-12-30T18:07:43.026Z",
+      "candidate_id": "CAND-c123d035d8052fc8",
+      "retrieved_at": "2026-12-31T18:16:13.883Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
         "strategy": "FULL_COMPARISON_POOL_RECALL_FIRST"
       },
       "retrieved_prior_items": [
+        {
+          "record_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md",
+          "candidate_id": "CAND-4795c63b9ceffdbe",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "general",
+          "publication_state": "published",
+          "published_title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
+          "published_summary": "Pekín prolonga los subsidios al crédito y adelanta recursos para modernización y consumo. La actividad de servicios en Texas se desacelera, la Fed prepara sus actas y Argentina define nuevas vías de financiación.",
+          "published_at": "2026-12-30T06:35:56-03:00",
+          "cutoff_at": "2026-12-30T06:06:31-03:00",
+          "tags": [
+            "economia-global",
+            "credito",
+            "china",
+            "politica-monetaria"
+          ],
+          "sources": [
+            {
+              "name": "Consejo de Estado de China — subsidios al crédito",
+              "url": "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html"
+            },
+            {
+              "name": "Comisión Nacional de Desarrollo y Reforma de China — primeros fondos de 2027",
+              "url": "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html"
+            },
+            {
+              "name": "Reserva Federal de Dallas — encuesta de servicios de diciembre",
+              "url": "https://www.dallasfed.org/research/surveys/tssos/2026/2612"
+            },
+            {
+              "name": "Reserva Federal — agenda de diciembre",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "name": "Reserva Federal — decisión monetaria del 9 de diciembre",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "Boletín Oficial de Argentina — Resolución 2274/2026",
+              "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229"
+            },
+            {
+              "name": "Reuters — petróleo e inventarios",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-01",
+              "statement": "Cuatro programas reducen el costo del crédito para empresas, equipamiento, servicios y consumo.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "China extiende el subsidio financiero hasta fines de 2027",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-02",
+              "statement": "La primera asignación de fondos de 2027 suma 89.000 millones de yuanes entre modernización y recambio de bienes.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Pekín adelanta recursos para inversión y consumo",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-03",
+              "statement": "La encuesta de diciembre muestra ingresos aún en expansión y una recuperación del indicador de empleo.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Los servicios de Texas pierden algo de impulso",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-04",
+              "statement": "El mercado espera conocer los argumentos de la decisión de diciembre, que llevó la tasa al rango de 4% a 4,25%.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La Fed publicará las actas de su última subida",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-4795c63b9ceffdbe-CLM-05",
+              "statement": "La norma establece una vía individual de US$500.000 y otra mediante un bono específico de US$1 millón.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Argentina define el aporte para ciudadanía por inversión",
+                "publication_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md"
+              },
+              "sources": [
+                "https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html",
+                "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+                "https://www.dallasfed.org/research/surveys/tssos/2026/2612",
+                "https://www.federalreserve.gov/newsevents/2026-december.htm",
+                "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "63caac942da766ba1a108668069c71e4c30ea526709330b00debdb91fe4c2c66",
+          "published_body_excerpt": "## Hecho central\n\nEl cierre del año muestra dos respuestas distintas al mismo problema: cómo sostener el crecimiento sin perder el control de las finanzas. China prepara una política de demanda más activa en 2027. Estados Unidos llega a enero con dinero más caro y con señales regionales de actividad que no avanzan al mismo ritmo que la contratación.\n\nEl 29 de diciembre Pekín anunció la prórroga de cuatro programas de subsidios a los intereses de préstamos hasta fines del próximo año. Además, la Comisión Nacional de Desarrollo y Reforma comunicó la asignación inicial de 49.000 millones de yuanes destinados a renovar equipamiento y otros 40.000 millones para incentivar el recambio de bienes de consumo. No se trata de gasto ya ejecutado: los fondos constituyen recursos asignados para proyectos y programas que deberán materializarse.\n\nEl enfoque busca atender una dificultad distinta de la concentración industrial en tecnología observada en la edición anterior. Ahora el énfasis está en ampliar la demanda de hogares y empresas. La eficacia será observable en el consumo efectivo, la inversión privada y la capacidad de financiación de empresas con ingresos menos dinámicos.\n\n## En una mirada\n\n- China prolonga los subsidios al crédito hasta diciembre de 2027.\n- Los primeros fondos asignados a dos programas de renovación suman 89.000 millones de yuanes.\n- La encuesta de servicios de Texas muestra una expansión más moderada de los ingresos y un avance del empleo.\n- La Fed divulgará hoy el detalle de las deliberaciones de diciembre.\n- Argentina establece condiciones financieras para las solicitudes de ciudadanía por inversión.\n\n## Por qué importa\n\nEl impulso chino puede aliviar restricciones de acceso al crédito sin exigir una reducción generalizada de las tasas de interés. Su efecto sobre las importaciones dependerá de la composición de la demanda: renovar maquinaria o vehículos tiene consecuencias distintas de financiar servicios domésticos. La selección de proyectos y su rentabilidad determinarán si el apoyo se traduce en nueva inversión o simplemente adelanta compras que habrían ocurrido de todos modos.\n\nEn Estados Unidos, la información de Dallas publicada el martes describe un avance de los ingresos de servicios más lento, aunque el indicador de empleo mejoró. Es una medición regional, no una estimación del conjunto de la economía estadounidense. La combinación ilustra el reto de interpretar datos parciales cuando la política monetaria se encuentra en una fase restrictiva.\n\n## Mercados globales\n\nLa atención internacional se concentra en las actas de la Reserva Federal previstas para esta tarde. La decisión del 9 de diciembre ya elevó el rango objetivo a 4%-4,25%; las actas pueden ayudar a entender cómo ponderó el comité las señales de actividad y los riesgos de inflación. No contienen necesariamente una decisión sobre la próxima reunión.\n\nEn América Latina, Argentina publicó las condiciones para considerar una inversión elegible dentro de su programa de ciudadanía. La resolución prevé, entre las alternativas individuales, un aporte al Tesoro de US$500.000 o la adquisición de deuda especialmente emitida por un mínimo de US$1 millón, con vencimiento a siete años y sin intereses. La obtención de ciudadanía sigue sujeta a evaluación y no se deriva automáticamente de la inversión.\n\n## Chile\n\nSi el incentivo chino se convierte en demanda adicional de bienes durables, equipamiento y construcción, podría mejorar las perspectivas para proveedores internacionales de metales. El canal es especialmente relevante para una economía exportadora de cobre. Sin embargo, financiar actividades de servicios locales no produce necesariamente el mismo efecto sobre las importaciones.\n\nLa política estadounidense influye por otra vía: el rendimiento requerido para financiar empresas y Estados, así como la valoración de las monedas emergentes. La evolución conjunta de ambos factores será más importante que la lectura aislada de un anuncio de estímulo.\n\n## Tasas, monedas y commodities\n\nEl riesgo energético sigue presente, aunque la reacción del petróleo al comienzo de la jornada del miércoles fue descendente. Reuters relacionó esa evolución con indicios de acumulación de inventarios de crudo en Estados Unidos y la reacción contenida del mercado a nuevas tensiones en Medio Oriente. La información de inventarios procedente del sector privado aún debe contrastarse con la publicación oficial.\n\nLa coexistencia de incertidumbre energética y tasas restrictivas significa que una corrección puntual del petróleo no basta para concluir que ha desaparecido la presión sobre los precios.\n\n## Qué observar\n\n- La aplicación de los programas chinos a partir de enero y su efecto en pedidos industriales y consumo.\n- Las actas de la Fed a las 14:00 de Nueva York, 16:00 de Santiago.\n- Los datos oficiales de inventarios de energía y la continuidad del suministro internacional.\n- Las normas de implementación y el flujo efectivo de fondos de la iniciativa argentina.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 1
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md",
+          "candidate_id": "CAND-f971984850c3843c",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "markets",
+          "publication_state": "published",
+          "published_title": "La curva estadounidense se empina y las tecnológicas pierden terreno",
+          "published_summary": "El martes Wall Street cerró a la baja mientras aumentaron las rentabilidades de los bonos largos. Asia ofrece señales mixtas el miércoles, el crudo cede y el dólar presiona al peso chileno.",
+          "published_at": "2026-12-30T06:36:00-03:00",
+          "cutoff_at": "2026-12-30T06:16:56-03:00",
+          "tags": [
+            "mercados",
+            "renta-fija",
+            "divisas",
+            "tecnologia"
+          ],
+          "sources": [
+            {
+              "name": "Tesoro de Estados Unidos — curva diaria de rendimientos",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve"
+            },
+            {
+              "name": "Associated Press — cierre bursátil del 29 de diciembre",
+              "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531"
+            },
+            {
+              "name": "Reuters — cierre de Wall Street",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+            },
+            {
+              "name": "Reuters — mercados asiáticos del 30 de diciembre",
+              "url": "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134"
+            },
+            {
+              "name": "Reuters — evolución del petróleo del 30 de diciembre",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            },
+            {
+              "name": "La Tercera — dólar y cobre durante el 29 de diciembre",
+              "url": "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-01",
+              "statement": "El rendimiento oficial del Treasury a diez años subió tres puntos base al 5,07% el martes.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Bonos largos",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-02",
+              "statement": "El Nasdaq perdió 0,6% en el cierre del martes, frente al descenso de 0,3% del S&P 500.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Tecnología cede",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-f971984850c3843c-CLM-03",
+              "statement": "El dólar avanzó en Chile durante el martes y la menor liquidez de fin de año amplifica la cautela.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Peso bajo presión",
+                "publication_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=6&type=daily_treasury_yield_curve",
+                "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+                "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+                "https://www.zawya.com/en/capital-markets/asian-shares-rise-dollar-steady-ahead-of-fed-minutes-3340134",
+                "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+                "https://copesa-la-tercera-prod.cdn.arcpublishing.com/pulso/noticia/el-valor-del-dolar-en-chile-el-29-de-diciembre-de-2026/"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "e4aaf0f6f51d26defd4437d5cc0d82e62a631b2e2e3c67d7a43feaa078072e4d",
+          "published_body_excerpt": "## Desarrollo\n\nLas tasas de largo plazo volvieron a ganar protagonismo en el cierre estadounidense del martes 29 de diciembre. La curva publicada por el Tesoro situó el rendimiento a diez años en 5,07%, frente a 5,04% el lunes. El plazo de dos años se mantuvo en 4,85%, de modo que la diferencia entre ambos vencimientos pasó de diecinueve a veintidós puntos base. No todos los tramos de renta fija reaccionaron de igual manera.\n\nLa renta variable estadounidense también mostró diferencias internas: el S&P 500 cedió 0,3%, el Nasdaq retrocedió 0,6% y el Dow Jones perdió 0,1% al cierre del martes, según Associated Press. La debilidad fue más visible en las grandes compañías tecnológicas; Reuters destacó que las acciones del sector energético avanzaron pese al descenso del crudo. La combinación indica que el mercado no se movió simplemente en bloque.\n\nEn la sesión asiática del miércoles, los reportes de Reuters de primera hora mostraban avances en Japón y Hong Kong y pérdidas en Corea del Sur. Son observaciones de negociación y no deben confundirse con los cierres definitivos. Los futuros estadounidenses cotizaban con pequeños avances en ese mismo reporte, una señal insuficiente todavía para afirmar una reversión de la jornada anterior.\n\nEn materias primas, a las 07:20 UTC del miércoles (04:20 Santiago), Reuters informó un descenso del Brent de 1,4% y del WTI de 1,2%. La magnitud de esos cambios contrastó con la persistencia de incertidumbre energética. En Chile, la prensa local registró un dólar al alza hacia el cierre del martes y un comportamiento débil del cobre en la sesión; no se dispone todavía del cierre de este miércoles.\n\n## Implicancias y riesgos\n\nLa ampliación de la distancia entre tasas largas y cortas importa para el costo de financiar proyectos y para valorar acciones de crecimiento. Si los rendimientos largos aumentan aunque los cortos no cambien, atribuir todo el movimiento a una próxima decisión de la Fed sería excesivo. Las expectativas de inflación, oferta de deuda y primas por mantener bonos de plazo extendido también pueden intervenir.\n\nPara los mercados emergentes, los mayores rendimientos estadounidenses elevan la competencia por el capital. Eso puede dificultar una recuperación cambiaria aun si determinadas materias primas mejoran. En el caso del peso chileno, el cobre y la tasa estadounidense pueden enviar señales contrapuestas.\n\nLa baja negociación habitual del cierre de año puede amplificar las oscilaciones. Por ese motivo, los movimientos de hoy deben evaluarse junto con su persistencia al retornar volúmenes normales en enero. La evidencia disponible no permite atribuir una intención definitiva a los inversores ni anticipar los próximos movimientos de los bancos centrales.\n\n## Qué observar\n\n- Si, tras las actas de la Fed, el tramo de diez años amplía o devuelve su avance.\n- La participación de sectores no tecnológicos en un eventual rebote bursátil.\n- Las cifras oficiales de inventarios y la respuesta del petróleo a nueva información sobre oferta.\n- La apertura cambiaria chilena y la relación entre cobre, dólar y rendimientos externos.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 2
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md",
+          "candidate_id": "CAND-bd1060d82ceb85a8",
+          "lineage_id": null,
+          "editorial_date": "2026-12-30",
+          "section": "national",
+          "publication_state": "published",
+          "published_title": "El crédito comercial acelera, pero el consumo sigue rezagado",
+          "published_summary": "La CMF informó que las colocaciones bancarias crecieron 3,25% real anual en noviembre. El impulso empresarial no se extiende al crédito de consumo y la mora de vivienda exige una lectura más cautelosa.",
+          "published_at": "2026-12-30T06:35:58-03:00",
+          "cutoff_at": "2026-12-30T06:15:58-03:00",
+          "tags": [
+            "chile",
+            "banca",
+            "credito"
+          ],
+          "sources": [
+            {
+              "name": "CMF — desempeño bancario y de cooperativas a noviembre de 2026",
+              "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026"
+            },
+            {
+              "name": "Banco Central de Chile — IPoM de diciembre",
+              "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-01",
+              "statement": "Las colocaciones comerciales crecieron 5,86% real interanual y lideraron el dinamismo del crédito.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Crédito comercial",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-02",
+              "statement": "La cartera de consumo mantiene una contracción, en contraste con los créditos empresariales.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Consumo rezagado",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            },
+            {
+              "claim_id": "CAND-bd1060d82ceb85a8-CLM-03",
+              "statement": "Mejoró la mora agregada respecto de octubre, pero la mora de vivienda aumentó.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Riesgo desigual",
+                "publication_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md"
+              },
+              "sources": [
+                "https://www.cmfchile.cl/cmf/prensa/Comunicados/115886%3ACMF-informa-el-desempeno-de-bancos-y-cooperativas-supervisadas-a-noviembre-de-2026",
+                "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026"
+              ],
+              "fact_date": "2026-12-30"
+            }
+          ],
+          "content_hash_sha256": "b92c0b95b86cd4092f7ad8fcafcd3c174e978f9664c7b1a46d8cea0497c6281b",
+          "published_body_excerpt": "## Desarrollo\n\nEl sistema bancario chileno recibió el último informe de desempeño del año con una señal de recuperación parcial. La Comisión para el Mercado Financiero publicó el 29 de diciembre el balance a noviembre: las colocaciones totales aumentaron 3,25% real frente al mismo mes de 2025, con un avance de 5,86% en la cartera comercial. El crédito de consumo, en cambio, continuó disminuyendo.\n\nLa diferencia es importante porque el financiamiento empresarial responde tanto a nuevas inversiones como a necesidades de liquidez o refinanciamiento. El crecimiento del saldo de deuda no permite distinguir automáticamente esas finalidades. Para evaluar si respalda una mejora de la economía real, será necesario observar también gasto en capital, actividad y empleo.\n\nLa mora bancaria de al menos noventa días bajó marginalmente del 2,33% al 2,32% entre octubre y noviembre. La situación de vivienda fue distinta: en esa cartera aumentó el indicador de mora prolongada. Las cooperativas, con una mayor concentración relativa en préstamos de consumo, mostraron una desaceleración y un incremento de la mora agregada de 2,37% a 2,41%.\n\n## Implicancias y riesgos\n\nUna parte del sistema financiero puede avanzar aun cuando muchos hogares enfrentan restricciones de presupuesto. Por eso, es prematuro extrapolar el dinamismo de la banca comercial a ventas minoristas o recuperación de la demanda interna. La distinta evolución de bancos y cooperativas también muestra que la composición de los préstamos importa para interpretar la exposición de cada institución.\n\nEl diagnóstico es consistente con la preocupación del Banco Central por la debilidad del gasto privado en su IPoM de diciembre. No demuestra por sí solo que se haya adelantado la recuperación prevista para 2027. Un mayor crédito a empresas podría facilitar proyectos postergados, pero su impacto dependerá de la inversión que efectivamente financie y de las condiciones de contratación.\n\nPara una entidad financiera, el desafío de los próximos meses consiste en combinar capacidad de originación con evaluación de riesgo diferenciada por deudor. Los cambios pequeños de la mora agregada pueden ocultar deterioros en segmentos concretos, especialmente donde las obligaciones se extienden por muchos años.\n\n## Qué observar\n\n- La evolución de la cartera comercial y su relación con la inversión efectiva.\n- La trayectoria del crédito de consumo y las ventas del comercio.\n- La mora hipotecaria de largo atraso y la capacidad de los hogares para cumplir sus cuotas.\n- El próximo informe mensual de la CMF para confirmar si la mejora agregada persiste.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW",
+            "SECTION_MATCH"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 3
+        },
         {
           "record_ref": "src/content/editions/2026-12-29-daily-industria-global-crecimiento-desigual.md",
           "candidate_id": "CAND-feeb38396059a5be",
@@ -1988,8 +3081,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 1
+          "age_days": 2,
+          "retrieval_rank": 4
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-markets-dispersion-riesgo-energia.md",
@@ -2097,8 +3190,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 2
+          "age_days": 2,
+          "retrieval_rank": 5
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-national-los-bronces-continuidad-minera.md",
@@ -2200,8 +3293,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 3
+          "age_days": 2,
+          "retrieval_rank": 6
         },
         {
           "record_ref": "src/content/editions/2026-12-28-daily-fragmentacion-tecnologica-comercio.md",
@@ -2343,8 +3436,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 4
+          "age_days": 3,
+          "retrieval_rank": 7
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-markets-cautela-bursatil-rendimientos.md",
@@ -2452,8 +3545,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 5
+          "age_days": 3,
+          "retrieval_rank": 8
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-national-pagos-inmediatos-comercio.md",
@@ -2540,8 +3633,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 6
+          "age_days": 3,
+          "retrieval_rank": 9
         }
       ]
     }
@@ -2559,51 +3652,51 @@
     },
     "candidate_results": [
       {
-        "candidate_id": "CAND-4795c63b9ceffdbe",
+        "candidate_id": "CAND-3d0e699882b1adf5",
         "novelty": {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "section": "general",
-          "title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
-          "noveltyScore": 91,
+          "title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
+          "noveltyScore": 88,
           "closestPrevious": {
-            "date": "2026-12-29",
-            "section": "markets",
-            "title": "Las bolsas divergen mientras petróleo y dólar conservan una prima de incertidumbre",
-            "similarity": 0.094
+            "date": "2026-12-30",
+            "section": "general",
+            "title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
+            "similarity": 0.118
           }
         },
         "repetition": [],
         "cross_section_overlap": []
       },
       {
-        "candidate_id": "CAND-f971984850c3843c",
+        "candidate_id": "CAND-0d9d283b04b84c06",
         "novelty": {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "section": "markets",
-          "title": "La curva estadounidense se empina y las tecnológicas pierden terreno",
-          "noveltyScore": 83,
-          "closestPrevious": {
-            "date": "2026-12-29",
-            "section": "markets",
-            "title": "Las bolsas divergen mientras petróleo y dólar conservan una prima de incertidumbre",
-            "similarity": 0.167
-          }
-        },
-        "repetition": [],
-        "cross_section_overlap": []
-      },
-      {
-        "candidate_id": "CAND-bd1060d82ceb85a8",
-        "novelty": {
-          "date": "2026-12-30",
-          "section": "national",
-          "title": "El crédito comercial acelera, pero el consumo sigue rezagado",
-          "noveltyScore": 96,
+          "title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
+          "noveltyScore": 89,
           "closestPrevious": {
             "date": "2026-12-28",
-            "section": "general",
-            "title": "La tregua comercial no elimina el riesgo de fragmentación tecnológica",
-            "similarity": 0.041
+            "section": "markets",
+            "title": "La cautela bursátil de fin de año convive con rendimientos de bonos elevados",
+            "similarity": 0.109
+          }
+        },
+        "repetition": [],
+        "cross_section_overlap": []
+      },
+      {
+        "candidate_id": "CAND-c123d035d8052fc8",
+        "novelty": {
+          "date": "2026-12-31",
+          "section": "national",
+          "title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
+          "noveltyScore": 98,
+          "closestPrevious": {
+            "date": "2026-12-28",
+            "section": "national",
+            "title": "El Banco Central propone abrir los pagos a comercios mediante transferencias",
+            "similarity": 0.022
           }
         },
         "repetition": [],
