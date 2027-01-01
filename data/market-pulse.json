@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "partial",
   "usage": "lab-evaluation",
-  "generatedAt": "2027-01-01T09:41:15.239Z",
+  "generatedAt": "2027-01-01T18:41:44.335Z",
   "timeZone": "America/Santiago",
   "assets": [
     {
@@ -112,10 +112,11 @@
       "effectiveAt": "2026-12-31T21:30:26.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
-      "status": "current",
+      "status": "delayed",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "delayed",
+      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
     },
     {
       "id": "nasdaq",
@@ -128,10 +129,11 @@
       "effectiveAt": "2026-12-31T22:15:59.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
-      "status": "current",
+      "status": "delayed",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "delayed",
+      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
     },
     {
       "id": "dow",
@@ -144,10 +146,11 @@
       "effectiveAt": "2026-12-31T21:30:41.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI",
-      "status": "current",
+      "status": "delayed",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "delayed",
+      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
     },
     {
       "id": "stoxx50",
@@ -160,11 +163,10 @@
       "effectiveAt": "2026-12-31T17:00:00.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ESTOXX50E",
-      "status": "delayed",
+      "status": "current",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "delayed",
-      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
+      "freshnessState": "closed"
     },
     {
       "id": "ipsa",
@@ -194,10 +196,11 @@
       "effectiveAt": "2026-12-31T19:59:54.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX",
-      "status": "current",
+      "status": "delayed",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "delayed",
+      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
     },
     {
       "id": "brent",
@@ -227,10 +230,11 @@
       "effectiveAt": "2026-12-31T21:59:55.000Z",
       "provider": "yahoo-public-chart",
       "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF",
-      "status": "current",
+      "status": "delayed",
       "quoteBasis": "exchange-quote",
       "displayEligible": true,
-      "freshnessState": "closed"
+      "freshnessState": "delayed",
+      "freshnessNote": "último dato disponible; no es una cotización en tiempo real"
     },
     {
       "id": "eurusd",
@@ -268,11 +272,11 @@
       "id": "bitcoin",
       "label": "Bitcoin",
       "group": "crypto",
-      "value": 49488,
+      "value": 49046,
       "unit": "usd",
-      "changePercent": -2.73,
+      "changePercent": -0.03,
       "trend": "down",
-      "effectiveAt": "2027-01-01T09:41:15.239Z",
+      "effectiveAt": "2027-01-01T18:41:44.335Z",
       "provider": "coingecko-public",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
       "status": "current",
@@ -293,7 +297,19 @@
     { "id": "fx-global", "ok": true, "provider": "frankfurter-ecb" },
     { "id": "bitcoin", "ok": true, "provider": "coingecko-public" },
     {
-      "id": "stoxx50-freshness",
+      "id": "sp500-freshness",
+      "ok": true,
+      "delayed": true,
+      "warning": "último dato disponible; no es una cotización en tiempo real"
+    },
+    {
+      "id": "nasdaq-freshness",
+      "ok": true,
+      "delayed": true,
+      "warning": "último dato disponible; no es una cotización en tiempo real"
+    },
+    {
+      "id": "dow-freshness",
       "ok": true,
       "delayed": true,
       "warning": "último dato disponible; no es una cotización en tiempo real"
@@ -305,14 +321,26 @@
       "warning": "Último cierre verificado: 2026-12-31; no corresponde a la sesión actual"
     },
     {
+      "id": "ust10y-freshness",
+      "ok": true,
+      "delayed": true,
+      "warning": "último dato disponible; no es una cotización en tiempo real"
+    },
+    {
       "id": "brent-freshness",
+      "ok": true,
+      "delayed": true,
+      "warning": "último dato disponible; no es una cotización en tiempo real"
+    },
+    {
+      "id": "gold-freshness",
       "ok": true,
       "delayed": true,
       "warning": "último dato disponible; no es una cotización en tiempo real"
     }
   ],
   "historyWindowDays": 30,
-  "historyGeneratedAt": "2027-01-01T09:41:25.467Z",
+  "historyGeneratedAt": "2027-01-01T18:41:45.290Z",
   "history": [
     {
       "id": "usdclp",
@@ -457,6 +485,6 @@
       "observations": 21
     }
   ],
-  "freshnessCheckedAt": "2027-01-01T09:41:25.938Z",
+  "freshnessCheckedAt": "2027-01-01T18:41:45.384Z",
   "freshnessPolicy": "market-sessions-v3"
 }
