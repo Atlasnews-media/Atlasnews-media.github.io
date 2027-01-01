@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "f2d6ddccdefe4208dd09248c3888eff4fcb4d394",
-  "buildCommit": "f2d6ddccdefe4208dd09248c3888eff4fcb4d394",
+  "sourceCommit": "83b9b0d0d64f9f541e5f96bf29e7991e694e4576",
+  "buildCommit": "83b9b0d0d64f9f541e5f96bf29e7991e694e4576",
   "latestDaily": {
-    "id": "2026-12-31-daily-barreras-comerciales-industria",
+    "id": "2027-01-01-daily-corea-exportaciones-record",
     "editionSlot": "morning",
-    "issueNumber": 140,
-    "title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
-    "publishedAt": "2026-12-31T06:30:16-03:00",
-    "cutoffAt": "2026-12-31T06:00:15-03:00"
+    "issueNumber": 141,
+    "title": "Corea del Sur abre 2027 con exportaciones récord y una economía mundial más fragmentada",
+    "publishedAt": "2027-01-01T06:30:42-03:00",
+    "cutoffAt": "2027-01-01T06:00:47-03:00"
   },
   "latestNational": {
-    "id": "2026-12-31-national-empleo-informalidad",
+    "id": "2027-01-01-national-industria-comercio",
     "editionSlot": "morning",
-    "title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
-    "publishedAt": "2026-12-31T06:30:16-03:00",
-    "cutoffAt": "2026-12-31T06:10:51-03:00"
+    "title": "La industria chilena retrocede mientras el comercio crece antes del cierre de 2026",
+    "publishedAt": "2027-01-01T06:30:42-03:00",
+    "cutoffAt": "2027-01-01T06:11:02-03:00"
   },
   "latestMarkets": {
-    "id": "2026-12-31-markets-divergencia-cierres-crudo",
+    "id": "2027-01-01-markets-cierres-tasas-petroleo",
     "editionSlot": "morning",
-    "title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
-    "publishedAt": "2026-12-31T06:30:16-03:00",
-    "cutoffAt": "2026-12-31T06:11:58-03:00"
+    "title": "Wall Street cierra 2026 con pérdidas y el petróleo y las tasas vuelven a subir",
+    "publishedAt": "2027-01-01T06:30:42-03:00",
+    "cutoffAt": "2027-01-01T06:11:50-03:00"
   },
   "morningPackage": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "editionSlot": "morning",
-    "generalId": "2026-12-31-daily-barreras-comerciales-industria",
+    "generalId": "2027-01-01-daily-corea-exportaciones-record",
     "generalPublished": true,
-    "nationalId": "2026-12-31-national-empleo-informalidad",
+    "nationalId": "2027-01-01-national-industria-comercio",
     "nationalPublished": true,
-    "marketsId": "2026-12-31-markets-divergencia-cierres-crudo",
+    "marketsId": "2027-01-01-markets-cierres-tasas-petroleo",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 177,
+    "daily": 178,
     "weekly": 4,
-    "national": 170,
-    "markets": 169,
+    "national": 171,
+    "markets": 170,
     "readings": 17,
-    "total": 537
+    "total": 540
   },
   "indicators": {
     "status": "current",
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }
