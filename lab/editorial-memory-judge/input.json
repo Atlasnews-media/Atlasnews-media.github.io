@@ -2,12 +2,12 @@
   "schema_version": 1,
   "experiment_id": "EXP-011",
   "mode": "LAB_ONLY",
-  "generated_at": "2026-12-31T18:16:13.883Z",
+  "generated_at": "2027-01-01T18:35:02.243Z",
   "source": {
     "repository": "Atlasnews-media/ATLAS_NEWS_V2",
     "source_ref": "main",
-    "source_commit": "f2d6ddccdefe4208dd09248c3888eff4fcb4d394",
-    "editorial_date": "2026-12-31"
+    "source_commit": "83b9b0d0d64f9f541e5f96bf29e7991e694e4576",
+    "editorial_date": "2027-01-01"
   },
   "skill_snapshot": {
     "name": "atlas-editorial-memory",
@@ -74,339 +74,735 @@
   ],
   "candidates": [
     {
-      "record_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md",
-      "candidate_id": "CAND-3d0e699882b1adf5",
+      "record_ref": "src/content/editions/2027-01-01-daily-corea-exportaciones-record.md",
+      "candidate_id": "CAND-468c3bd642aac71d",
       "lineage_id": null,
-      "editorial_date": "2026-12-31",
+      "editorial_date": "2027-01-01",
       "section": "general",
       "publication_state": "published",
-      "published_title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
-      "published_summary": "Estados Unidos aplicará aranceles al cobre refinado, China muestra una recuperación industrial incompleta y Brasil busca una respuesta a las restricciones europeas. Las actas de la Fed refuerzan la cautela monetaria.",
-      "published_at": "2026-12-31T06:30:16-03:00",
-      "cutoff_at": "2026-12-31T06:00:15-03:00",
+      "published_title": "Corea del Sur abre 2027 con exportaciones récord y una economía mundial más fragmentada",
+      "published_summary": "Las exportaciones surcoreanas crecieron 103,3% en diciembre, por encima de lo esperado. El auge de los semiconductores convive con nuevas barreras comerciales y cambios regulatorios en Europa y América.",
+      "published_at": "2027-01-01T06:30:42-03:00",
+      "cutoff_at": "2027-01-01T06:00:47-03:00",
       "tags": [
+        "economia-global",
         "comercio-internacional",
-        "cobre",
-        "industria",
-        "politica-monetaria"
+        "semiconductores",
+        "industria"
       ],
       "sources": [
         {
-          "name": "Casa Blanca — proclamación sobre cobre refinado, 30 de diciembre",
-          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+          "name": "Ministerio de Comercio, Industria y Recursos de Corea del Sur — comercio exterior",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1"
         },
         {
-          "name": "Casa Blanca — ficha informativa del cobre",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+          "name": "Comunicado oficial surcoreano — resultados anuales y mensuales",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979168"
         },
         {
-          "name": "Oficina Nacional de Estadísticas de China — PMI de diciembre",
-          "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
+          "name": "Reuters — exportaciones de Corea del Sur",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
         },
         {
-          "name": "Reserva Federal — actas de diciembre publicadas el 30",
-          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+          "name": "Reuters — aranceles estadounidenses a vehículos canadienses",
+          "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
         },
         {
-          "name": "Ministerio de Agricultura de Brasil — reciprocidad económica",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-"
+          "name": "Gobierno británico — ajuste de carbono en frontera",
+          "url": "https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam"
         },
         {
-          "name": "Casa Blanca — proclamación AGOA",
-          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+          "name": "Gobierno británico — política y calendario del ajuste de carbono",
+          "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        },
+        {
+          "name": "Primer ministro de Singapur — mensaje de Año Nuevo",
+          "url": "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/"
+        },
+        {
+          "name": "Brasil — Decreto 13.219 sobre salario mínimo",
+          "url": "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
         }
       ],
       "related_entities": [],
       "claims": [
         {
-          "claim_id": "CAND-3d0e699882b1adf5-CLM-01",
-          "statement": "El arancel será de 15% durante 2027 y de 30% desde 2028, sujeto a posteriores modificaciones.",
+          "claim_id": "CAND-468c3bd642aac71d-CLM-01",
+          "statement": "Diciembre registró US$141.300 millones, 103,3% más que un año antes, frente al 87,9% que anticipaba el sondeo.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Estados Unidos grava el cobre refinado desde enero",
-            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+            "label": "Las exportaciones de Corea del Sur superan las previsiones",
+            "publication_ref": "src/content/editions/2027-01-01-daily-corea-exportaciones-record.md"
           },
           "sources": [
-            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
-            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
-            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
-            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1",
+            "https://www.korea.kr/news/policyNewsView.do?newsId=148979168",
+            "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+            "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+            "https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+            "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+            "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/",
+            "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-3d0e699882b1adf5-CLM-02",
-          "statement": "El PMI industrial sube a 49,5 en diciembre, mientras los pedidos nuevos caen a 49,3.",
+          "claim_id": "CAND-468c3bd642aac71d-CLM-02",
+          "statement": "La tasa pasa de 25% a 35%, mientras las reglas preferenciales determinan la base gravable.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "La producción china mejora, pero los pedidos retroceden",
-            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+            "label": "Estados Unidos eleva el arancel a vehículos canadienses",
+            "publication_ref": "src/content/editions/2027-01-01-daily-corea-exportaciones-record.md"
           },
           "sources": [
-            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
-            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
-            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
-            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1",
+            "https://www.korea.kr/news/policyNewsView.do?newsId=148979168",
+            "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+            "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+            "https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+            "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+            "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/",
+            "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-3d0e699882b1adf5-CLM-03",
-          "statement": "Las actas de diciembre muestran preocupación por la amplitud y persistencia de las presiones inflacionarias.",
+          "claim_id": "CAND-468c3bd642aac71d-CLM-03",
+          "statement": "Los importadores de bienes alcanzados deben conservar registros desde enero; la primera declaración vence en 2028.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "La Fed anticipa que podrían ser necesarias más alzas",
-            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+            "label": "Reino Unido inicia su ajuste de carbono en frontera",
+            "publication_ref": "src/content/editions/2027-01-01-daily-corea-exportaciones-record.md"
           },
           "sources": [
-            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
-            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
-            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
-            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1",
+            "https://www.korea.kr/news/policyNewsView.do?newsId=148979168",
+            "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+            "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+            "https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+            "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+            "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/",
+            "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-3d0e699882b1adf5-CLM-04",
-          "statement": "Dos ministerios solicitaron iniciar el procedimiento para posibles contramedidas provisionales; todavía no se aplican.",
+          "claim_id": "CAND-468c3bd642aac71d-CLM-04",
+          "statement": "El primer ministro destacó tres años de crecimiento de al menos 5%, pero alertó sobre costos y empleo.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Brasil abre una vía de respuesta comercial ante Europa",
-            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+            "label": "Singapur advierte que su fuerte crecimiento no es permanente",
+            "publication_ref": "src/content/editions/2027-01-01-daily-corea-exportaciones-record.md"
           },
           "sources": [
-            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
-            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
-            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
-            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1",
+            "https://www.korea.kr/news/policyNewsView.do?newsId=148979168",
+            "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+            "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+            "https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+            "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+            "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/",
+            "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-3d0e699882b1adf5-CLM-05",
-          "statement": "Una proclamación retira a ambos países del programa AGOA desde el 1 de enero de 2027.",
+          "claim_id": "CAND-468c3bd642aac71d-CLM-05",
+          "statement": "El piso mensual aumenta a 1.743 reales desde el 1 de enero, según el decreto presidencial.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Sudáfrica y Ruanda pierden preferencias estadounidenses",
-            "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+            "label": "Brasil inicia el año con un nuevo salario mínimo",
+            "publication_ref": "src/content/editions/2027-01-01-daily-corea-exportaciones-record.md"
           },
           "sources": [
-            "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-            "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
-            "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
-            "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
-            "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1",
+            "https://www.korea.kr/news/policyNewsView.do?newsId=148979168",
+            "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+            "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+            "https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+            "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+            "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/",
+            "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         }
       ],
-      "content_hash_sha256": "3fba12806c7ab5ece6e4f05c7bbb4ca6acb1eb46e82c94e45cef458708812e04",
-      "published_body_markdown": "## Hecho central\n\nEl último día de 2026 encuentra a la economía mundial ante un aumento de las barreras comerciales y una recuperación industrial que aún no es uniforme. Washington formalizó el miércoles un arancel adicional al cobre refinado: 15% durante 2027 y 30% a partir de 2028, salvo modificaciones posteriores. La administración estadounidense argumenta que busca acelerar su capacidad de refinación y reducir su dependencia de importaciones.\n\nLa medida distingue el metal refinado de otras categorías de productos de cobre ya sujetas a regulaciones anteriores. También autoriza negociaciones con socios comerciales. Por tanto, la aplicación efectiva depende de las partidas aduaneras y de eventuales acuerdos; no equivale a un impuesto uniforme sobre toda la producción minera mundial.\n\nEn Asia, la encuesta industrial oficial de China para diciembre, difundida este jueves, muestra una mejoría limitada: el indicador manufacturero pasó de 49,4 a 49,5, todavía por debajo del umbral de expansión de 50. El índice de producción avanzó a 51,2, pero el de pedidos nuevos descendió a 49,3. La recuperación de la oferta no se traduce automáticamente en una demanda más fuerte.\n\n## En una mirada\n\n- Estados Unidos aplicará un arancel al cobre refinado desde enero.\n- La producción manufacturera china crece mientras la demanda medida por pedidos sigue débil.\n- Las actas de la Reserva Federal muestran una disposición a continuar el ajuste si las condiciones lo requieren.\n- Brasil solicitó iniciar el procedimiento de reciprocidad económica frente a restricciones europeas.\n- Sudáfrica y Ruanda dejarán de beneficiarse del programa preferencial AGOA desde enero.\n\n## Por qué importa\n\nLas nuevas medidas de acceso a mercados pueden alterar los itinerarios de abastecimiento aunque no reduzcan la extracción mundial de minerales. La expansión de capacidad industrial requiere tiempo, mientras los impuestos pueden afectar de inmediato el costo de importación. Para los fabricantes, gana importancia la ubicación de sus proveedores y el tratamiento de cada producto en aduanas. La encuesta china ofrece un contrapeso: si los pedidos no acompañan a la producción, el estímulo interno anunciado recientemente deberá probar su capacidad para sostener la demanda efectiva.\n\n## Mercados globales\n\nBrasil confirmó el 29 de diciembre una solicitud conjunta de sus ministerios de Relaciones Exteriores y Agricultura para evaluar medidas temporales de respuesta frente a la Unión Europea por las restricciones a las exportaciones brasileñas de aves y miel. Se trata de la apertura de un procedimiento, no de contramedidas ya vigentes. La disputa revela que la existencia de un acuerdo comercial no elimina los conflictos de acceso sectorial.\n\nEn África, la proclamación estadounidense del 30 de diciembre termina la condición de Sudáfrica y Ruanda como beneficiarios del programa AGOA desde el 1 de enero. El programa general conserva su marco de preferencias hasta fines de 2028 para países elegibles. Las consecuencias concretas dependerán de los productos y de la capacidad de los exportadores afectados para adaptar sus destinos comerciales.\n\n## Chile\n\nPara Chile, el arancel al cobre refinado puede repercutir a través de las condiciones de acceso a Estados Unidos, las primas regionales y la eventual redistribución de embarques. No se deduce de la norma que todo el cobre chileno pagará necesariamente la misma tarifa: la clasificación del producto y cualquier tratamiento comercial aplicable deberán comprobarse. La evolución de los pedidos industriales chinos es otro canal relevante para la demanda internacional de metales.\n\n## Tasas, monedas y commodities\n\nLas actas de la Reserva Federal, divulgadas el miércoles, añaden información a su decisión del 9 de diciembre. Casi todos los participantes consideraron probable que se requieran aumentos adicionales de la tasa bajo sus escenarios centrales. La inquietud se relaciona con una inflación persistente, costos energéticos, aranceles y la inversión en centros de datos. No es una subida aprobada para enero: la decisión dependerá de los datos y la evaluación de riesgos.\n\nEl contraste entre restricciones comerciales y demanda industrial desigual aumenta la necesidad de distinguir el costo local de los metales de sus referencias internacionales. Una prima de importación en un mercado no implica por sí sola una subida equivalente del precio mundial.\n\n## Qué observar\n\n- La entrada en vigor de las partidas aduaneras del cobre refinado y posibles acuerdos comerciales específicos.\n- Los pedidos manufactureros chinos y la ejecución de sus programas de apoyo al consumo.\n- El avance formal del procedimiento brasileño y las respuestas regulatorias de la Unión Europea.\n- Los cambios en el acceso preferencial de los exportadores africanos a Estados Unidos.\n- Los próximos datos estadounidenses de inflación y empleo antes de la reunión de la Fed del 26 y 27 de enero."
+      "content_hash_sha256": "350197b6aa06237891c5d2391d91955b966b85c5b0191e774adfb4fa8602e9ad",
+      "published_body_markdown": "## Hecho central\n\nLa primera señal económica de 2027 llega desde Asia. El Ministerio de Comercio, Industria y Recursos de Corea del Sur informó que las ventas externas alcanzaron US$141.300 millones en diciembre, un crecimiento interanual de 103,3%. Es un resultado superior al aumento de 87,9% que anticipaba el sondeo publicado el 29 de diciembre. El registro oficial permite distinguir ahora una expectativa de un desempeño efectivamente observado.\n\nLos semiconductores explican gran parte de la expansión: sus despachos sumaron US$74.450 millones y crecieron aproximadamente 258%. La inversión en infraestructura de inteligencia artificial sostiene la demanda, pero también influyó la concentración de envíos hacia fin de año. Las exportaciones distintas de semiconductores aumentaron 37%; el avance no se reduce a un único producto, aunque su magnitud sí depende considerablemente de la electrónica. La comparación utiliza valores en dólares, no volúmenes físicos.\n\nEn el conjunto de 2026 las ventas externas superaron US$1,19 billones. El ministerio estima que Corea podría ubicarse como cuarto exportador mundial; ese lugar aún depende de la consolidación de los datos internacionales. El saldo comercial de diciembre fue de US$61.580 millones.\n\n## En una mirada\n\n- Corea del Sur confirmó un crecimiento interanual de exportaciones de 103,3% en diciembre, superior al previsto.\n- Estados Unidos elevará de 25% a 35% la tarifa aplicada a vehículos de Canadá bajo las condiciones anunciadas.\n- Reino Unido comienza hoy a exigir registro de importaciones alcanzadas por su mecanismo de ajuste de carbono.\n- Singapur reconoce que el desempeño de los últimos tres años no puede extrapolarse indefinidamente.\n- En Brasil entra en vigor un salario mínimo mensual de 1.743 reales.\n\n## Por qué importa\n\nUna expansión tan concentrada en componentes electrónicos modifica la distribución de ingresos dentro de las cadenas mundiales de suministro. La capacidad de inversión de proveedores tecnológicos aumenta, pero la dependencia de un mismo ciclo deja a la industria expuesta a cambios en los pedidos y en las condiciones de financiamiento. El comercio mundial puede crecer y al mismo tiempo enfrentar más restricciones de acceso. La próxima prueba será si la demanda de infraestructura digital se convierte en productividad más amplia y pedidos sostenidos, en vez de un pico transitorio.\n\n## Mercados globales\n\nLa administración estadounidense anunció el 31 de diciembre un incremento de los gravámenes aplicables a automóviles canadienses. En los vehículos y componentes que cumplen los requisitos preferenciales del acuerdo comercial norteamericano, la aplicación sobre contenido no estadounidense hace importante la composición efectiva de cada producto. El costo no será idéntico para cada fabricante: depende de su cadena de proveedores y de las condiciones de origen.\n\nReino Unido incorpora desde hoy un mecanismo de ajuste de carbono para determinadas importaciones, como acero, aluminio y cemento. La obligación inicial de mantener documentación antecede al registro tributario de 2028 y a la primera declaración de mayo de ese año. Para productores extranjeros, determinar emisiones incorporadas y conservar evidencia de origen pasa a ser parte de la capacidad de vender en ese mercado.\n\nEn Singapur, el primer ministro Lawrence Wong destacó la resiliencia de la actividad, aunque reconoció que la economía y los hogares no experimentan necesariamente la misma mejora. En América Latina, el nuevo salario mínimo brasileño entra en vigor conforme a un decreto previo; su efecto efectivo sobre el ingreso real dependerá también de precios y empleo.\n\n## Chile\n\nLa inversión tecnológica internacional puede sostener la demanda de insumos vinculados a redes eléctricas y capacidad de procesamiento. Eso constituye un canal potencial para proveedores de materias primas, pero no permite deducir automáticamente un incremento proporcional en sus ventas ni en sus precios. Las diferencias regulatorias entre destinos también refuerzan la importancia de conocer las condiciones específicas del acceso comercial.\n\n## Tasas, monedas y commodities\n\nEl desempeño comercial asiático y las restricciones anunciadas operan en sentidos distintos sobre las expectativas de actividad y costos. El primero aporta evidencia de demanda en ciertos sectores; las segundas pueden encarecer o desviar abastecimiento. No corresponde inferir una decisión de política monetaria a partir de un único dato de comercio. Los nuevos gravámenes y exigencias ambientales requieren seguir los costos de cumplimiento efectivos antes de estimar su transmisión más general.\n\n## Qué observar\n\n- Si los pedidos de chips mantienen su ritmo al comenzar el nuevo año, una vez superada la concentración de despachos de diciembre.\n- La evolución de las negociaciones entre Estados Unidos y Canadá y la aplicación por tipo de vehículo.\n- Los procedimientos británicos de registro y verificación de emisiones de los productos alcanzados.\n- La próxima estimación de actividad de Singapur y las señales de empleo e ingresos en las economías emergentes."
     },
     {
-      "record_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md",
-      "candidate_id": "CAND-0d9d283b04b84c06",
+      "record_ref": "src/content/briefings/2027-01-01-markets-cierres-tasas-petroleo.md",
+      "candidate_id": "CAND-40a38d5634301180",
       "lineage_id": null,
-      "editorial_date": "2026-12-31",
+      "editorial_date": "2027-01-01",
       "section": "markets",
       "publication_state": "published",
-      "published_title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
-      "published_summary": "El cierre del 30 de diciembre mostró retrocesos en las bolsas estadounidenses y avances en Chile y Europa. La curva de bonos se movió de manera desigual y las cifras oficiales de inventarios aportan contexto al precio del crudo.",
-      "published_at": "2026-12-31T06:30:16-03:00",
-      "cutoff_at": "2026-12-31T06:11:58-03:00",
+      "published_title": "Wall Street cierra 2026 con pérdidas y el petróleo y las tasas vuelven a subir",
+      "published_summary": "La última rueda estadounidense combinó retrocesos bursátiles, un repunte fuerte del crudo y mayor rendimiento de los bonos del Tesoro. Chile y Estados Unidos tienen mercados cerrados este viernes.",
+      "published_at": "2027-01-01T06:30:42-03:00",
+      "cutoff_at": "2027-01-01T06:11:50-03:00",
       "tags": [
         "renta-variable",
-        "bonos",
+        "renta-fija",
         "petroleo",
         "chile"
       ],
       "sources": [
         {
-          "name": "Departamento del Tesoro de Estados Unidos — curva oficial de diciembre",
-          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+          "name": "Associated Press — cierre de índices estadounidenses del 31 de diciembre",
+          "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273"
         },
         {
-          "name": "Associated Press — cierre del 30 de diciembre",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+          "name": "Reuters — balance anual del S&P 500",
+          "url": "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/"
         },
         {
-          "name": "Diario Financiero — última rueda de la bolsa chilena",
+          "name": "Reuters — petróleo al cierre del 31 de diciembre",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+        },
+        {
+          "name": "Tesoro de Estados Unidos — curva diaria de rendimientos",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0"
+        },
+        {
+          "name": "Diario Financiero — última rueda bursátil chilena",
           "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd"
         },
         {
-          "name": "EIA — inventarios semanales de petróleo",
-          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+          "name": "BioBioChile — último cierre cambiario chileno",
+          "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/dolar-despide-el-2026-sobre-la-luca-en-chile-y-la-bolsa-cierra-al-borde-los-10-600-puntos.shtml"
         },
         {
-          "name": "Reuters — evolución de mercados al cierre del miércoles",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
-        },
-        {
-          "name": "Wall Street Journal — movimiento del petróleo del jueves",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+          "name": "NYSE — calendario oficial de negociación",
+          "url": "https://www.nyse.com/trade/hours-calendars"
         }
       ],
       "related_entities": [],
       "claims": [
         {
-          "claim_id": "CAND-0d9d283b04b84c06-CLM-01",
-          "statement": "Wall Street retrocedió el miércoles mientras Chile concluyó con avances su última rueda de 2026.",
+          "claim_id": "CAND-40a38d5634301180-CLM-01",
+          "statement": "El S&P 500 retrocedió 0,90% y el Nasdaq 0,96% en la última rueda de diciembre.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Bolsas divergentes",
-            "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+            "label": "Wall Street pierde",
+            "publication_ref": "src/content/briefings/2027-01-01-markets-cierres-tasas-petroleo.md"
           },
           "sources": [
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+            "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+            "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/",
+            "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
             "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
-            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
-            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-            "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+            "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/dolar-despide-el-2026-sobre-la-luca-en-chile-y-la-bolsa-cierra-al-borde-los-10-600-puntos.shtml",
+            "https://www.nyse.com/trade/hours-calendars"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-0d9d283b04b84c06-CLM-02",
-          "statement": "La referencia oficial a dos años cayó dos puntos base; la de treinta años subió uno.",
+          "claim_id": "CAND-40a38d5634301180-CLM-02",
+          "statement": "El Brent terminó el 31 de diciembre en US$90,33 por barril; la tasa del Tesoro a diez años fue 5,21%.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Curva no uniforme",
-            "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+            "label": "Crudo y tasas al alza",
+            "publication_ref": "src/content/briefings/2027-01-01-markets-cierres-tasas-petroleo.md"
           },
           "sources": [
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+            "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+            "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/",
+            "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
             "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
-            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
-            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-            "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+            "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/dolar-despide-el-2026-sobre-la-luca-en-chile-y-la-bolsa-cierra-al-borde-los-10-600-puntos.shtml",
+            "https://www.nyse.com/trade/hours-calendars"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-0d9d283b04b84c06-CLM-03",
-          "statement": "Los inventarios comerciales estadounidenses crecieron casi cinco millones de barriles y el crudo volvió a repuntar el jueves.",
+          "claim_id": "CAND-40a38d5634301180-CLM-03",
+          "statement": "El IPSA y el dólar local conservan sus referencias del 30 de diciembre; no son precios de hoy.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Crudo volátil",
-            "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+            "label": "Chile sin nueva rueda",
+            "publication_ref": "src/content/briefings/2027-01-01-markets-cierres-tasas-petroleo.md"
           },
           "sources": [
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+            "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+            "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/",
+            "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
             "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
-            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
-            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-            "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+            "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/dolar-despide-el-2026-sobre-la-luca-en-chile-y-la-bolsa-cierra-al-borde-los-10-600-puntos.shtml",
+            "https://www.nyse.com/trade/hours-calendars"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         }
       ],
-      "content_hash_sha256": "19013f9e6465f769f75584f440a5d51f33b7a5a15e154c3abaf77bbe6cde0541",
-      "published_body_markdown": "## Desarrollo\n\nLa sesión estadounidense del miércoles 30 de diciembre terminó con pérdidas generalizadas en renta variable. Las acciones tecnológicas estuvieron entre las más presionadas. El resultado no fue uniforme por región: la bolsa europea cerró con un avance moderado y el mercado chileno terminó en positivo la última jornada bursátil del año, según Diario Financiero. La plaza local permanece cerrada este jueves por feriado bancario, mientras Estados Unidos aún tiene una sesión pendiente.\n\nEn deuda soberana, los datos diarios del Tesoro estadounidense muestran un ajuste desigual: la referencia a dos años pasó de 4,85% el martes a 4,83% el miércoles; a diez años descendió de 5,07% a 5,06%; a treinta años subió desde 5,46% hasta 5,47%. La diferencia entre diez y dos años se amplió de 22 a 23 puntos base. Se trata de tasas oficiales interpoladas al cierre de referencia, no cotizaciones en tiempo real ni de movimientos idénticos en todos los bonos.\n\nLa dispersión de los vencimientos ayuda a interpretar la caída de las acciones sin atribuirla exclusivamente a una subida de las tasas del día. La preocupación por el valor de las inversiones tecnológicas y el costo futuro del capital persiste, aunque algunos rendimientos hayan cedido en la última rueda.\n\n## Implicancias y riesgos\n\nEn materias primas, la Administración de Información Energética de Estados Unidos publicó el miércoles las existencias para la semana terminada el 25 de diciembre. Las reservas comerciales de crudo pasaron de 423,3 a 428,3 millones de barriles, un aumento cercano a cinco millones. Las de destilados también subieron, mientras las de gasolina disminuyeron. La caída del crudo durante el miércoles coincidió con este incremento de inventarios; no demuestra una mejora duradera de la disponibilidad energética mundial.\n\nAl comienzo de la sesión internacional de este jueves, el petróleo volvió a avanzar según The Wall Street Journal ante nueva incertidumbre geopolítica. Es un movimiento intradiario y no un cierre. La combinación de una oferta física más holgada en el corto plazo y una prima de riesgo cambiante puede generar oscilaciones rápidas. El oro, por su parte, retrocedió el miércoles en un contexto de fortaleza de la moneda estadounidense, según Reuters.\n\nLa diferencia entre rentabilidad de activos chilenos expresada en pesos y en dólares sigue siendo importante: el avance anual de la bolsa local en moneda nacional fue modesto, mientras que la depreciación del peso erosionó el resultado medido en dólares, de acuerdo con Diario Financiero. Ni ese cálculo ni las variaciones de índices incorporan necesariamente todos los dividendos, impuestos y costos de una inversión individual.\n\n## Qué observar\n\n- La formación de precios en la última sesión estadounidense, recordando que la liquidez suele alterarse en jornadas de cierre de año.\n- Si los rendimientos largos convergen con los cortos o se mantiene la dispersión de la curva al reiniciarse el mercado.\n- La nueva publicación de inventarios de la EIA, prevista para el 6 de enero, y la evolución de la oferta física de petróleo.\n- El próximo cierre efectivo chileno; no interpretar el último dato del miércoles como una cotización del jueves."
+      "content_hash_sha256": "6938c9b4befa4ee1a1f0c2c720f07cd13adb93ea628d8539b0bb4cca6872ccff",
+      "published_body_markdown": "## Desarrollo\n\nLos mercados comienzan el año con el contraste entre el balance anual positivo y la debilidad de la última rueda estadounidense. El 31 de diciembre el S&P 500 retrocedió 0,90%, el Dow Jones 0,88% y el Nasdaq Composite 0,96%. Fue la cuarta sesión consecutiva de descensos de los principales índices. En el conjunto de 2026, no obstante, las tres referencias terminaron con ganancias: 6,14%, 3,03% y 5,38%, respectivamente.\n\nLa variación de un índice en una sola sesión no describe el rendimiento acumulado. El dato de cierre señala menor tolerancia al riesgo al finalizar diciembre, aun cuando el resultado anual permanece positivo. También importa distinguir el período de medición: una variación del año no es una variación diaria.\n\nEn energía, Reuters informó que los futuros del Brent terminaron el jueves en US$90,33 por barril, con un avance de 7,1%, y los del WTI en US$80,87, con un alza de 5,9%. El mercado reaccionó a noticias sobre posibles nuevas tensiones en Medio Oriente. Los precios reflejan expectativas y riesgos de abastecimiento; no demuestran por sí mismos que se haya materializado una nueva interrupción.\n\nLa curva oficial del Tesoro estadounidense del 31 de diciembre situó el rendimiento de referencia a diez años en 5,21% y el de dos años en 4,98%. Las tasas elevadas presionan las valoraciones de activos al aumentar el costo de oportunidad de mantener posiciones de larga duración. La subida del petróleo combina así un potencial shock de costos con condiciones de financiamiento exigentes.\n\n## Implicancias y riesgos\n\nLa coexistencia de petróleo al alza y acciones a la baja es distinta de un movimiento de bolsa respaldado por una mejora general de demanda. Cuando domina el riesgo de suministro, los consumidores y sectores intensivos en energía pueden enfrentar costos adicionales, aunque las empresas productoras presenten exposiciones distintas. La reacción de los bonos debe seguirse en conjunto con los datos de inflación y actividad, no como prueba aislada de una decisión de tasas futura.\n\nEn Chile no hubo rueda el 31 de diciembre por el feriado bancario. En la última sesión local, el día 30, el IPSA cerró en 10.595,96 puntos, con un avance de 0,7%; el dólar de mercado se situó en $1.024,3. No debe compararse una variación chilena del día 30 con la de Wall Street del 31 como si fueran simultáneas. La reapertura será la primera oportunidad de observar cómo se incorporan los movimientos externos posteriores a ese último cierre local.\n\n## Qué observar\n\n- La reapertura de los mercados el lunes 4 de enero, luego de la pausa de Año Nuevo.\n- Si las primas de riesgo energético ceden o se mantienen, y su eventual transmisión a la inflación y los rendimientos de bonos.\n- La diferencia entre una corrección de valoraciones tecnológicas y un cambio efectivo de sus expectativas de beneficios.\n- La actualización del tipo de cambio y el IPSA cuando vuelva la negociación local."
     },
     {
-      "record_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md",
-      "candidate_id": "CAND-c123d035d8052fc8",
+      "record_ref": "src/content/briefings/2027-01-01-national-industria-comercio.md",
+      "candidate_id": "CAND-39795cb723f08705",
       "lineage_id": null,
-      "editorial_date": "2026-12-31",
+      "editorial_date": "2027-01-01",
       "section": "national",
       "publication_state": "published",
-      "published_title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
-      "published_summary": "El informe del INE del 30 de diciembre sitúa el desempleo en 9,7% para septiembre-noviembre. Una nueva metodología de informalidad modifica la medición, pero no equivale a una mejora inmediata del empleo.",
-      "published_at": "2026-12-31T06:30:16-03:00",
-      "cutoff_at": "2026-12-31T06:10:51-03:00",
+      "published_title": "La industria chilena retrocede mientras el comercio crece antes del cierre de 2026",
+      "published_summary": "El INE informó una caída anual de 2,1% de la producción industrial en noviembre, con retrocesos en minería, manufactura y suministros. El comercio real avanzó 1,9%, con mayor dinamismo minorista.",
+      "published_at": "2027-01-01T06:30:42-03:00",
+      "cutoff_at": "2027-01-01T06:11:02-03:00",
       "tags": [
         "chile",
-        "empleo",
-        "informalidad"
+        "actividad",
+        "industria",
+        "comercio"
       ],
       "sources": [
         {
-          "name": "INE — Encuesta Nacional de Empleo, septiembre-noviembre",
-          "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf"
+          "name": "INE — Producción industrial, noviembre 2026",
+          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-producci%C3%B3n-industrial-disminuy%C3%B3-2-1-interanualmente-en-noviembre-de-2026"
         },
         {
-          "name": "INE — comunicado de empleo del 30 de diciembre",
-          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026"
+          "name": "INE — Actividad del comercio, noviembre 2026",
+          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-actividad-del-comercio-aument%C3%B3-1-9-interanualmente-en-noviembre-de-2026"
         },
         {
-          "name": "INE — actualización de la medición de informalidad",
-          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+          "name": "INE — Ventas de servicios, noviembre 2026",
+          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/el-%C3%ADndice-de-ventas-de-transporte-y-almacenamiento-a-precios-corrientes-aument%C3%B3-9-8-interanualmente-en-noviembre-de-2026"
+        },
+        {
+          "name": "Banco Central — calendario de publicaciones",
+          "url": "https://www.bcentral.cl/es/web/banco-central/noticias-y-publicaciones/prensa/calendario-eventos-economicos"
         }
       ],
       "related_entities": [],
       "claims": [
         {
-          "claim_id": "CAND-c123d035d8052fc8-CLM-01",
-          "statement": "Aumentó 1,3 puntos porcentuales frente al mismo trimestre de 2025.",
+          "claim_id": "CAND-39795cb723f08705-CLM-01",
+          "statement": "La producción industrial disminuyó 2,1% anual en noviembre, con caídas en sus tres grandes componentes.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Desocupación al 9,7%",
-            "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+            "label": "Industria pierde fuerza",
+            "publication_ref": "src/content/briefings/2027-01-01-national-industria-comercio.md"
           },
           "sources": [
-            "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
-            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
-            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-producci%C3%B3n-industrial-disminuy%C3%B3-2-1-interanualmente-en-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-actividad-del-comercio-aument%C3%B3-1-9-interanualmente-en-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/el-%C3%ADndice-de-ventas-de-transporte-y-almacenamiento-a-precios-corrientes-aument%C3%B3-9-8-interanualmente-en-noviembre-de-2026",
+            "https://www.bcentral.cl/es/web/banco-central/noticias-y-publicaciones/prensa/calendario-eventos-economicos"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-c123d035d8052fc8-CLM-02",
-          "statement": "La fuerza de trabajo creció 1,7% anual, frente al 0,3% de la ocupación.",
+          "claim_id": "CAND-39795cb723f08705-CLM-02",
+          "statement": "La actividad comercial real avanzó 1,9% anual; el comercio minorista sin vehículos creció 3,8%.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Oferta laboral supera",
-            "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+            "label": "Comercio desigual",
+            "publication_ref": "src/content/briefings/2027-01-01-national-industria-comercio.md"
           },
           "sources": [
-            "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
-            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
-            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-producci%C3%B3n-industrial-disminuy%C3%B3-2-1-interanualmente-en-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-actividad-del-comercio-aument%C3%B3-1-9-interanualmente-en-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/el-%C3%ADndice-de-ventas-de-transporte-y-almacenamiento-a-precios-corrientes-aument%C3%B3-9-8-interanualmente-en-noviembre-de-2026",
+            "https://www.bcentral.cl/es/web/banco-central/noticias-y-publicaciones/prensa/calendario-eventos-economicos"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         },
         {
-          "claim_id": "CAND-c123d035d8052fc8-CLM-03",
-          "statement": "La informalidad laboral se sitúa en 22,6% con el nuevo método; no debe empalmarse con la serie anterior.",
+          "claim_id": "CAND-39795cb723f08705-CLM-03",
+          "statement": "Las ventas de transporte y almacenamiento subieron 9,8% anual a precios corrientes.",
           "evidence": {
             "type": "PUBLISHED_HIGHLIGHT",
-            "label": "Medición renovada",
-            "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+            "label": "Servicios nominales",
+            "publication_ref": "src/content/briefings/2027-01-01-national-industria-comercio.md"
           },
           "sources": [
-            "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
-            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
-            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-producci%C3%B3n-industrial-disminuy%C3%B3-2-1-interanualmente-en-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/%C3%ADndice-de-actividad-del-comercio-aument%C3%B3-1-9-interanualmente-en-noviembre-de-2026",
+            "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/31/el-%C3%ADndice-de-ventas-de-transporte-y-almacenamiento-a-precios-corrientes-aument%C3%B3-9-8-interanualmente-en-noviembre-de-2026",
+            "https://www.bcentral.cl/es/web/banco-central/noticias-y-publicaciones/prensa/calendario-eventos-economicos"
           ],
-          "fact_date": "2026-12-31"
+          "fact_date": "2027-01-01"
         }
       ],
-      "content_hash_sha256": "6a234a36023cacf7cd3958b283a620d0dff5eb54a5ddbc9e51220c48513db2ec",
-      "published_body_markdown": "## Desarrollo\n\nLa publicación del INE del miércoles evidencia que el empleo no ha absorbido el aumento de personas que buscan participar en el mercado laboral. En el trimestre móvil septiembre-noviembre la desocupación nacional llegó a 9,7%, frente a 8,4% un año antes. La fuerza de trabajo aumentó 1,7% interanual y el número de ocupados solamente 0,3%.\n\nEl deterioro anual convive con una pequeña mejora respecto del trimestre móvil anterior. Al descontar componentes estacionales, la tasa de desempleo disminuyó una décima y quedó en 9,8%. No son resultados contradictorios: uno compara con el mismo período de 2025 y el otro mide la evolución reciente con ajuste estacional.\n\nEl crecimiento de puestos se concentró en transporte, comercio y enseñanza, mientras el total de horas efectivamente trabajadas disminuyó 0,5% en doce meses. La ocupación femenina creció 1,3% y la masculina bajó 0,4%; la desocupación afectó al 10,2% de las mujeres que integran la fuerza laboral y al 9,2% de los hombres.\n\n## Implicancias y riesgos\n\nEl informe introduce además una nueva metodología de informalidad acorde con normas estadísticas internacionales y legislación local. La tasa oficial bajo los nuevos criterios alcanza 22,6%, cuatro décimas más que un año antes. La comparación con niveles publicados mediante la definición anterior no representa una caída repentina de la informalidad: han cambiado los criterios de clasificación, entre ellos los aplicables a determinados trabajadores a honorarios y de plataformas.\n\nEl INE indica que la expansión interanual de la ocupación se explica por el aumento del trabajo informal medido con el nuevo método. El dato merece atención porque contar con un puesto no siempre supone igual estabilidad de ingresos o protección social. Para el comercio y los proveedores de servicios financieros, una mayor participación laboral sin un aumento proporcional de empleo puede limitar la recuperación de la demanda de hogares. Es un canal económico plausible, no una predicción cuantificada.\n\n## Qué observar\n\n- El comportamiento del empleo y de las horas trabajadas después de la temporada de fin de año.\n- Las revisiones de contrataciones por sector y la evolución del desempleo en datos ajustados por estacionalidad.\n- La nueva serie oficial de informalidad desde 2020, sin mezclarla con la medición histórica anterior.\n- Los datos de actividad del comercio de noviembre, programados por el INE para las 09:00 de este jueves, aún no disponibles al cierre."
+      "content_hash_sha256": "1178e4d4cc116d6472468eb4a0af17042d8781943196f7150a6c2259d43acdc0",
+      "published_body_markdown": "## Desarrollo\n\nEl último conjunto de indicadores sectoriales de 2026, difundido por el INE el jueves 31 de diciembre, revela una economía con ritmos diferentes. La producción industrial de noviembre cayó 2,1% respecto del mismo mes de 2025. La contracción se extendió a sus tres componentes principales, de modo que no puede explicarse exclusivamente por una sola rama.\n\nLa minería disminuyó 3%, con menor actividad en la extracción y procesamiento de cobre. La industria manufacturera retrocedió 1,4% y electricidad, gas y agua bajó 1,5%. El resultado confirma que el cierre de 2026 no garantiza una recuperación productiva generalizada, incluso cuando existen sectores exportadores con perspectivas favorables.\n\nEn paralelo, el indicador de actividad comercial a precios constantes aumentó 1,9% anual. El comercio minorista distinto de los vehículos avanzó 3,8%, mientras la actividad mayorista sin vehículos se contrajo 0,6%. En supermercados el avance real fue apenas 0,1%. El contraste sugiere que algunos canales de venta conservan dinamismo sin que éste sea homogéneo en el consumo cotidiano.\n\nEn servicios, la facturación nominal aumentó en siete de ocho agrupaciones. Transporte y almacenamiento registró un crecimiento de 9,8% e información y comunicaciones de 8%. Son cifras a precios corrientes: una mayor facturación no demuestra por sí sola que la cantidad de servicios prestados haya crecido en igual proporción.\n\n## Implicancias y riesgos\n\nEl desglose es especialmente útil para distinguir el ciclo doméstico de las condiciones externas. Una baja de producción minera puede reducir el aporte industrial aun cuando los precios internacionales sean favorables; asimismo, un mejor desempeño de ventas minoristas puede convivir con cautela en otras actividades. El desafío para la inversión y el empleo no depende sólo del crecimiento agregado, sino de cuánto se amplía entre sectores.\n\nEl próximo dato agregado será relevante para establecer si el impulso comercial compensa la debilidad industrial. No corresponde anticipar el resultado sumando tasas de indicadores construidos con bases y ponderaciones distintas. Tampoco se puede deducir una decisión monetaria específica solamente de los datos de noviembre.\n\n## Qué observar\n\n- El Imacec de noviembre, previsto en el calendario del Banco Central para el 4 de enero.\n- Si la producción minera recupera actividad física y la manufactura deja de mostrar contracciones.\n- La evolución del comercio minorista y mayorista en diciembre, distinguiendo ventas reales y nominales."
     }
   ],
   "retrieval": [
     {
-      "candidate_id": "CAND-3d0e699882b1adf5",
-      "retrieved_at": "2026-12-31T18:16:13.883Z",
+      "candidate_id": "CAND-468c3bd642aac71d",
+      "retrieved_at": "2027-01-01T18:35:02.243Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
         "strategy": "FULL_COMPARISON_POOL_RECALL_FIRST"
       },
       "retrieved_prior_items": [
+        {
+          "record_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md",
+          "candidate_id": "CAND-3d0e699882b1adf5",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "general",
+          "publication_state": "published",
+          "published_title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
+          "published_summary": "Estados Unidos aplicará aranceles al cobre refinado, China muestra una recuperación industrial incompleta y Brasil busca una respuesta a las restricciones europeas. Las actas de la Fed refuerzan la cautela monetaria.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:00:15-03:00",
+          "tags": [
+            "comercio-internacional",
+            "cobre",
+            "industria",
+            "politica-monetaria"
+          ],
+          "sources": [
+            {
+              "name": "Casa Blanca — proclamación sobre cobre refinado, 30 de diciembre",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+            },
+            {
+              "name": "Casa Blanca — ficha informativa del cobre",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+            },
+            {
+              "name": "Oficina Nacional de Estadísticas de China — PMI de diciembre",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
+            },
+            {
+              "name": "Reserva Federal — actas de diciembre publicadas el 30",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+            },
+            {
+              "name": "Ministerio de Agricultura de Brasil — reciprocidad económica",
+              "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-"
+            },
+            {
+              "name": "Casa Blanca — proclamación AGOA",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-01",
+              "statement": "El arancel será de 15% durante 2027 y de 30% desde 2028, sujeto a posteriores modificaciones.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Estados Unidos grava el cobre refinado desde enero",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-02",
+              "statement": "El PMI industrial sube a 49,5 en diciembre, mientras los pedidos nuevos caen a 49,3.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La producción china mejora, pero los pedidos retroceden",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-03",
+              "statement": "Las actas de diciembre muestran preocupación por la amplitud y persistencia de las presiones inflacionarias.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La Fed anticipa que podrían ser necesarias más alzas",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-04",
+              "statement": "Dos ministerios solicitaron iniciar el procedimiento para posibles contramedidas provisionales; todavía no se aplican.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Brasil abre una vía de respuesta comercial ante Europa",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-05",
+              "statement": "Una proclamación retira a ambos países del programa AGOA desde el 1 de enero de 2027.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Sudáfrica y Ruanda pierden preferencias estadounidenses",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "3fba12806c7ab5ece6e4f05c7bbb4ca6acb1eb46e82c94e45cef458708812e04",
+          "published_body_excerpt": "## Hecho central\n\nEl último día de 2026 encuentra a la economía mundial ante un aumento de las barreras comerciales y una recuperación industrial que aún no es uniforme. Washington formalizó el miércoles un arancel adicional al cobre refinado: 15% durante 2027 y 30% a partir de 2028, salvo modificaciones posteriores. La administración estadounidense argumenta que busca acelerar su capacidad de refinación y reducir su dependencia de importaciones.\n\nLa medida distingue el metal refinado de otras categorías de productos de cobre ya sujetas a regulaciones anteriores. También autoriza negociaciones con socios comerciales. Por tanto, la aplicación efectiva depende de las partidas aduaneras y de eventuales acuerdos; no equivale a un impuesto uniforme sobre toda la producción minera mundial.\n\nEn Asia, la encuesta industrial oficial de China para diciembre, difundida este jueves, muestra una mejoría limitada: el indicador manufacturero pasó de 49,4 a 49,5, todavía por debajo del umbral de expansión de 50. El índice de producción avanzó a 51,2, pero el de pedidos nuevos descendió a 49,3. La recuperación de la oferta no se traduce automáticamente en una demanda más fuerte.\n\n## En una mirada\n\n- Estados Unidos aplicará un arancel al cobre refinado desde enero.\n- La producción manufacturera china crece mientras la demanda medida por pedidos sigue débil.\n- Las actas de la Reserva Federal muestran una disposición a continuar el ajuste si las condiciones lo requieren.\n- Brasil solicitó iniciar el procedimiento de reciprocidad económica frente a restricciones europeas.\n- Sudáfrica y Ruanda dejarán de beneficiarse del programa preferencial AGOA desde enero.\n\n## Por qué importa\n\nLas nuevas medidas de acceso a mercados pueden alterar los itinerarios de abastecimiento aunque no reduzcan la extracción mundial de minerales. La expansión de capacidad industrial requiere tiempo, mientras los impuestos pueden afectar de inmediato el costo de importación. Para los fabricantes, gana importancia la ubicación de sus proveedores y el tratamiento de cada producto en aduanas. La encuesta china ofrece un contrapeso: si los pedidos no acompañan a la producción, el estímulo interno anunciado recientemente deberá probar su capacidad para sostener la demanda efectiva.\n\n## Mercados globales\n\nBrasil confirmó el 29 de diciembre una solicitud conjunta de sus ministerios de Relaciones Exteriores y Agricultura para evaluar medidas temporales de respuesta frente a la Unión Europea por las restricciones a las exportaciones brasileñas de aves y miel. Se trata de la apertura de un procedimiento, no de contramedidas ya vigentes. La disputa revela que la existencia de un acuerdo comercial no elimina los conflictos de acceso sectorial.\n\nEn África, la proclamación estadounidense del 30 de diciembre termina la condición de Sudáfrica y Ruanda como beneficiarios del programa AGOA desde el 1 de enero. El programa general conserva su marco de preferencias hasta fines de 2028 para países elegibles. Las consecuencias concretas dependerán de los productos y de la capacidad de los exportadores afectados para adaptar sus destinos comerciales.\n\n## Chile\n\nPara Chile, el arancel al cobre refinado puede repercutir a través de las condiciones de acceso a Estados Unidos, las primas regionales y la eventual redistribución de embarques. No se deduce de la norma que todo el cobre chileno pagará necesariamente la misma tarifa: la clasificación del producto y cualquier tratamiento comercial aplicable deberán comprobarse. La evolución de los pedidos industriales chinos es otro canal relevante para la demanda internacional de metales.\n\n## Tasas, monedas y commodities\n\nLas actas de la Reserva Federal, divulgadas el miércoles, añaden información a su decisión del 9 de diciembre. Casi todos los participantes consideraron probable que se requieran aumentos adicionales de la tasa bajo sus escenarios centrales. La inquietud se relaciona con una inflación persistente, costos energéticos, aranceles y la inversión en centros de datos. No es una subida aprobada para enero: la decisión dependerá de los datos y la evaluación de riesgos.\n\nEl contraste entre restricciones comerciales y demanda industrial desigual aumenta la necesidad de distinguir el costo local de los metales de sus referencias internacionales. Una prima de importación en un mercado no implica por sí sola una subida equivalente del precio mundial.\n\n## Qué observar\n\n- La entrada en vigor de las partidas aduaneras del cobre refinado y posibles acuerdos comerciales específicos.\n- Los pedidos manufactureros chinos y la ejecución de sus programas de apoyo al consumo.\n- El avance formal del procedimiento brasileño y las respuestas regulatorias de la Unión Europea.\n- Los cambios en el acceso preferencial de los exportadores africanos a Estados Unidos.\n- Los próximos datos estadounidenses de inflación y empleo antes de la reunión de la Fed del 26 y 27 de enero.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW",
+            "SECTION_MATCH"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 1
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md",
+          "candidate_id": "CAND-0d9d283b04b84c06",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "markets",
+          "publication_state": "published",
+          "published_title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
+          "published_summary": "El cierre del 30 de diciembre mostró retrocesos en las bolsas estadounidenses y avances en Chile y Europa. La curva de bonos se movió de manera desigual y las cifras oficiales de inventarios aportan contexto al precio del crudo.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:11:58-03:00",
+          "tags": [
+            "renta-variable",
+            "bonos",
+            "petroleo",
+            "chile"
+          ],
+          "sources": [
+            {
+              "name": "Departamento del Tesoro de Estados Unidos — curva oficial de diciembre",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "name": "Associated Press — cierre del 30 de diciembre",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+            },
+            {
+              "name": "Diario Financiero — última rueda de la bolsa chilena",
+              "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd"
+            },
+            {
+              "name": "EIA — inventarios semanales de petróleo",
+              "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+            },
+            {
+              "name": "Reuters — evolución de mercados al cierre del miércoles",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            },
+            {
+              "name": "Wall Street Journal — movimiento del petróleo del jueves",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-01",
+              "statement": "Wall Street retrocedió el miércoles mientras Chile concluyó con avances su última rueda de 2026.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Bolsas divergentes",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-02",
+              "statement": "La referencia oficial a dos años cayó dos puntos base; la de treinta años subió uno.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Curva no uniforme",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-03",
+              "statement": "Los inventarios comerciales estadounidenses crecieron casi cinco millones de barriles y el crudo volvió a repuntar el jueves.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Crudo volátil",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "19013f9e6465f769f75584f440a5d51f33b7a5a15e154c3abaf77bbe6cde0541",
+          "published_body_excerpt": "## Desarrollo\n\nLa sesión estadounidense del miércoles 30 de diciembre terminó con pérdidas generalizadas en renta variable. Las acciones tecnológicas estuvieron entre las más presionadas. El resultado no fue uniforme por región: la bolsa europea cerró con un avance moderado y el mercado chileno terminó en positivo la última jornada bursátil del año, según Diario Financiero. La plaza local permanece cerrada este jueves por feriado bancario, mientras Estados Unidos aún tiene una sesión pendiente.\n\nEn deuda soberana, los datos diarios del Tesoro estadounidense muestran un ajuste desigual: la referencia a dos años pasó de 4,85% el martes a 4,83% el miércoles; a diez años descendió de 5,07% a 5,06%; a treinta años subió desde 5,46% hasta 5,47%. La diferencia entre diez y dos años se amplió de 22 a 23 puntos base. Se trata de tasas oficiales interpoladas al cierre de referencia, no cotizaciones en tiempo real ni de movimientos idénticos en todos los bonos.\n\nLa dispersión de los vencimientos ayuda a interpretar la caída de las acciones sin atribuirla exclusivamente a una subida de las tasas del día. La preocupación por el valor de las inversiones tecnológicas y el costo futuro del capital persiste, aunque algunos rendimientos hayan cedido en la última rueda.\n\n## Implicancias y riesgos\n\nEn materias primas, la Administración de Información Energética de Estados Unidos publicó el miércoles las existencias para la semana terminada el 25 de diciembre. Las reservas comerciales de crudo pasaron de 423,3 a 428,3 millones de barriles, un aumento cercano a cinco millones. Las de destilados también subieron, mientras las de gasolina disminuyeron. La caída del crudo durante el miércoles coincidió con este incremento de inventarios; no demuestra una mejora duradera de la disponibilidad energética mundial.\n\nAl comienzo de la sesión internacional de este jueves, el petróleo volvió a avanzar según The Wall Street Journal ante nueva incertidumbre geopolítica. Es un movimiento intradiario y no un cierre. La combinación de una oferta física más holgada en el corto plazo y una prima de riesgo cambiante puede generar oscilaciones rápidas. El oro, por su parte, retrocedió el miércoles en un contexto de fortaleza de la moneda estadounidense, según Reuters.\n\nLa diferencia entre rentabilidad de activos chilenos expresada en pesos y en dólares sigue siendo importante: el avance anual de la bolsa local en moneda nacional fue modesto, mientras que la depreciación del peso erosionó el resultado medido en dólares, de acuerdo con Diario Financiero. Ni ese cálculo ni las variaciones de índices incorporan necesariamente todos los dividendos, impuestos y costos de una inversión individual.\n\n## Qué observar\n\n- La formación de precios en la última sesión estadounidense, recordando que la liquidez suele alterarse en jornadas de cierre de año.\n- Si los rendimientos largos convergen con los cortos o se mantiene la dispersión de la curva al reiniciarse el mercado.\n- La nueva publicación de inventarios de la EIA, prevista para el 6 de enero, y la evolución de la oferta física de petróleo.\n- El próximo cierre efectivo chileno; no interpretar el último dato del miércoles como una cotización del jueves.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 2
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md",
+          "candidate_id": "CAND-c123d035d8052fc8",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "national",
+          "publication_state": "published",
+          "published_title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
+          "published_summary": "El informe del INE del 30 de diciembre sitúa el desempleo en 9,7% para septiembre-noviembre. Una nueva metodología de informalidad modifica la medición, pero no equivale a una mejora inmediata del empleo.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:10:51-03:00",
+          "tags": [
+            "chile",
+            "empleo",
+            "informalidad"
+          ],
+          "sources": [
+            {
+              "name": "INE — Encuesta Nacional de Empleo, septiembre-noviembre",
+              "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf"
+            },
+            {
+              "name": "INE — comunicado de empleo del 30 de diciembre",
+              "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026"
+            },
+            {
+              "name": "INE — actualización de la medición de informalidad",
+              "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-01",
+              "statement": "Aumentó 1,3 puntos porcentuales frente al mismo trimestre de 2025.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Desocupación al 9,7%",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-02",
+              "statement": "La fuerza de trabajo creció 1,7% anual, frente al 0,3% de la ocupación.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Oferta laboral supera",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-03",
+              "statement": "La informalidad laboral se sitúa en 22,6% con el nuevo método; no debe empalmarse con la serie anterior.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Medición renovada",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "6a234a36023cacf7cd3958b283a620d0dff5eb54a5ddbc9e51220c48513db2ec",
+          "published_body_excerpt": "## Desarrollo\n\nLa publicación del INE del miércoles evidencia que el empleo no ha absorbido el aumento de personas que buscan participar en el mercado laboral. En el trimestre móvil septiembre-noviembre la desocupación nacional llegó a 9,7%, frente a 8,4% un año antes. La fuerza de trabajo aumentó 1,7% interanual y el número de ocupados solamente 0,3%.\n\nEl deterioro anual convive con una pequeña mejora respecto del trimestre móvil anterior. Al descontar componentes estacionales, la tasa de desempleo disminuyó una décima y quedó en 9,8%. No son resultados contradictorios: uno compara con el mismo período de 2025 y el otro mide la evolución reciente con ajuste estacional.\n\nEl crecimiento de puestos se concentró en transporte, comercio y enseñanza, mientras el total de horas efectivamente trabajadas disminuyó 0,5% en doce meses. La ocupación femenina creció 1,3% y la masculina bajó 0,4%; la desocupación afectó al 10,2% de las mujeres que integran la fuerza laboral y al 9,2% de los hombres.\n\n## Implicancias y riesgos\n\nEl informe introduce además una nueva metodología de informalidad acorde con normas estadísticas internacionales y legislación local. La tasa oficial bajo los nuevos criterios alcanza 22,6%, cuatro décimas más que un año antes. La comparación con niveles publicados mediante la definición anterior no representa una caída repentina de la informalidad: han cambiado los criterios de clasificación, entre ellos los aplicables a determinados trabajadores a honorarios y de plataformas.\n\nEl INE indica que la expansión interanual de la ocupación se explica por el aumento del trabajo informal medido con el nuevo método. El dato merece atención porque contar con un puesto no siempre supone igual estabilidad de ingresos o protección social. Para el comercio y los proveedores de servicios financieros, una mayor participación laboral sin un aumento proporcional de empleo puede limitar la recuperación de la demanda de hogares. Es un canal económico plausible, no una predicción cuantificada.\n\n## Qué observar\n\n- El comportamiento del empleo y de las horas trabajadas después de la temporada de fin de año.\n- Las revisiones de contrataciones por sector y la evolución del desempleo en datos ajustados por estacionalidad.\n- La nueva serie oficial de informalidad desde 2020, sin mezclarla con la medición histórica anterior.\n- Los datos de actividad del comercio de noviembre, programados por el INE para las 09:00 de este jueves, aún no disponibles al cierre.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 3
+        },
         {
           "record_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md",
           "candidate_id": "CAND-4795c63b9ceffdbe",
@@ -566,8 +962,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 1
+          "age_days": 2,
+          "retrieval_rank": 4
         },
         {
           "record_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md",
@@ -682,8 +1078,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 2
+          "age_days": 2,
+          "retrieval_rank": 5
         },
         {
           "record_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md",
@@ -769,8 +1165,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 3
+          "age_days": 2,
+          "retrieval_rank": 6
         },
         {
           "record_ref": "src/content/editions/2026-12-29-daily-industria-global-crecimiento-desigual.md",
@@ -922,8 +1318,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 4
+          "age_days": 3,
+          "retrieval_rank": 7
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-markets-dispersion-riesgo-energia.md",
@@ -1031,8 +1427,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 5
+          "age_days": 3,
+          "retrieval_rank": 8
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-national-los-bronces-continuidad-minera.md",
@@ -1133,8 +1529,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 6
+          "age_days": 3,
+          "retrieval_rank": 9
         },
         {
           "record_ref": "src/content/editions/2026-12-28-daily-fragmentacion-tecnologica-comercio.md",
@@ -1277,8 +1673,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 7
+          "age_days": 4,
+          "retrieval_rank": 10
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-markets-cautela-bursatil-rendimientos.md",
@@ -1386,8 +1782,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 8
+          "age_days": 4,
+          "retrieval_rank": 11
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-national-pagos-inmediatos-comercio.md",
@@ -1473,20 +1869,383 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 9
+          "age_days": 4,
+          "retrieval_rank": 12
         }
       ]
     },
     {
-      "candidate_id": "CAND-0d9d283b04b84c06",
-      "retrieved_at": "2026-12-31T18:16:13.883Z",
+      "candidate_id": "CAND-40a38d5634301180",
+      "retrieved_at": "2027-01-01T18:35:02.243Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
         "strategy": "FULL_COMPARISON_POOL_RECALL_FIRST"
       },
       "retrieved_prior_items": [
+        {
+          "record_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md",
+          "candidate_id": "CAND-3d0e699882b1adf5",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "general",
+          "publication_state": "published",
+          "published_title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
+          "published_summary": "Estados Unidos aplicará aranceles al cobre refinado, China muestra una recuperación industrial incompleta y Brasil busca una respuesta a las restricciones europeas. Las actas de la Fed refuerzan la cautela monetaria.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:00:15-03:00",
+          "tags": [
+            "comercio-internacional",
+            "cobre",
+            "industria",
+            "politica-monetaria"
+          ],
+          "sources": [
+            {
+              "name": "Casa Blanca — proclamación sobre cobre refinado, 30 de diciembre",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+            },
+            {
+              "name": "Casa Blanca — ficha informativa del cobre",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+            },
+            {
+              "name": "Oficina Nacional de Estadísticas de China — PMI de diciembre",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
+            },
+            {
+              "name": "Reserva Federal — actas de diciembre publicadas el 30",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+            },
+            {
+              "name": "Ministerio de Agricultura de Brasil — reciprocidad económica",
+              "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-"
+            },
+            {
+              "name": "Casa Blanca — proclamación AGOA",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-01",
+              "statement": "El arancel será de 15% durante 2027 y de 30% desde 2028, sujeto a posteriores modificaciones.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Estados Unidos grava el cobre refinado desde enero",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-02",
+              "statement": "El PMI industrial sube a 49,5 en diciembre, mientras los pedidos nuevos caen a 49,3.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La producción china mejora, pero los pedidos retroceden",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-03",
+              "statement": "Las actas de diciembre muestran preocupación por la amplitud y persistencia de las presiones inflacionarias.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La Fed anticipa que podrían ser necesarias más alzas",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-04",
+              "statement": "Dos ministerios solicitaron iniciar el procedimiento para posibles contramedidas provisionales; todavía no se aplican.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Brasil abre una vía de respuesta comercial ante Europa",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-05",
+              "statement": "Una proclamación retira a ambos países del programa AGOA desde el 1 de enero de 2027.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Sudáfrica y Ruanda pierden preferencias estadounidenses",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "3fba12806c7ab5ece6e4f05c7bbb4ca6acb1eb46e82c94e45cef458708812e04",
+          "published_body_excerpt": "## Hecho central\n\nEl último día de 2026 encuentra a la economía mundial ante un aumento de las barreras comerciales y una recuperación industrial que aún no es uniforme. Washington formalizó el miércoles un arancel adicional al cobre refinado: 15% durante 2027 y 30% a partir de 2028, salvo modificaciones posteriores. La administración estadounidense argumenta que busca acelerar su capacidad de refinación y reducir su dependencia de importaciones.\n\nLa medida distingue el metal refinado de otras categorías de productos de cobre ya sujetas a regulaciones anteriores. También autoriza negociaciones con socios comerciales. Por tanto, la aplicación efectiva depende de las partidas aduaneras y de eventuales acuerdos; no equivale a un impuesto uniforme sobre toda la producción minera mundial.\n\nEn Asia, la encuesta industrial oficial de China para diciembre, difundida este jueves, muestra una mejoría limitada: el indicador manufacturero pasó de 49,4 a 49,5, todavía por debajo del umbral de expansión de 50. El índice de producción avanzó a 51,2, pero el de pedidos nuevos descendió a 49,3. La recuperación de la oferta no se traduce automáticamente en una demanda más fuerte.\n\n## En una mirada\n\n- Estados Unidos aplicará un arancel al cobre refinado desde enero.\n- La producción manufacturera china crece mientras la demanda medida por pedidos sigue débil.\n- Las actas de la Reserva Federal muestran una disposición a continuar el ajuste si las condiciones lo requieren.\n- Brasil solicitó iniciar el procedimiento de reciprocidad económica frente a restricciones europeas.\n- Sudáfrica y Ruanda dejarán de beneficiarse del programa preferencial AGOA desde enero.\n\n## Por qué importa\n\nLas nuevas medidas de acceso a mercados pueden alterar los itinerarios de abastecimiento aunque no reduzcan la extracción mundial de minerales. La expansión de capacidad industrial requiere tiempo, mientras los impuestos pueden afectar de inmediato el costo de importación. Para los fabricantes, gana importancia la ubicación de sus proveedores y el tratamiento de cada producto en aduanas. La encuesta china ofrece un contrapeso: si los pedidos no acompañan a la producción, el estímulo interno anunciado recientemente deberá probar su capacidad para sostener la demanda efectiva.\n\n## Mercados globales\n\nBrasil confirmó el 29 de diciembre una solicitud conjunta de sus ministerios de Relaciones Exteriores y Agricultura para evaluar medidas temporales de respuesta frente a la Unión Europea por las restricciones a las exportaciones brasileñas de aves y miel. Se trata de la apertura de un procedimiento, no de contramedidas ya vigentes. La disputa revela que la existencia de un acuerdo comercial no elimina los conflictos de acceso sectorial.\n\nEn África, la proclamación estadounidense del 30 de diciembre termina la condición de Sudáfrica y Ruanda como beneficiarios del programa AGOA desde el 1 de enero. El programa general conserva su marco de preferencias hasta fines de 2028 para países elegibles. Las consecuencias concretas dependerán de los productos y de la capacidad de los exportadores afectados para adaptar sus destinos comerciales.\n\n## Chile\n\nPara Chile, el arancel al cobre refinado puede repercutir a través de las condiciones de acceso a Estados Unidos, las primas regionales y la eventual redistribución de embarques. No se deduce de la norma que todo el cobre chileno pagará necesariamente la misma tarifa: la clasificación del producto y cualquier tratamiento comercial aplicable deberán comprobarse. La evolución de los pedidos industriales chinos es otro canal relevante para la demanda internacional de metales.\n\n## Tasas, monedas y commodities\n\nLas actas de la Reserva Federal, divulgadas el miércoles, añaden información a su decisión del 9 de diciembre. Casi todos los participantes consideraron probable que se requieran aumentos adicionales de la tasa bajo sus escenarios centrales. La inquietud se relaciona con una inflación persistente, costos energéticos, aranceles y la inversión en centros de datos. No es una subida aprobada para enero: la decisión dependerá de los datos y la evaluación de riesgos.\n\nEl contraste entre restricciones comerciales y demanda industrial desigual aumenta la necesidad de distinguir el costo local de los metales de sus referencias internacionales. Una prima de importación en un mercado no implica por sí sola una subida equivalente del precio mundial.\n\n## Qué observar\n\n- La entrada en vigor de las partidas aduaneras del cobre refinado y posibles acuerdos comerciales específicos.\n- Los pedidos manufactureros chinos y la ejecución de sus programas de apoyo al consumo.\n- El avance formal del procedimiento brasileño y las respuestas regulatorias de la Unión Europea.\n- Los cambios en el acceso preferencial de los exportadores africanos a Estados Unidos.\n- Los próximos datos estadounidenses de inflación y empleo antes de la reunión de la Fed del 26 y 27 de enero.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 1
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md",
+          "candidate_id": "CAND-0d9d283b04b84c06",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "markets",
+          "publication_state": "published",
+          "published_title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
+          "published_summary": "El cierre del 30 de diciembre mostró retrocesos en las bolsas estadounidenses y avances en Chile y Europa. La curva de bonos se movió de manera desigual y las cifras oficiales de inventarios aportan contexto al precio del crudo.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:11:58-03:00",
+          "tags": [
+            "renta-variable",
+            "bonos",
+            "petroleo",
+            "chile"
+          ],
+          "sources": [
+            {
+              "name": "Departamento del Tesoro de Estados Unidos — curva oficial de diciembre",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "name": "Associated Press — cierre del 30 de diciembre",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+            },
+            {
+              "name": "Diario Financiero — última rueda de la bolsa chilena",
+              "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd"
+            },
+            {
+              "name": "EIA — inventarios semanales de petróleo",
+              "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+            },
+            {
+              "name": "Reuters — evolución de mercados al cierre del miércoles",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            },
+            {
+              "name": "Wall Street Journal — movimiento del petróleo del jueves",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-01",
+              "statement": "Wall Street retrocedió el miércoles mientras Chile concluyó con avances su última rueda de 2026.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Bolsas divergentes",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-02",
+              "statement": "La referencia oficial a dos años cayó dos puntos base; la de treinta años subió uno.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Curva no uniforme",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-03",
+              "statement": "Los inventarios comerciales estadounidenses crecieron casi cinco millones de barriles y el crudo volvió a repuntar el jueves.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Crudo volátil",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "19013f9e6465f769f75584f440a5d51f33b7a5a15e154c3abaf77bbe6cde0541",
+          "published_body_excerpt": "## Desarrollo\n\nLa sesión estadounidense del miércoles 30 de diciembre terminó con pérdidas generalizadas en renta variable. Las acciones tecnológicas estuvieron entre las más presionadas. El resultado no fue uniforme por región: la bolsa europea cerró con un avance moderado y el mercado chileno terminó en positivo la última jornada bursátil del año, según Diario Financiero. La plaza local permanece cerrada este jueves por feriado bancario, mientras Estados Unidos aún tiene una sesión pendiente.\n\nEn deuda soberana, los datos diarios del Tesoro estadounidense muestran un ajuste desigual: la referencia a dos años pasó de 4,85% el martes a 4,83% el miércoles; a diez años descendió de 5,07% a 5,06%; a treinta años subió desde 5,46% hasta 5,47%. La diferencia entre diez y dos años se amplió de 22 a 23 puntos base. Se trata de tasas oficiales interpoladas al cierre de referencia, no cotizaciones en tiempo real ni de movimientos idénticos en todos los bonos.\n\nLa dispersión de los vencimientos ayuda a interpretar la caída de las acciones sin atribuirla exclusivamente a una subida de las tasas del día. La preocupación por el valor de las inversiones tecnológicas y el costo futuro del capital persiste, aunque algunos rendimientos hayan cedido en la última rueda.\n\n## Implicancias y riesgos\n\nEn materias primas, la Administración de Información Energética de Estados Unidos publicó el miércoles las existencias para la semana terminada el 25 de diciembre. Las reservas comerciales de crudo pasaron de 423,3 a 428,3 millones de barriles, un aumento cercano a cinco millones. Las de destilados también subieron, mientras las de gasolina disminuyeron. La caída del crudo durante el miércoles coincidió con este incremento de inventarios; no demuestra una mejora duradera de la disponibilidad energética mundial.\n\nAl comienzo de la sesión internacional de este jueves, el petróleo volvió a avanzar según The Wall Street Journal ante nueva incertidumbre geopolítica. Es un movimiento intradiario y no un cierre. La combinación de una oferta física más holgada en el corto plazo y una prima de riesgo cambiante puede generar oscilaciones rápidas. El oro, por su parte, retrocedió el miércoles en un contexto de fortaleza de la moneda estadounidense, según Reuters.\n\nLa diferencia entre rentabilidad de activos chilenos expresada en pesos y en dólares sigue siendo importante: el avance anual de la bolsa local en moneda nacional fue modesto, mientras que la depreciación del peso erosionó el resultado medido en dólares, de acuerdo con Diario Financiero. Ni ese cálculo ni las variaciones de índices incorporan necesariamente todos los dividendos, impuestos y costos de una inversión individual.\n\n## Qué observar\n\n- La formación de precios en la última sesión estadounidense, recordando que la liquidez suele alterarse en jornadas de cierre de año.\n- Si los rendimientos largos convergen con los cortos o se mantiene la dispersión de la curva al reiniciarse el mercado.\n- La nueva publicación de inventarios de la EIA, prevista para el 6 de enero, y la evolución de la oferta física de petróleo.\n- El próximo cierre efectivo chileno; no interpretar el último dato del miércoles como una cotización del jueves.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW",
+            "SECTION_MATCH"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 2
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md",
+          "candidate_id": "CAND-c123d035d8052fc8",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "national",
+          "publication_state": "published",
+          "published_title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
+          "published_summary": "El informe del INE del 30 de diciembre sitúa el desempleo en 9,7% para septiembre-noviembre. Una nueva metodología de informalidad modifica la medición, pero no equivale a una mejora inmediata del empleo.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:10:51-03:00",
+          "tags": [
+            "chile",
+            "empleo",
+            "informalidad"
+          ],
+          "sources": [
+            {
+              "name": "INE — Encuesta Nacional de Empleo, septiembre-noviembre",
+              "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf"
+            },
+            {
+              "name": "INE — comunicado de empleo del 30 de diciembre",
+              "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026"
+            },
+            {
+              "name": "INE — actualización de la medición de informalidad",
+              "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-01",
+              "statement": "Aumentó 1,3 puntos porcentuales frente al mismo trimestre de 2025.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Desocupación al 9,7%",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-02",
+              "statement": "La fuerza de trabajo creció 1,7% anual, frente al 0,3% de la ocupación.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Oferta laboral supera",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-03",
+              "statement": "La informalidad laboral se sitúa en 22,6% con el nuevo método; no debe empalmarse con la serie anterior.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Medición renovada",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "6a234a36023cacf7cd3958b283a620d0dff5eb54a5ddbc9e51220c48513db2ec",
+          "published_body_excerpt": "## Desarrollo\n\nLa publicación del INE del miércoles evidencia que el empleo no ha absorbido el aumento de personas que buscan participar en el mercado laboral. En el trimestre móvil septiembre-noviembre la desocupación nacional llegó a 9,7%, frente a 8,4% un año antes. La fuerza de trabajo aumentó 1,7% interanual y el número de ocupados solamente 0,3%.\n\nEl deterioro anual convive con una pequeña mejora respecto del trimestre móvil anterior. Al descontar componentes estacionales, la tasa de desempleo disminuyó una décima y quedó en 9,8%. No son resultados contradictorios: uno compara con el mismo período de 2025 y el otro mide la evolución reciente con ajuste estacional.\n\nEl crecimiento de puestos se concentró en transporte, comercio y enseñanza, mientras el total de horas efectivamente trabajadas disminuyó 0,5% en doce meses. La ocupación femenina creció 1,3% y la masculina bajó 0,4%; la desocupación afectó al 10,2% de las mujeres que integran la fuerza laboral y al 9,2% de los hombres.\n\n## Implicancias y riesgos\n\nEl informe introduce además una nueva metodología de informalidad acorde con normas estadísticas internacionales y legislación local. La tasa oficial bajo los nuevos criterios alcanza 22,6%, cuatro décimas más que un año antes. La comparación con niveles publicados mediante la definición anterior no representa una caída repentina de la informalidad: han cambiado los criterios de clasificación, entre ellos los aplicables a determinados trabajadores a honorarios y de plataformas.\n\nEl INE indica que la expansión interanual de la ocupación se explica por el aumento del trabajo informal medido con el nuevo método. El dato merece atención porque contar con un puesto no siempre supone igual estabilidad de ingresos o protección social. Para el comercio y los proveedores de servicios financieros, una mayor participación laboral sin un aumento proporcional de empleo puede limitar la recuperación de la demanda de hogares. Es un canal económico plausible, no una predicción cuantificada.\n\n## Qué observar\n\n- El comportamiento del empleo y de las horas trabajadas después de la temporada de fin de año.\n- Las revisiones de contrataciones por sector y la evolución del desempleo en datos ajustados por estacionalidad.\n- La nueva serie oficial de informalidad desde 2020, sin mezclarla con la medición histórica anterior.\n- Los datos de actividad del comercio de noviembre, programados por el INE para las 09:00 de este jueves, aún no disponibles al cierre.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 3
+        },
         {
           "record_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md",
           "candidate_id": "CAND-4795c63b9ceffdbe",
@@ -1645,8 +2404,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 1
+          "age_days": 2,
+          "retrieval_rank": 4
         },
         {
           "record_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md",
@@ -1762,8 +2521,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 2
+          "age_days": 2,
+          "retrieval_rank": 5
         },
         {
           "record_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md",
@@ -1849,8 +2608,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 3
+          "age_days": 2,
+          "retrieval_rank": 6
         },
         {
           "record_ref": "src/content/editions/2026-12-29-daily-industria-global-crecimiento-desigual.md",
@@ -2001,8 +2760,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 4
+          "age_days": 3,
+          "retrieval_rank": 7
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-markets-dispersion-riesgo-energia.md",
@@ -2111,8 +2870,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 5
+          "age_days": 3,
+          "retrieval_rank": 8
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-national-los-bronces-continuidad-minera.md",
@@ -2213,8 +2972,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 6
+          "age_days": 3,
+          "retrieval_rank": 9
         },
         {
           "record_ref": "src/content/editions/2026-12-28-daily-fragmentacion-tecnologica-comercio.md",
@@ -2356,8 +3115,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 7
+          "age_days": 4,
+          "retrieval_rank": 10
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-markets-cautela-bursatil-rendimientos.md",
@@ -2466,8 +3225,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 8
+          "age_days": 4,
+          "retrieval_rank": 11
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-national-pagos-inmediatos-comercio.md",
@@ -2553,20 +3312,383 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 9
+          "age_days": 4,
+          "retrieval_rank": 12
         }
       ]
     },
     {
-      "candidate_id": "CAND-c123d035d8052fc8",
-      "retrieved_at": "2026-12-31T18:16:13.883Z",
+      "candidate_id": "CAND-39795cb723f08705",
+      "retrieved_at": "2027-01-01T18:35:02.243Z",
       "retrieval_config": {
         "short_memory_days": 5,
         "comparison_pool_days": 10,
         "strategy": "FULL_COMPARISON_POOL_RECALL_FIRST"
       },
       "retrieved_prior_items": [
+        {
+          "record_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md",
+          "candidate_id": "CAND-3d0e699882b1adf5",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "general",
+          "publication_state": "published",
+          "published_title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
+          "published_summary": "Estados Unidos aplicará aranceles al cobre refinado, China muestra una recuperación industrial incompleta y Brasil busca una respuesta a las restricciones europeas. Las actas de la Fed refuerzan la cautela monetaria.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:00:15-03:00",
+          "tags": [
+            "comercio-internacional",
+            "cobre",
+            "industria",
+            "politica-monetaria"
+          ],
+          "sources": [
+            {
+              "name": "Casa Blanca — proclamación sobre cobre refinado, 30 de diciembre",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+            },
+            {
+              "name": "Casa Blanca — ficha informativa del cobre",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+            },
+            {
+              "name": "Oficina Nacional de Estadísticas de China — PMI de diciembre",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
+            },
+            {
+              "name": "Reserva Federal — actas de diciembre publicadas el 30",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+            },
+            {
+              "name": "Ministerio de Agricultura de Brasil — reciprocidad económica",
+              "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-"
+            },
+            {
+              "name": "Casa Blanca — proclamación AGOA",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-01",
+              "statement": "El arancel será de 15% durante 2027 y de 30% desde 2028, sujeto a posteriores modificaciones.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Estados Unidos grava el cobre refinado desde enero",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-02",
+              "statement": "El PMI industrial sube a 49,5 en diciembre, mientras los pedidos nuevos caen a 49,3.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La producción china mejora, pero los pedidos retroceden",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-03",
+              "statement": "Las actas de diciembre muestran preocupación por la amplitud y persistencia de las presiones inflacionarias.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "La Fed anticipa que podrían ser necesarias más alzas",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-04",
+              "statement": "Dos ministerios solicitaron iniciar el procedimiento para posibles contramedidas provisionales; todavía no se aplican.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Brasil abre una vía de respuesta comercial ante Europa",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-3d0e699882b1adf5-CLM-05",
+              "statement": "Una proclamación retira a ambos países del programa AGOA desde el 1 de enero de 2027.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Sudáfrica y Ruanda pierden preferencias estadounidenses",
+                "publication_ref": "src/content/editions/2026-12-31-daily-barreras-comerciales-industria.md"
+              },
+              "sources": [
+                "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+                "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+                "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+                "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-",
+                "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "3fba12806c7ab5ece6e4f05c7bbb4ca6acb1eb46e82c94e45cef458708812e04",
+          "published_body_excerpt": "## Hecho central\n\nEl último día de 2026 encuentra a la economía mundial ante un aumento de las barreras comerciales y una recuperación industrial que aún no es uniforme. Washington formalizó el miércoles un arancel adicional al cobre refinado: 15% durante 2027 y 30% a partir de 2028, salvo modificaciones posteriores. La administración estadounidense argumenta que busca acelerar su capacidad de refinación y reducir su dependencia de importaciones.\n\nLa medida distingue el metal refinado de otras categorías de productos de cobre ya sujetas a regulaciones anteriores. También autoriza negociaciones con socios comerciales. Por tanto, la aplicación efectiva depende de las partidas aduaneras y de eventuales acuerdos; no equivale a un impuesto uniforme sobre toda la producción minera mundial.\n\nEn Asia, la encuesta industrial oficial de China para diciembre, difundida este jueves, muestra una mejoría limitada: el indicador manufacturero pasó de 49,4 a 49,5, todavía por debajo del umbral de expansión de 50. El índice de producción avanzó a 51,2, pero el de pedidos nuevos descendió a 49,3. La recuperación de la oferta no se traduce automáticamente en una demanda más fuerte.\n\n## En una mirada\n\n- Estados Unidos aplicará un arancel al cobre refinado desde enero.\n- La producción manufacturera china crece mientras la demanda medida por pedidos sigue débil.\n- Las actas de la Reserva Federal muestran una disposición a continuar el ajuste si las condiciones lo requieren.\n- Brasil solicitó iniciar el procedimiento de reciprocidad económica frente a restricciones europeas.\n- Sudáfrica y Ruanda dejarán de beneficiarse del programa preferencial AGOA desde enero.\n\n## Por qué importa\n\nLas nuevas medidas de acceso a mercados pueden alterar los itinerarios de abastecimiento aunque no reduzcan la extracción mundial de minerales. La expansión de capacidad industrial requiere tiempo, mientras los impuestos pueden afectar de inmediato el costo de importación. Para los fabricantes, gana importancia la ubicación de sus proveedores y el tratamiento de cada producto en aduanas. La encuesta china ofrece un contrapeso: si los pedidos no acompañan a la producción, el estímulo interno anunciado recientemente deberá probar su capacidad para sostener la demanda efectiva.\n\n## Mercados globales\n\nBrasil confirmó el 29 de diciembre una solicitud conjunta de sus ministerios de Relaciones Exteriores y Agricultura para evaluar medidas temporales de respuesta frente a la Unión Europea por las restricciones a las exportaciones brasileñas de aves y miel. Se trata de la apertura de un procedimiento, no de contramedidas ya vigentes. La disputa revela que la existencia de un acuerdo comercial no elimina los conflictos de acceso sectorial.\n\nEn África, la proclamación estadounidense del 30 de diciembre termina la condición de Sudáfrica y Ruanda como beneficiarios del programa AGOA desde el 1 de enero. El programa general conserva su marco de preferencias hasta fines de 2028 para países elegibles. Las consecuencias concretas dependerán de los productos y de la capacidad de los exportadores afectados para adaptar sus destinos comerciales.\n\n## Chile\n\nPara Chile, el arancel al cobre refinado puede repercutir a través de las condiciones de acceso a Estados Unidos, las primas regionales y la eventual redistribución de embarques. No se deduce de la norma que todo el cobre chileno pagará necesariamente la misma tarifa: la clasificación del producto y cualquier tratamiento comercial aplicable deberán comprobarse. La evolución de los pedidos industriales chinos es otro canal relevante para la demanda internacional de metales.\n\n## Tasas, monedas y commodities\n\nLas actas de la Reserva Federal, divulgadas el miércoles, añaden información a su decisión del 9 de diciembre. Casi todos los participantes consideraron probable que se requieran aumentos adicionales de la tasa bajo sus escenarios centrales. La inquietud se relaciona con una inflación persistente, costos energéticos, aranceles y la inversión en centros de datos. No es una subida aprobada para enero: la decisión dependerá de los datos y la evaluación de riesgos.\n\nEl contraste entre restricciones comerciales y demanda industrial desigual aumenta la necesidad de distinguir el costo local de los metales de sus referencias internacionales. Una prima de importación en un mercado no implica por sí sola una subida equivalente del precio mundial.\n\n## Qué observar\n\n- La entrada en vigor de las partidas aduaneras del cobre refinado y posibles acuerdos comerciales específicos.\n- Los pedidos manufactureros chinos y la ejecución de sus programas de apoyo al consumo.\n- El avance formal del procedimiento brasileño y las respuestas regulatorias de la Unión Europea.\n- Los cambios en el acceso preferencial de los exportadores africanos a Estados Unidos.\n- Los próximos datos estadounidenses de inflación y empleo antes de la reunión de la Fed del 26 y 27 de enero.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 1
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md",
+          "candidate_id": "CAND-0d9d283b04b84c06",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "markets",
+          "publication_state": "published",
+          "published_title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
+          "published_summary": "El cierre del 30 de diciembre mostró retrocesos en las bolsas estadounidenses y avances en Chile y Europa. La curva de bonos se movió de manera desigual y las cifras oficiales de inventarios aportan contexto al precio del crudo.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:11:58-03:00",
+          "tags": [
+            "renta-variable",
+            "bonos",
+            "petroleo",
+            "chile"
+          ],
+          "sources": [
+            {
+              "name": "Departamento del Tesoro de Estados Unidos — curva oficial de diciembre",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "name": "Associated Press — cierre del 30 de diciembre",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+            },
+            {
+              "name": "Diario Financiero — última rueda de la bolsa chilena",
+              "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd"
+            },
+            {
+              "name": "EIA — inventarios semanales de petróleo",
+              "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+            },
+            {
+              "name": "Reuters — evolución de mercados al cierre del miércoles",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            },
+            {
+              "name": "Wall Street Journal — movimiento del petróleo del jueves",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-01",
+              "statement": "Wall Street retrocedió el miércoles mientras Chile concluyó con avances su última rueda de 2026.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Bolsas divergentes",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-02",
+              "statement": "La referencia oficial a dos años cayó dos puntos base; la de treinta años subió uno.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Curva no uniforme",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-0d9d283b04b84c06-CLM-03",
+              "statement": "Los inventarios comerciales estadounidenses crecieron casi cinco millones de barriles y el crudo volvió a repuntar el jueves.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Crudo volátil",
+                "publication_ref": "src/content/briefings/2026-12-31-markets-divergencia-cierres-crudo.md"
+              },
+              "sources": [
+                "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+                "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8vjwd",
+                "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+                "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+                "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "19013f9e6465f769f75584f440a5d51f33b7a5a15e154c3abaf77bbe6cde0541",
+          "published_body_excerpt": "## Desarrollo\n\nLa sesión estadounidense del miércoles 30 de diciembre terminó con pérdidas generalizadas en renta variable. Las acciones tecnológicas estuvieron entre las más presionadas. El resultado no fue uniforme por región: la bolsa europea cerró con un avance moderado y el mercado chileno terminó en positivo la última jornada bursátil del año, según Diario Financiero. La plaza local permanece cerrada este jueves por feriado bancario, mientras Estados Unidos aún tiene una sesión pendiente.\n\nEn deuda soberana, los datos diarios del Tesoro estadounidense muestran un ajuste desigual: la referencia a dos años pasó de 4,85% el martes a 4,83% el miércoles; a diez años descendió de 5,07% a 5,06%; a treinta años subió desde 5,46% hasta 5,47%. La diferencia entre diez y dos años se amplió de 22 a 23 puntos base. Se trata de tasas oficiales interpoladas al cierre de referencia, no cotizaciones en tiempo real ni de movimientos idénticos en todos los bonos.\n\nLa dispersión de los vencimientos ayuda a interpretar la caída de las acciones sin atribuirla exclusivamente a una subida de las tasas del día. La preocupación por el valor de las inversiones tecnológicas y el costo futuro del capital persiste, aunque algunos rendimientos hayan cedido en la última rueda.\n\n## Implicancias y riesgos\n\nEn materias primas, la Administración de Información Energética de Estados Unidos publicó el miércoles las existencias para la semana terminada el 25 de diciembre. Las reservas comerciales de crudo pasaron de 423,3 a 428,3 millones de barriles, un aumento cercano a cinco millones. Las de destilados también subieron, mientras las de gasolina disminuyeron. La caída del crudo durante el miércoles coincidió con este incremento de inventarios; no demuestra una mejora duradera de la disponibilidad energética mundial.\n\nAl comienzo de la sesión internacional de este jueves, el petróleo volvió a avanzar según The Wall Street Journal ante nueva incertidumbre geopolítica. Es un movimiento intradiario y no un cierre. La combinación de una oferta física más holgada en el corto plazo y una prima de riesgo cambiante puede generar oscilaciones rápidas. El oro, por su parte, retrocedió el miércoles en un contexto de fortaleza de la moneda estadounidense, según Reuters.\n\nLa diferencia entre rentabilidad de activos chilenos expresada en pesos y en dólares sigue siendo importante: el avance anual de la bolsa local en moneda nacional fue modesto, mientras que la depreciación del peso erosionó el resultado medido en dólares, de acuerdo con Diario Financiero. Ni ese cálculo ni las variaciones de índices incorporan necesariamente todos los dividendos, impuestos y costos de una inversión individual.\n\n## Qué observar\n\n- La formación de precios en la última sesión estadounidense, recordando que la liquidez suele alterarse en jornadas de cierre de año.\n- Si los rendimientos largos convergen con los cortos o se mantiene la dispersión de la curva al reiniciarse el mercado.\n- La nueva publicación de inventarios de la EIA, prevista para el 6 de enero, y la evolución de la oferta física de petróleo.\n- El próximo cierre efectivo chileno; no interpretar el último dato del miércoles como una cotización del jueves.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 2
+        },
+        {
+          "record_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md",
+          "candidate_id": "CAND-c123d035d8052fc8",
+          "lineage_id": null,
+          "editorial_date": "2026-12-31",
+          "section": "national",
+          "publication_state": "published",
+          "published_title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
+          "published_summary": "El informe del INE del 30 de diciembre sitúa el desempleo en 9,7% para septiembre-noviembre. Una nueva metodología de informalidad modifica la medición, pero no equivale a una mejora inmediata del empleo.",
+          "published_at": "2026-12-31T06:30:16-03:00",
+          "cutoff_at": "2026-12-31T06:10:51-03:00",
+          "tags": [
+            "chile",
+            "empleo",
+            "informalidad"
+          ],
+          "sources": [
+            {
+              "name": "INE — Encuesta Nacional de Empleo, septiembre-noviembre",
+              "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf"
+            },
+            {
+              "name": "INE — comunicado de empleo del 30 de diciembre",
+              "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026"
+            },
+            {
+              "name": "INE — actualización de la medición de informalidad",
+              "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+            }
+          ],
+          "related_entities": [],
+          "claims": [
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-01",
+              "statement": "Aumentó 1,3 puntos porcentuales frente al mismo trimestre de 2025.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Desocupación al 9,7%",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-02",
+              "statement": "La fuerza de trabajo creció 1,7% anual, frente al 0,3% de la ocupación.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Oferta laboral supera",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            },
+            {
+              "claim_id": "CAND-c123d035d8052fc8-CLM-03",
+              "statement": "La informalidad laboral se sitúa en 22,6% con el nuevo método; no debe empalmarse con la serie anterior.",
+              "evidence": {
+                "type": "PUBLISHED_HIGHLIGHT",
+                "label": "Medición renovada",
+                "publication_ref": "src/content/briefings/2026-12-31-national-empleo-informalidad.md"
+              },
+              "sources": [
+                "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026",
+                "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/ine-actualiza-la-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+              ],
+              "fact_date": "2026-12-31"
+            }
+          ],
+          "content_hash_sha256": "6a234a36023cacf7cd3958b283a620d0dff5eb54a5ddbc9e51220c48513db2ec",
+          "published_body_excerpt": "## Desarrollo\n\nLa publicación del INE del miércoles evidencia que el empleo no ha absorbido el aumento de personas que buscan participar en el mercado laboral. En el trimestre móvil septiembre-noviembre la desocupación nacional llegó a 9,7%, frente a 8,4% un año antes. La fuerza de trabajo aumentó 1,7% interanual y el número de ocupados solamente 0,3%.\n\nEl deterioro anual convive con una pequeña mejora respecto del trimestre móvil anterior. Al descontar componentes estacionales, la tasa de desempleo disminuyó una décima y quedó en 9,8%. No son resultados contradictorios: uno compara con el mismo período de 2025 y el otro mide la evolución reciente con ajuste estacional.\n\nEl crecimiento de puestos se concentró en transporte, comercio y enseñanza, mientras el total de horas efectivamente trabajadas disminuyó 0,5% en doce meses. La ocupación femenina creció 1,3% y la masculina bajó 0,4%; la desocupación afectó al 10,2% de las mujeres que integran la fuerza laboral y al 9,2% de los hombres.\n\n## Implicancias y riesgos\n\nEl informe introduce además una nueva metodología de informalidad acorde con normas estadísticas internacionales y legislación local. La tasa oficial bajo los nuevos criterios alcanza 22,6%, cuatro décimas más que un año antes. La comparación con niveles publicados mediante la definición anterior no representa una caída repentina de la informalidad: han cambiado los criterios de clasificación, entre ellos los aplicables a determinados trabajadores a honorarios y de plataformas.\n\nEl INE indica que la expansión interanual de la ocupación se explica por el aumento del trabajo informal medido con el nuevo método. El dato merece atención porque contar con un puesto no siempre supone igual estabilidad de ingresos o protección social. Para el comercio y los proveedores de servicios financieros, una mayor participación laboral sin un aumento proporcional de empleo puede limitar la recuperación de la demanda de hogares. Es un canal económico plausible, no una predicción cuantificada.\n\n## Qué observar\n\n- El comportamiento del empleo y de las horas trabajadas después de la temporada de fin de año.\n- Las revisiones de contrataciones por sector y la evolución del desempleo en datos ajustados por estacionalidad.\n- La nueva serie oficial de informalidad desde 2020, sin mezclarla con la medición histórica anterior.\n- Los datos de actividad del comercio de noviembre, programados por el INE para las 09:00 de este jueves, aún no disponibles al cierre.",
+          "body_excerpt_truncated": false,
+          "retrieval_reasons": [
+            "COMPARISON_POOL_WINDOW",
+            "SHORT_MEMORY_WINDOW",
+            "SECTION_MATCH"
+          ],
+          "lexical_signals": {
+            "novelty_score": null,
+            "title_similarity": null,
+            "thesis_similarity": null,
+            "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
+          },
+          "age_days": 1,
+          "retrieval_rank": 3
+        },
         {
           "record_ref": "src/content/editions/2026-12-30-daily-china-credito-demanda-global.md",
           "candidate_id": "CAND-4795c63b9ceffdbe",
@@ -2725,8 +3847,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 1
+          "age_days": 2,
+          "retrieval_rank": 4
         },
         {
           "record_ref": "src/content/briefings/2026-12-30-markets-curva-tasas-tecnologia.md",
@@ -2841,8 +3963,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 2
+          "age_days": 2,
+          "retrieval_rank": 5
         },
         {
           "record_ref": "src/content/briefings/2026-12-30-national-credito-comercial-consumo.md",
@@ -2929,8 +4051,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 1,
-          "retrieval_rank": 3
+          "age_days": 2,
+          "retrieval_rank": 6
         },
         {
           "record_ref": "src/content/editions/2026-12-29-daily-industria-global-crecimiento-desigual.md",
@@ -3081,8 +4203,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 4
+          "age_days": 3,
+          "retrieval_rank": 7
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-markets-dispersion-riesgo-energia.md",
@@ -3190,8 +4312,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 5
+          "age_days": 3,
+          "retrieval_rank": 8
         },
         {
           "record_ref": "src/content/briefings/2026-12-29-national-los-bronces-continuidad-minera.md",
@@ -3293,8 +4415,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 2,
-          "retrieval_rank": 6
+          "age_days": 3,
+          "retrieval_rank": 9
         },
         {
           "record_ref": "src/content/editions/2026-12-28-daily-fragmentacion-tecnologica-comercio.md",
@@ -3436,8 +4558,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 7
+          "age_days": 4,
+          "retrieval_rank": 10
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-markets-cautela-bursatil-rendimientos.md",
@@ -3545,8 +4667,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 8
+          "age_days": 4,
+          "retrieval_rank": 11
         },
         {
           "record_ref": "src/content/briefings/2026-12-28-national-pagos-inmediatos-comercio.md",
@@ -3633,8 +4755,8 @@
             "thesis_similarity": null,
             "status": "NOT_RECOMPUTED_USE_SHADOW_CONTROL"
           },
-          "age_days": 3,
-          "retrieval_rank": 9
+          "age_days": 4,
+          "retrieval_rank": 12
         }
       ]
     }
@@ -3652,51 +4774,51 @@
     },
     "candidate_results": [
       {
-        "candidate_id": "CAND-3d0e699882b1adf5",
+        "candidate_id": "CAND-468c3bd642aac71d",
         "novelty": {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "section": "general",
-          "title": "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual",
-          "noveltyScore": 88,
+          "title": "Corea del Sur abre 2027 con exportaciones récord y una economía mundial más fragmentada",
+          "noveltyScore": 92,
+          "closestPrevious": {
+            "date": "2026-12-29",
+            "section": "general",
+            "title": "El auge tecnológico convive con un crecimiento industrial desigual",
+            "similarity": 0.083
+          }
+        },
+        "repetition": [],
+        "cross_section_overlap": []
+      },
+      {
+        "candidate_id": "CAND-40a38d5634301180",
+        "novelty": {
+          "date": "2027-01-01",
+          "section": "markets",
+          "title": "Wall Street cierra 2026 con pérdidas y el petróleo y las tasas vuelven a subir",
+          "noveltyScore": 82,
+          "closestPrevious": {
+            "date": "2026-12-31",
+            "section": "markets",
+            "title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
+            "similarity": 0.176
+          }
+        },
+        "repetition": [],
+        "cross_section_overlap": []
+      },
+      {
+        "candidate_id": "CAND-39795cb723f08705",
+        "novelty": {
+          "date": "2027-01-01",
+          "section": "national",
+          "title": "La industria chilena retrocede mientras el comercio crece antes del cierre de 2026",
+          "noveltyScore": 90,
           "closestPrevious": {
             "date": "2026-12-30",
-            "section": "general",
-            "title": "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario",
-            "similarity": 0.118
-          }
-        },
-        "repetition": [],
-        "cross_section_overlap": []
-      },
-      {
-        "candidate_id": "CAND-0d9d283b04b84c06",
-        "novelty": {
-          "date": "2026-12-31",
-          "section": "markets",
-          "title": "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar",
-          "noveltyScore": 89,
-          "closestPrevious": {
-            "date": "2026-12-28",
-            "section": "markets",
-            "title": "La cautela bursátil de fin de año convive con rendimientos de bonos elevados",
-            "similarity": 0.109
-          }
-        },
-        "repetition": [],
-        "cross_section_overlap": []
-      },
-      {
-        "candidate_id": "CAND-c123d035d8052fc8",
-        "novelty": {
-          "date": "2026-12-31",
-          "section": "national",
-          "title": "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación",
-          "noveltyScore": 98,
-          "closestPrevious": {
-            "date": "2026-12-28",
             "section": "national",
-            "title": "El Banco Central propone abrir los pagos a comercios mediante transferencias",
-            "similarity": 0.022
+            "title": "El crédito comercial acelera, pero el consumo sigue rezagado",
+            "similarity": 0.095
           }
         },
         "repetition": [],
