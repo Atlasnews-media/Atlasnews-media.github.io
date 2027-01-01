@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "status": "current",
-  "asOf": "2026-12-31",
-  "fetchedAt": "2026-12-31T23:48:55.978Z",
-  "lastAttemptAt": "2026-12-31T23:48:55.978Z",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01T09:41:01.866Z",
+  "lastAttemptAt": "2027-01-01T09:41:01.866Z",
   "sourceName": "Mi Indicador (datos públicos de Chile)",
   "sourceUrl": "https://mindicador.cl/",
   "provider": "mindicador",
@@ -11,12 +11,12 @@
     {
       "code": "uf",
       "label": "UF",
-      "value": 41678.5,
+      "value": 41686.55,
       "unit": "clp",
-      "effectiveDate": "2026-12-31",
+      "effectiveDate": "2027-01-01",
       "status": "current",
-      "previousValue": 41670.46,
-      "previousEffectiveDate": "2026-12-30",
+      "previousValue": 41678.5,
+      "previousEffectiveDate": "2026-12-31",
       "changePercent": 0.02,
       "trend": "up"
     },
@@ -47,13 +47,13 @@
     {
       "code": "utm",
       "label": "UTM",
-      "value": 72802,
+      "value": 73239,
       "unit": "clp-integer",
-      "effectiveDate": "2026-12-01",
+      "effectiveDate": "2027-01-01",
       "status": "current",
-      "previousValue": 72440,
-      "previousEffectiveDate": "2026-11-01",
-      "changePercent": 0.5,
+      "previousValue": 72802,
+      "previousEffectiveDate": "2026-12-01",
+      "changePercent": 0.6,
       "trend": "up"
     },
     {
