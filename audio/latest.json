@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2026-12-31",
-  "title": "ATLAS NEWS — Resumen diario — jueves 31 de diciembre de 2026",
+  "date": "2027-01-01",
+  "title": "ATLAS NEWS — Resumen diario — viernes 1 de enero de 2027",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2026-12-31-resumen-diario.mp3",
-  "durationSeconds": 335.3,
+  "path": "/audio/2027-01-01-resumen-diario.mp3",
+  "durationSeconds": 348.7,
   "durationLabel": "6 min",
-  "bytes": 4023693,
-  "generatedAt": "2026-12-31T09:37:19.851215+00:00",
+  "bytes": 4184397,
+  "generatedAt": "2027-01-01T09:40:47.634452+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2026-12-31-daily-barreras-comerciales-industria",
-    "general": "2026-12-31-daily-barreras-comerciales-industria",
-    "national": "2026-12-31-national-empleo-informalidad",
-    "markets": "2026-12-31-markets-divergencia-cierres-crudo"
+    "international": "2027-01-01-daily-corea-exportaciones-record",
+    "general": "2027-01-01-daily-corea-exportaciones-record",
+    "national": "2027-01-01-national-industria-comercio",
+    "markets": "2027-01-01-markets-cierres-tasas-petroleo"
   },
-  "sourceCommit": "f2d6ddccdefe4208dd09248c3888eff4fcb4d394"
+  "sourceCommit": "83b9b0d0d64f9f541e5f96bf29e7991e694e4576"
 }
