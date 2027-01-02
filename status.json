@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "83b9b0d0d64f9f541e5f96bf29e7991e694e4576",
-  "buildCommit": "83b9b0d0d64f9f541e5f96bf29e7991e694e4576",
+  "sourceCommit": "4811be86ad68dd06e8ab9b20dec026725bbfafdd",
+  "buildCommit": "4811be86ad68dd06e8ab9b20dec026725bbfafdd",
   "latestDaily": {
-    "id": "2027-01-01-daily-corea-exportaciones-record",
+    "id": "2027-01-02-daily-europa-asia-acuerdos-comerciales",
     "editionSlot": "morning",
-    "issueNumber": 141,
-    "title": "Corea del Sur abre 2027 con exportaciones récord y una economía mundial más fragmentada",
-    "publishedAt": "2027-01-01T06:30:42-03:00",
-    "cutoffAt": "2027-01-01T06:00:47-03:00"
+    "issueNumber": 142,
+    "title": "Europa y el sudeste asiático abren nuevos corredores comerciales en 2027",
+    "publishedAt": "2027-01-02T06:32:46-03:00",
+    "cutoffAt": "2027-01-02T06:04:08-03:00"
   },
   "latestNational": {
-    "id": "2027-01-01-national-industria-comercio",
+    "id": "2027-01-02-national-reajuste-empleo-remuneraciones",
     "editionSlot": "morning",
-    "title": "La industria chilena retrocede mientras el comercio crece antes del cierre de 2026",
-    "publishedAt": "2027-01-01T06:30:42-03:00",
-    "cutoffAt": "2027-01-01T06:11:02-03:00"
+    "title": "Chile reajusta las referencias de empleo y remuneraciones al comenzar enero",
+    "publishedAt": "2027-01-02T06:32:46-03:00",
+    "cutoffAt": "2027-01-02T06:12:56-03:00"
   },
   "latestMarkets": {
-    "id": "2027-01-01-markets-cierres-tasas-petroleo",
+    "id": "2027-01-02-markets-riesgo-energetico-feriado",
     "editionSlot": "morning",
-    "title": "Wall Street cierra 2026 con pérdidas y el petróleo y las tasas vuelven a subir",
-    "publishedAt": "2027-01-01T06:30:42-03:00",
-    "cutoffAt": "2027-01-01T06:11:50-03:00"
+    "title": "El riesgo energético vuelve a marcar precios mientras las bolsas permanecen cerradas",
+    "publishedAt": "2027-01-02T06:32:46-03:00",
+    "cutoffAt": "2027-01-02T06:13:49-03:00"
   },
   "morningPackage": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "editionSlot": "morning",
-    "generalId": "2027-01-01-daily-corea-exportaciones-record",
+    "generalId": "2027-01-02-daily-europa-asia-acuerdos-comerciales",
     "generalPublished": true,
-    "nationalId": "2027-01-01-national-industria-comercio",
+    "nationalId": "2027-01-02-national-reajuste-empleo-remuneraciones",
     "nationalPublished": true,
-    "marketsId": "2027-01-01-markets-cierres-tasas-petroleo",
+    "marketsId": "2027-01-02-markets-riesgo-energetico-feriado",
     "marketsPublished": true,
     "completeness": 3
   },
@@ -58,16 +58,16 @@
     "completeness": 3
   },
   "publications": {
-    "daily": 178,
+    "daily": 179,
     "weekly": 4,
-    "national": 171,
-    "markets": 170,
+    "national": 172,
+    "markets": 171,
     "readings": 17,
-    "total": 540
+    "total": 543
   },
   "indicators": {
     "status": "current",
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "sourceName": "Mi Indicador (datos públicos de Chile)"
   }
 }

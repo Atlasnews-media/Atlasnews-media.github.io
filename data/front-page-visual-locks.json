@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T09:37:49.767Z",
+  "updatedAt": "2027-01-02T09:35:05.977Z",
   "locks": {
     "international:2026-09-11-daily-inflacion-vuelve-a-mandar": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FOMC%20BKL2522%20(12620086523).jpg?width=1280",
@@ -3311,6 +3311,30 @@
       "alt": "Reserva Federal, FOMC o conducción de la política monetaria de Estados Unidos.",
       "source": "Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CP%20FOMC%20Group%207.5x10%2011142022%20DSCF5769%20(52563724010).jpg?width=1280",
+      "author": "Crédito en ficha de origen",
+      "license": "Ver ficha de origen"
+    },
+    "international:2027-01-02-daily-europa-asia-acuerdos-comerciales": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankfurt%20am%20Main%2C%20Seat%20of%20the%20European%20Central%20Bank%20(Skytower%20(ECB)).jpg?width=1280",
+      "alt": "Sede del Banco Central Europeo y su torre en Fráncfort, Alemania.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankfurt%20am%20Main%2C%20Seat%20of%20the%20European%20Central%20Bank%20(Skytower%20(ECB)).jpg?width=1280",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0"
+    },
+    "national:2027-01-02-national-reajuste-empleo-remuneraciones": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Metro%20de%20Santiago%20-%20Estaci%C3%B3n%20Escuela%20Militar.jpg?width=1280",
+      "alt": "Andén de la estación Escuela Militar del Metro de Santiago.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Metro%20de%20Santiago%20-%20Estaci%C3%B3n%20Escuela%20Militar.jpg?width=1280",
+      "author": "Corsario CL",
+      "license": "CC BY-SA 4.0"
+    },
+    "markets:2027-01-02-markets-riesgo-energetico-feriado": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitcoin%20logo.webp?width=1280",
+      "alt": "Mercados globales, bolsas, tecnología, criptoactivos, energía y commodities estratégicos.",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitcoin%20logo.webp?width=1280",
       "author": "Crédito en ficha de origen",
       "license": "Ver ficha de origen"
     }
