@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T09:37:20.207Z",
+  "checkedAt": "2027-01-02T09:34:43.779Z",
   "biquote": {
     "countriesStatus": 200,
     "countriesError": null,
@@ -21,7 +21,7 @@
     "bancoCentral": {
       "status": 200,
       "error": null,
-      "bytes": 710725,
+      "bytes": 711605,
       "foundCalendar": true,
       "sample": " 2026 7 Indicadores de Coyuntura Semanal (ICS) Boletín Estadístico 7 Índice mensual y trimestral de avisos laborales de Internet (IALI) 11 Indicador de Ventas por Estrato (IVE) 12 Encuesta de Expectativas Económicas (EEE) 13 Encuesta de Crédito Bancario (ECB) 4to trimestre 2026 15 FBCF por actividad económica - 3er trim 2026 15 Comercio exterior semanal Posiciones y flujos de no residentes en"
     }
