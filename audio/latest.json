@@ -7,23 +7,23 @@
   "questionProsodyVersion": 2,
   "coverRenderVersion": 3,
   "status": "published",
-  "date": "2027-01-01",
-  "title": "ATLAS NEWS — Resumen diario — viernes 1 de enero de 2027",
+  "date": "2027-01-02",
+  "title": "ATLAS NEWS — Resumen diario — sábado 2 de enero de 2027",
   "summary": "Briefing de Portada V15: snapshot con hora de corte hablada, dólar con dirección explícita, señal central, Chile, mercados y variables a seguir.",
-  "path": "/audio/2027-01-01-resumen-diario.mp3",
-  "durationSeconds": 348.7,
+  "path": "/audio/2027-01-02-resumen-diario.mp3",
+  "durationSeconds": 345.6,
   "durationLabel": "6 min",
-  "bytes": 4184397,
-  "generatedAt": "2027-01-01T09:40:47.634452+00:00",
+  "bytes": 4148109,
+  "generatedAt": "2027-01-02T09:38:17.229564+00:00",
   "engine": "Kokoro-82M",
   "voice": "ef_dora",
   "language": "es",
   "completeness": 3,
   "sourceIds": {
-    "international": "2027-01-01-daily-corea-exportaciones-record",
-    "general": "2027-01-01-daily-corea-exportaciones-record",
-    "national": "2027-01-01-national-industria-comercio",
-    "markets": "2027-01-01-markets-cierres-tasas-petroleo"
+    "international": "2027-01-02-daily-europa-asia-acuerdos-comerciales",
+    "general": "2027-01-02-daily-europa-asia-acuerdos-comerciales",
+    "national": "2027-01-02-national-reajuste-empleo-remuneraciones",
+    "markets": "2027-01-02-markets-riesgo-energetico-feriado"
   },
-  "sourceCommit": "83b9b0d0d64f9f541e5f96bf29e7991e694e4576"
+  "sourceCommit": "4811be86ad68dd06e8ab9b20dec026725bbfafdd"
 }
